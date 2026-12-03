@@ -1,0 +1,13 @@
+{
+  "name": "Surau Hidup",
+  "short_name": "Surau Hidup",
+  "description": "Surau saya hidup. Jom berjemaah!",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f1",
+  "theme_color": "#0b5d4b",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

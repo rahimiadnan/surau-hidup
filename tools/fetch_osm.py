@@ -1,0 +1,159 @@
+"""Seed surau/masjid locations from OpenStreetMap (Overpass API).
+
+Writes:
+  data/places_<slug>.json      - used by the app in demo mode
+  supabase/seed_places.sql     - run in the Supabase SQL editor after schema.sql
+
+Usage:
+  python tools/fetch_osm.py                        # Klang Valley preset (default)
+  python tools/fetch_osm.py --areas "Kuala Lumpur:4" --slug kl
+  python tools/fetch_osm.py --areas "Selangor:4" --slug selangor
+
+Data (c) OpenStreetMap contributors, ODbL. Keep the attribution in the app.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import re
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+OVERPASS_MIRRORS = [
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+]
+GENERIC = re.compile(
+    r"^(surau|masjid|mosque|musolla|musalla|prayer room|bilik solat)"
+    r"(\s+(lelaki|wanita|perempuan|men|women|male|female))?$",
+    re.IGNORECASE,
+)
+
+
+# "name:admin_level" of OSM boundaries. Klang Valley = KL, Putrajaya and the Selangor districts
+# around them (Shah Alam/PJ/Subang = Petaling, Selayang/Rawang-south = Gombak, Ampang/Kajang = Hulu Langat).
+PRESETS = {
+    "klang_valley": ["Kuala Lumpur:4", "Putrajaya:4", "Petaling:6", "Klang:6", "Gombak:6", "Hulu Langat:6", "Sepang:6"],
+}
+
+
+def query(areas: list[str]) -> list[dict]:
+    sel = "".join(
+        f'area["name"="{name}"]["admin_level"="{level}"];' for name, level in (a.rsplit(":", 1) for a in areas)
+    )
+    q = (
+        f'[out:json][timeout:180];({sel})->.a;'
+        '(nwr["amenity"="place_of_worship"]["religion"="muslim"](area.a););out center tags;'
+    )
+    req_data = urllib.parse.urlencode({"data": q}).encode()
+    last = None
+    for attempt in range(3):
+        for url in OVERPASS_MIRRORS:
+            req = urllib.request.Request(url, data=req_data, headers={
+                "User-Agent": "SurauHidup/0.1 (seed script)", "Accept": "application/json"})
+            try:
+                with urllib.request.urlopen(req, timeout=180) as r:
+                    return json.load(r)["elements"]
+            except (urllib.error.URLError, TimeoutError) as e:  # busy server: try next mirror
+                print(f"  {url}: {e}")
+                last = e
+        time.sleep(10 * (attempt + 1))
+    raise SystemExit(f"Overpass unavailable: {last}")
+
+
+def kind_of(name: str, tags: dict) -> str:
+    n = name.lower()
+    if "surau" in n or "musolla" in n or "musalla" in n or "musholla" in n:
+        return "surau"
+    if "masjid" in n or "mosque" in n or tags.get("building") == "mosque":
+        return "masjid"
+    return "surau"
+
+
+def dist_m(a: dict, b: dict) -> float:
+    k = math.pi / 180
+    dlat, dlng = (b["lat"] - a["lat"]) * k, (b["lng"] - a["lng"]) * k
+    h = math.sin(dlat / 2) ** 2 + math.cos(a["lat"] * k) * math.cos(b["lat"] * k) * math.sin(dlng / 2) ** 2
+    return 2 * 6371000 * math.asin(math.sqrt(h))
+
+
+def norm(name: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", name.lower())
+
+
+def build(elements: list[dict]) -> list[dict]:
+    places: list[dict] = []
+    by_name: dict[str, list[dict]] = {}
+    seen_refs: set[str] = set()
+    for e in elements:
+        tags = e.get("tags", {})
+        name = (tags.get("name:ms") or tags.get("name") or "").strip()
+        if len(name) < 3 or GENERIC.match(name):
+            continue  # unnamed/generic: mostly mall/office prayer rooms; users can add real ones in the app
+        lat = e.get("lat") or e.get("center", {}).get("lat")
+        lng = e.get("lon") or e.get("center", {}).get("lon")
+        if lat is None or lng is None:
+            continue
+        cap = tags.get("capacity", "")
+        p = {
+            "osm_ref": f'{e["type"]}/{e["id"]}',
+            "name": name[:120],
+            "kind": kind_of(name, tags),
+            "lat": round(float(lat), 6),
+            "lng": round(float(lng), 6),
+            "capacity": int(cap) if cap.isdigit() and int(cap) > 0 else None,
+        }
+        # OSM sometimes maps the same building as a node and a way (or areas overlap at borders)
+        if p["osm_ref"] in seen_refs or any(dist_m(q, p) < 150 for q in by_name.get(norm(p["name"]), [])):
+            continue
+        seen_refs.add(p["osm_ref"])
+        by_name.setdefault(norm(p["name"]), []).append(p)
+        places.append(p)
+    places.sort(key=lambda p: (p["kind"], p["name"]))
+    return places
+
+
+def sql_str(v) -> str:
+    if v is None:
+        return "null"
+    if isinstance(v, (int, float)):
+        return str(v)
+    return "'" + str(v).replace("'", "''") + "'"
+
+
+def write_sql(places: list[dict], path: Path) -> None:
+    rows = ",\n".join(
+        f"  ({sql_str(p['osm_ref'])}, {sql_str(p['name'])}, {sql_str(p['kind'])}, {p['lat']}, {p['lng']}, {sql_str(p['capacity'])})"
+        for p in places
+    )
+    path.write_text(
+        "-- Generated by tools/fetch_osm.py. Data (c) OpenStreetMap contributors, ODbL.\n"
+        "insert into public.places (osm_ref, name, kind, lat, lng, capacity) values\n"
+        f"{rows}\non conflict (osm_ref) do nothing;\n",
+        encoding="utf-8",
+    )
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--areas", nargs="+", default=PRESETS["klang_valley"],
+                    help='OSM boundaries as "Name:admin_level" (default: Klang Valley)')
+    ap.add_argument("--slug", default="klang_valley")
+    a = ap.parse_args()
+
+    places = build(query(a.areas))
+    out = ROOT / "data" / f"places_{a.slug}.json"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps(places, ensure_ascii=False, indent=0), encoding="utf-8")
+    write_sql(places, ROOT / "supabase" / "seed_places.sql")
+    s = sum(p["kind"] == "surau" for p in places)
+    print(f"{len(places)} places ({s} surau, {len(places) - s} masjid) -> {out}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,8610 @@
+[
+{
+"osm_ref": "way/662854699",
+"name": "Az-Zubair Mosque KL Air Base",
+"kind": "masjid",
+"lat": 3.119496,
+"lng": 101.703083,
+"capacity": null
+},
+{
+"osm_ref": "way/201436644",
+"name": "MIMOS Mosque",
+"kind": "masjid",
+"lat": 3.046628,
+"lng": 101.696011,
+"capacity": null
+},
+{
+"osm_ref": "node/13997709801",
+"name": "MSU Mosque",
+"kind": "masjid",
+"lat": 3.07882,
+"lng": 101.552231,
+"capacity": null
+},
+{
+"osm_ref": "way/967126841",
+"name": "Madrasah Al-Bakariah",
+"kind": "masjid",
+"lat": 3.200906,
+"lng": 101.69463,
+"capacity": null
+},
+{
+"osm_ref": "way/546702636",
+"name": "Madrasah Al-Hilaliah",
+"kind": "masjid",
+"lat": 3.218479,
+"lng": 101.716856,
+"capacity": null
+},
+{
+"osm_ref": "way/498082296",
+"name": "Madrasah Al-Syukriah",
+"kind": "masjid",
+"lat": 3.085681,
+"lng": 101.666374,
+"capacity": null
+},
+{
+"osm_ref": "way/1186130284",
+"name": "Madrasah Ar-Rahmaniah",
+"kind": "masjid",
+"lat": 3.159539,
+"lng": 101.702654,
+"capacity": null
+},
+{
+"osm_ref": "way/1436208523",
+"name": "Madrasah As-Salikin",
+"kind": "masjid",
+"lat": 3.140185,
+"lng": 101.833223,
+"capacity": null
+},
+{
+"osm_ref": "way/1201647412",
+"name": "Madrasah Aula",
+"kind": "masjid",
+"lat": 3.092409,
+"lng": 101.721224,
+"capacity": null
+},
+{
+"osm_ref": "way/946769348",
+"name": "Madrasah Iktisamiah",
+"kind": "masjid",
+"lat": 3.224069,
+"lng": 101.723509,
+"capacity": null
+},
+{
+"osm_ref": "way/1175876572",
+"name": "Madrasah Khairiatil Islamiah",
+"kind": "masjid",
+"lat": 3.164835,
+"lng": 101.712677,
+"capacity": null
+},
+{
+"osm_ref": "way/1192337974",
+"name": "Madrasah Makarimul Akhlak",
+"kind": "masjid",
+"lat": 3.087947,
+"lng": 101.722955,
+"capacity": null
+},
+{
+"osm_ref": "way/546702622",
+"name": "Madrasah Nurul Muttaqin",
+"kind": "masjid",
+"lat": 3.218757,
+"lng": 101.719289,
+"capacity": null
+},
+{
+"osm_ref": "way/1178059138",
+"name": "Madrasah Rajaiyah Kampung Baru",
+"kind": "masjid",
+"lat": 3.165044,
+"lng": 101.710485,
+"capacity": null
+},
+{
+"osm_ref": "way/236019606",
+"name": "Madrasatul Hidayah Taman Cuepacs",
+"kind": "masjid",
+"lat": 3.07907,
+"lng": 101.761006,
+"capacity": null
+},
+{
+"osm_ref": "way/1313418349",
+"name": "Madrasatul Tarbiyatul Islamiah Kampong Melayu Segambut Bahgia",
+"kind": "masjid",
+"lat": 3.186605,
+"lng": 101.657942,
+"capacity": null
+},
+{
+"osm_ref": "way/1251939477",
+"name": "Masjid Abdul Rahman Bin Auf",
+"kind": "masjid",
+"lat": 3.079323,
+"lng": 101.665831,
+"capacity": null
+},
+{
+"osm_ref": "way/104988775",
+"name": "Masjid Abu Bakar As-Siddiq",
+"kind": "masjid",
+"lat": 3.066894,
+"lng": 101.578389,
+"capacity": null
+},
+{
+"osm_ref": "way/768004691",
+"name": "Masjid Abu Hurairah",
+"kind": "masjid",
+"lat": 3.20217,
+"lng": 101.675225,
+"capacity": null
+},
+{
+"osm_ref": "way/558469070",
+"name": "Masjid Abu Hurairah (Sementara)",
+"kind": "masjid",
+"lat": 3.201654,
+"lng": 101.671327,
+"capacity": null
+},
+{
+"osm_ref": "way/737214296",
+"name": "Masjid Abu Ubaidah Al Jarrah",
+"kind": "masjid",
+"lat": 3.193455,
+"lng": 101.728575,
+"capacity": null
+},
+{
+"osm_ref": "node/3001740841",
+"name": "Masjid Ahmadi",
+"kind": "masjid",
+"lat": 3.058481,
+"lng": 101.408412,
+"capacity": null
+},
+{
+"osm_ref": "way/290032587",
+"name": "Masjid Al - Muttaqin",
+"kind": "masjid",
+"lat": 3.145921,
+"lng": 101.838179,
+"capacity": null
+},
+{
+"osm_ref": "node/2935650690",
+"name": "Masjid Al - Ubudiah",
+"kind": "masjid",
+"lat": 3.124361,
+"lng": 101.771477,
+"capacity": null
+},
+{
+"osm_ref": "way/583072080",
+"name": "Masjid Al Adzim",
+"kind": "masjid",
+"lat": 3.132877,
+"lng": 101.756281,
+"capacity": null
+},
+{
+"osm_ref": "way/818836495",
+"name": "Masjid Al Ehsan",
+"kind": "masjid",
+"lat": 3.091659,
+"lng": 101.793918,
+"capacity": null
+},
+{
+"osm_ref": "way/931641840",
+"name": "Masjid Al Falah",
+"kind": "masjid",
+"lat": 2.993385,
+"lng": 101.424661,
+"capacity": null
+},
+{
+"osm_ref": "node/2368209822",
+"name": "Masjid Al Firdaus",
+"kind": "masjid",
+"lat": 3.262821,
+"lng": 101.654845,
+"capacity": null
+},
+{
+"osm_ref": "node/415975707",
+"name": "Masjid Al Hasani",
+"kind": "masjid",
+"lat": 3.064488,
+"lng": 101.554575,
+"capacity": null
+},
+{
+"osm_ref": "way/606921738",
+"name": "Masjid Al Ikhlas",
+"kind": "masjid",
+"lat": 3.086759,
+"lng": 101.544896,
+"capacity": null
+},
+{
+"osm_ref": "way/182503947",
+"name": "Masjid Al Imam Al Ghazali",
+"kind": "masjid",
+"lat": 3.196474,
+"lng": 101.628417,
+"capacity": null
+},
+{
+"osm_ref": "way/392546404",
+"name": "Masjid Al Iman",
+"kind": "masjid",
+"lat": 2.912077,
+"lng": 101.724399,
+"capacity": null
+},
+{
+"osm_ref": "way/223633946",
+"name": "Masjid Al Irsyad",
+"kind": "masjid",
+"lat": 3.048072,
+"lng": 101.602073,
+"capacity": null
+},
+{
+"osm_ref": "way/965169057",
+"name": "Masjid Al Istiqamah",
+"kind": "masjid",
+"lat": 3.009275,
+"lng": 101.59576,
+"capacity": null
+},
+{
+"osm_ref": "node/4844241128",
+"name": "Masjid Al Makmur Kampung Giching",
+"kind": "masjid",
+"lat": 2.795641,
+"lng": 101.73612,
+"capacity": null
+},
+{
+"osm_ref": "way/930195946",
+"name": "Masjid Al Mansuriah",
+"kind": "masjid",
+"lat": 3.011216,
+"lng": 101.410978,
+"capacity": null
+},
+{
+"osm_ref": "way/414968617",
+"name": "Masjid Al Muqarrabin",
+"kind": "masjid",
+"lat": 3.074175,
+"lng": 101.719081,
+"capacity": null
+},
+{
+"osm_ref": "way/391638552",
+"name": "Masjid Al Nasihin",
+"kind": "masjid",
+"lat": 3.097989,
+"lng": 101.711387,
+"capacity": null
+},
+{
+"osm_ref": "way/1409237209",
+"name": "Masjid Al Shariff",
+"kind": "masjid",
+"lat": 3.233252,
+"lng": 101.71171,
+"capacity": null
+},
+{
+"osm_ref": "way/1111261643",
+"name": "Masjid Al Zakiran",
+"kind": "masjid",
+"lat": 3.237872,
+"lng": 101.659558,
+"capacity": null
+},
+{
+"osm_ref": "node/2074101498",
+"name": "Masjid Al-Akram",
+"kind": "masjid",
+"lat": 3.166563,
+"lng": 101.729352,
+"capacity": null
+},
+{
+"osm_ref": "way/583070150",
+"name": "Masjid Al-Aman",
+"kind": "masjid",
+"lat": 3.138747,
+"lng": 101.787371,
+"capacity": null
+},
+{
+"osm_ref": "way/233339409",
+"name": "Masjid Al-Amin",
+"kind": "masjid",
+"lat": 3.054434,
+"lng": 101.630224,
+"capacity": null
+},
+{
+"osm_ref": "way/236014705",
+"name": "Masjid Al-Amin",
+"kind": "masjid",
+"lat": 3.079299,
+"lng": 101.75679,
+"capacity": null
+},
+{
+"osm_ref": "way/308732133",
+"name": "Masjid Al-Amin",
+"kind": "masjid",
+"lat": 3.042141,
+"lng": 101.501265,
+"capacity": null
+},
+{
+"osm_ref": "way/894806284",
+"name": "Masjid Al-Amin",
+"kind": "masjid",
+"lat": 3.076073,
+"lng": 101.60314,
+"capacity": null
+},
+{
+"osm_ref": "way/1580595890",
+"name": "Masjid Al-Amin",
+"kind": "masjid",
+"lat": 3.109348,
+"lng": 101.852685,
+"capacity": null
+},
+{
+"osm_ref": "way/1301798102",
+"name": "Masjid Al-Ansar",
+"kind": "masjid",
+"lat": 3.138123,
+"lng": 101.370461,
+"capacity": null
+},
+{
+"osm_ref": "way/719388089",
+"name": "Masjid Al-Ansar Taman Keramat",
+"kind": "masjid",
+"lat": 3.169892,
+"lng": 101.744026,
+"capacity": null
+},
+{
+"osm_ref": "node/198904647",
+"name": "Masjid Al-Azahariah",
+"kind": "masjid",
+"lat": 3.045402,
+"lng": 101.51919,
+"capacity": null
+},
+{
+"osm_ref": "way/585927979",
+"name": "Masjid Al-Azhar UIS",
+"kind": "masjid",
+"lat": 2.89152,
+"lng": 101.787862,
+"capacity": null
+},
+{
+"osm_ref": "way/394111338",
+"name": "Masjid Al-Bakri",
+"kind": "masjid",
+"lat": 3.004394,
+"lng": 101.507567,
+"capacity": null
+},
+{
+"osm_ref": "way/395485168",
+"name": "Masjid Al-Baraqah",
+"kind": "masjid",
+"lat": 2.998435,
+"lng": 101.464045,
+"capacity": null
+},
+{
+"osm_ref": "node/4954583927",
+"name": "Masjid Al-Barokah",
+"kind": "masjid",
+"lat": 3.174889,
+"lng": 101.455426,
+"capacity": null
+},
+{
+"osm_ref": "way/590321671",
+"name": "Masjid Al-Bukhary",
+"kind": "masjid",
+"lat": 3.139272,
+"lng": 101.704785,
+"capacity": null
+},
+{
+"osm_ref": "way/499716356",
+"name": "Masjid Al-Ehsan",
+"kind": "masjid",
+"lat": 3.108107,
+"lng": 101.60905,
+"capacity": null
+},
+{
+"osm_ref": "way/565754617",
+"name": "Masjid Al-Ehsan",
+"kind": "masjid",
+"lat": 3.044952,
+"lng": 101.644803,
+"capacity": null
+},
+{
+"osm_ref": "way/942858237",
+"name": "Masjid Al-Ehsan Seksyen 24 Shah Alam (Baru)",
+"kind": "masjid",
+"lat": 3.0347,
+"lng": 101.52076,
+"capacity": null
+},
+{
+"osm_ref": "way/193486008",
+"name": "Masjid Al-Faizin",
+"kind": "masjid",
+"lat": 3.007275,
+"lng": 101.560147,
+"capacity": null
+},
+{
+"osm_ref": "way/1462522352",
+"name": "Masjid Al-Faizin",
+"kind": "masjid",
+"lat": 3.215238,
+"lng": 101.629575,
+"capacity": null
+},
+{
+"osm_ref": "node/1667466941",
+"name": "Masjid Al-Falah",
+"kind": "masjid",
+"lat": 2.968809,
+"lng": 101.757438,
+"capacity": null
+},
+{
+"osm_ref": "node/6671630001",
+"name": "Masjid Al-Falah",
+"kind": "masjid",
+"lat": 2.962146,
+"lng": 101.539953,
+"capacity": null
+},
+{
+"osm_ref": "way/219998592",
+"name": "Masjid Al-Falah",
+"kind": "masjid",
+"lat": 3.045172,
+"lng": 101.587557,
+"capacity": null
+},
+{
+"osm_ref": "way/1224998164",
+"name": "Masjid Al-Falah",
+"kind": "masjid",
+"lat": 3.030627,
+"lng": 101.529242,
+"capacity": null
+},
+{
+"osm_ref": "way/1381608070",
+"name": "Masjid Al-Falah",
+"kind": "masjid",
+"lat": 3.15781,
+"lng": 101.470268,
+"capacity": null
+},
+{
+"osm_ref": "way/769060470",
+"name": "Masjid Al-Firdaus",
+"kind": "masjid",
+"lat": 3.188186,
+"lng": 101.668821,
+"capacity": null
+},
+{
+"osm_ref": "way/108000895",
+"name": "Masjid Al-Ghufran",
+"kind": "masjid",
+"lat": 3.157653,
+"lng": 101.617212,
+"capacity": null
+},
+{
+"osm_ref": "way/494824635",
+"name": "Masjid Al-Hasanah",
+"kind": "masjid",
+"lat": 2.958919,
+"lng": 101.75294,
+"capacity": null
+},
+{
+"osm_ref": "node/7294939633",
+"name": "Masjid Al-Hidayah",
+"kind": "masjid",
+"lat": 3.153461,
+"lng": 101.526844,
+"capacity": null
+},
+{
+"osm_ref": "way/737214337",
+"name": "Masjid Al-Hidayah",
+"kind": "masjid",
+"lat": 3.213258,
+"lng": 101.753713,
+"capacity": null
+},
+{
+"osm_ref": "way/751223414",
+"name": "Masjid Al-Hidayah",
+"kind": "masjid",
+"lat": 3.192635,
+"lng": 101.691094,
+"capacity": null
+},
+{
+"osm_ref": "way/797277016",
+"name": "Masjid Al-Hidayah",
+"kind": "masjid",
+"lat": 3.05,
+"lng": 101.516001,
+"capacity": null
+},
+{
+"osm_ref": "way/916869289",
+"name": "Masjid Al-Hidayah",
+"kind": "masjid",
+"lat": 3.101262,
+"lng": 101.607887,
+"capacity": null
+},
+{
+"osm_ref": "way/1410295752",
+"name": "Masjid Al-Hidayah",
+"kind": "masjid",
+"lat": 3.164379,
+"lng": 101.62315,
+"capacity": null
+},
+{
+"osm_ref": "way/497796467",
+"name": "Masjid Al-Hijrah",
+"kind": "masjid",
+"lat": 2.897794,
+"lng": 101.701342,
+"capacity": null
+},
+{
+"osm_ref": "way/1119628456",
+"name": "Masjid Al-Hijrah",
+"kind": "masjid",
+"lat": 2.983256,
+"lng": 101.540597,
+"capacity": null
+},
+{
+"osm_ref": "way/263953891",
+"name": "Masjid Al-Huda",
+"kind": "masjid",
+"lat": 3.20047,
+"lng": 101.550129,
+"capacity": null
+},
+{
+"osm_ref": "way/894856366",
+"name": "Masjid Al-Husna",
+"kind": "masjid",
+"lat": 3.07488,
+"lng": 101.60719,
+"capacity": null
+},
+{
+"osm_ref": "way/908675378",
+"name": "Masjid Al-I'tisam",
+"kind": "masjid",
+"lat": 3.105214,
+"lng": 101.55765,
+"capacity": null
+},
+{
+"osm_ref": "way/914647001",
+"name": "Masjid Al-Ikhlas",
+"kind": "masjid",
+"lat": 3.107375,
+"lng": 101.613969,
+"capacity": null
+},
+{
+"osm_ref": "way/1286697477",
+"name": "Masjid Al-Ikhlas",
+"kind": "masjid",
+"lat": 3.16304,
+"lng": 101.558385,
+"capacity": null
+},
+{
+"osm_ref": "way/555007803",
+"name": "Masjid Al-Ikhlasiah",
+"kind": "masjid",
+"lat": 3.107519,
+"lng": 101.667259,
+"capacity": null
+},
+{
+"osm_ref": "way/826123293",
+"name": "Masjid Al-Ikhwaniah",
+"kind": "masjid",
+"lat": 3.047439,
+"lng": 101.745969,
+"capacity": null
+},
+{
+"osm_ref": "way/702396396",
+"name": "Masjid Al-Ilmi",
+"kind": "masjid",
+"lat": 2.879317,
+"lng": 101.669271,
+"capacity": null
+},
+{
+"osm_ref": "way/564228629",
+"name": "Masjid Al-Imam Al-Tirmizi",
+"kind": "masjid",
+"lat": 3.074136,
+"lng": 101.651,
+"capacity": null
+},
+{
+"osm_ref": "way/155565215",
+"name": "Masjid Al-Imam Ash-Shafie",
+"kind": "masjid",
+"lat": 3.133532,
+"lng": 101.730844,
+"capacity": null
+},
+{
+"osm_ref": "way/544874550",
+"name": "Masjid Al-Iman",
+"kind": "masjid",
+"lat": 3.214559,
+"lng": 101.760287,
+"capacity": null
+},
+{
+"osm_ref": "way/1008057788",
+"name": "Masjid Al-Islah",
+"kind": "masjid",
+"lat": 3.042959,
+"lng": 101.703378,
+"capacity": null
+},
+{
+"osm_ref": "way/884255090",
+"name": "Masjid Al-Islamiah",
+"kind": "masjid",
+"lat": 3.077275,
+"lng": 101.61734,
+"capacity": null
+},
+{
+"osm_ref": "way/389661106",
+"name": "Masjid Al-Jenderami",
+"kind": "masjid",
+"lat": 2.880245,
+"lng": 101.725885,
+"capacity": null
+},
+{
+"osm_ref": "way/534595807",
+"name": "Masjid Al-Khadijah",
+"kind": "masjid",
+"lat": 3.094005,
+"lng": 101.664865,
+"capacity": null
+},
+{
+"osm_ref": "way/771239765",
+"name": "Masjid Al-Khairiah",
+"kind": "masjid",
+"lat": 3.184784,
+"lng": 101.758198,
+"capacity": null
+},
+{
+"osm_ref": "way/1007842889",
+"name": "Masjid Al-Khairiyah",
+"kind": "masjid",
+"lat": 3.246721,
+"lng": 101.702961,
+"capacity": null
+},
+{
+"osm_ref": "way/414968619",
+"name": "Masjid Al-Khasyi'in",
+"kind": "masjid",
+"lat": 3.083189,
+"lng": 101.710148,
+"capacity": null
+},
+{
+"osm_ref": "way/973095712",
+"name": "Masjid Al-Ma'muriah",
+"kind": "masjid",
+"lat": 3.135114,
+"lng": 101.612666,
+"capacity": null
+},
+{
+"osm_ref": "way/884026983",
+"name": "Masjid Al-Madaniah",
+"kind": "masjid",
+"lat": 3.031453,
+"lng": 101.583635,
+"capacity": null
+},
+{
+"osm_ref": "way/545909722",
+"name": "Masjid Al-Mardhiyah",
+"kind": "masjid",
+"lat": 3.226932,
+"lng": 101.748791,
+"capacity": null
+},
+{
+"osm_ref": "way/122502879",
+"name": "Masjid Al-Mubarakah",
+"kind": "masjid",
+"lat": 3.071335,
+"lng": 101.749295,
+"capacity": null
+},
+{
+"osm_ref": "way/1034766871",
+"name": "Masjid Al-Muhajirin",
+"kind": "masjid",
+"lat": 3.112846,
+"lng": 101.546152,
+"capacity": null
+},
+{
+"osm_ref": "way/288727563",
+"name": "Masjid Al-Muhsinin",
+"kind": "masjid",
+"lat": 3.103877,
+"lng": 101.688879,
+"capacity": null
+},
+{
+"osm_ref": "way/425404427",
+"name": "Masjid Al-Muhtadin",
+"kind": "masjid",
+"lat": 3.194516,
+"lng": 101.595764,
+"capacity": null
+},
+{
+"osm_ref": "way/1054230636",
+"name": "Masjid Al-Mujahideen",
+"kind": "masjid",
+"lat": 3.13869,
+"lng": 101.620446,
+"capacity": null
+},
+{
+"osm_ref": "way/107903305",
+"name": "Masjid Al-Mukarramah",
+"kind": "masjid",
+"lat": 3.191388,
+"lng": 101.614036,
+"capacity": null
+},
+{
+"osm_ref": "way/121335031",
+"name": "Masjid Al-Mukhlisin",
+"kind": "masjid",
+"lat": 3.062707,
+"lng": 101.74231,
+"capacity": null
+},
+{
+"osm_ref": "way/403006096",
+"name": "Masjid Al-Mukminun",
+"kind": "masjid",
+"lat": 3.060022,
+"lng": 101.585504,
+"capacity": null
+},
+{
+"osm_ref": "way/200560100",
+"name": "Masjid Al-Munawwarah",
+"kind": "masjid",
+"lat": 3.014118,
+"lng": 101.566243,
+"capacity": null
+},
+{
+"osm_ref": "way/329656264",
+"name": "Masjid Al-Mustaqim",
+"kind": "masjid",
+"lat": 3.149688,
+"lng": 101.752262,
+"capacity": null
+},
+{
+"osm_ref": "way/1049881903",
+"name": "Masjid Al-Muttaqin",
+"kind": "masjid",
+"lat": 2.992155,
+"lng": 101.668594,
+"capacity": null
+},
+{
+"osm_ref": "way/391638553",
+"name": "Masjid Al-Muttaqin, Wangsa Melawati",
+"kind": "masjid",
+"lat": 3.210384,
+"lng": 101.743248,
+"capacity": null
+},
+{
+"osm_ref": "way/828476831",
+"name": "Masjid Al-Qayyum",
+"kind": "masjid",
+"lat": 2.979307,
+"lng": 101.344452,
+"capacity": null
+},
+{
+"osm_ref": "way/1053568744",
+"name": "Masjid Al-Quddus",
+"kind": "masjid",
+"lat": 2.985467,
+"lng": 101.678318,
+"capacity": null
+},
+{
+"osm_ref": "way/791608164",
+"name": "Masjid Al-Qurtubi",
+"kind": "masjid",
+"lat": 3.193953,
+"lng": 101.658836,
+"capacity": null
+},
+{
+"osm_ref": "way/548059336",
+"name": "Masjid Al-Rahimah",
+"kind": "masjid",
+"lat": 3.232399,
+"lng": 101.701711,
+"capacity": null
+},
+{
+"osm_ref": "way/965169054",
+"name": "Masjid Al-Raudhah",
+"kind": "masjid",
+"lat": 3.130824,
+"lng": 101.495582,
+"capacity": null
+},
+{
+"osm_ref": "way/230179773",
+"name": "Masjid Al-Ridhuan",
+"kind": "masjid",
+"lat": 3.197048,
+"lng": 101.762283,
+"capacity": null
+},
+{
+"osm_ref": "way/1137841268",
+"name": "Masjid Al-Sultan Abdullah",
+"kind": "masjid",
+"lat": 3.139536,
+"lng": 101.699425,
+"capacity": null
+},
+{
+"osm_ref": "way/35221771",
+"name": "Masjid Al-Ubudiah",
+"kind": "masjid",
+"lat": 3.056444,
+"lng": 101.531874,
+"capacity": null
+},
+{
+"osm_ref": "way/1314326520",
+"name": "Masjid Al-Ubudiah",
+"kind": "masjid",
+"lat": 2.941632,
+"lng": 101.377398,
+"capacity": null
+},
+{
+"osm_ref": "way/1578841762",
+"name": "Masjid Al-Ulum",
+"kind": "masjid",
+"lat": 2.659983,
+"lng": 101.673514,
+"capacity": null
+},
+{
+"osm_ref": "way/1310608940",
+"name": "Masjid Al-Umm",
+"kind": "masjid",
+"lat": 2.944067,
+"lng": 101.770841,
+"capacity": null
+},
+{
+"osm_ref": "way/312169431",
+"name": "Masjid Al-Wathiqu Billah Tuanku Mizan Zainal Abidin",
+"kind": "masjid",
+"lat": 3.068176,
+"lng": 101.502852,
+"capacity": null
+},
+{
+"osm_ref": "way/807686601",
+"name": "Masjid Al-ubudiah",
+"kind": "masjid",
+"lat": 3.179344,
+"lng": 101.651702,
+"capacity": null
+},
+{
+"osm_ref": "way/1524882152",
+"name": "Masjid Alam Impian",
+"kind": "masjid",
+"lat": 3.025984,
+"lng": 101.518063,
+"capacity": null
+},
+{
+"osm_ref": "way/675146777",
+"name": "Masjid Amaniah",
+"kind": "masjid",
+"lat": 3.213166,
+"lng": 101.634501,
+"capacity": null
+},
+{
+"osm_ref": "way/703032180",
+"name": "Masjid Aminah Al-Muhairi",
+"kind": "masjid",
+"lat": 3.112485,
+"lng": 101.613546,
+"capacity": null
+},
+{
+"osm_ref": "way/1207447422",
+"name": "Masjid Amru Ibn Al ‘As Bandar Baru Sentul",
+"kind": "masjid",
+"lat": 3.179717,
+"lng": 101.698758,
+"capacity": null
+},
+{
+"osm_ref": "node/4832808727",
+"name": "Masjid An-Naim",
+"kind": "masjid",
+"lat": 2.972503,
+"lng": 101.516546,
+"capacity": null
+},
+{
+"osm_ref": "way/608537793",
+"name": "Masjid An-Nawawi",
+"kind": "masjid",
+"lat": 3.035458,
+"lng": 101.400826,
+"capacity": null
+},
+{
+"osm_ref": "way/498275956",
+"name": "Masjid An-Nur",
+"kind": "masjid",
+"lat": 3.057311,
+"lng": 101.576575,
+"capacity": null
+},
+{
+"osm_ref": "way/555494665",
+"name": "Masjid An-Nur",
+"kind": "masjid",
+"lat": 3.090934,
+"lng": 101.58178,
+"capacity": null
+},
+{
+"osm_ref": "way/1126848762",
+"name": "Masjid An-Nur",
+"kind": "masjid",
+"lat": 3.047834,
+"lng": 101.490702,
+"capacity": null
+},
+{
+"osm_ref": "way/1576180814",
+"name": "Masjid An-Nur",
+"kind": "masjid",
+"lat": 2.6752,
+"lng": 101.68495,
+"capacity": null
+},
+{
+"osm_ref": "node/9498022873",
+"name": "Masjid An-Nur Kampung Melayu Subang",
+"kind": "masjid",
+"lat": 3.150199,
+"lng": 101.532393,
+"capacity": null
+},
+{
+"osm_ref": "way/880005969",
+"name": "Masjid An-Nur Muhammadiah",
+"kind": "masjid",
+"lat": 3.021074,
+"lng": 101.544452,
+"capacity": null
+},
+{
+"osm_ref": "way/689759138",
+"name": "Masjid Anas bin Malik",
+"kind": "masjid",
+"lat": 3.231252,
+"lng": 101.666036,
+"capacity": null
+},
+{
+"osm_ref": "way/507430115",
+"name": "Masjid Angkatan Tentera",
+"kind": "masjid",
+"lat": 3.058257,
+"lng": 101.717051,
+"capacity": null
+},
+{
+"osm_ref": "way/1431694978",
+"name": "Masjid Annur Wira Damai",
+"kind": "masjid",
+"lat": 3.24923,
+"lng": 101.687722,
+"capacity": null
+},
+{
+"osm_ref": "way/1262343967",
+"name": "Masjid Ar-Rahah",
+"kind": "masjid",
+"lat": 3.113713,
+"lng": 101.668964,
+"capacity": null
+},
+{
+"osm_ref": "way/415413451",
+"name": "Masjid Ar-Rahimah",
+"kind": "masjid",
+"lat": 3.144902,
+"lng": 101.73778,
+"capacity": null
+},
+{
+"osm_ref": "way/1298042808",
+"name": "Masjid Ar-Rahimin Telok Menegon",
+"kind": "masjid",
+"lat": 3.032954,
+"lng": 101.47777,
+"capacity": null
+},
+{
+"osm_ref": "way/763337543",
+"name": "Masjid Ar-Rahmah",
+"kind": "masjid",
+"lat": 3.08613,
+"lng": 101.61727,
+"capacity": null
+},
+{
+"osm_ref": "relation/17086858",
+"name": "Masjid Ar-Rahmah",
+"kind": "masjid",
+"lat": 3.129203,
+"lng": 101.63163,
+"capacity": null
+},
+{
+"osm_ref": "way/358005989",
+"name": "Masjid Ar-Rahman",
+"kind": "masjid",
+"lat": 3.117925,
+"lng": 101.662768,
+"capacity": null
+},
+{
+"osm_ref": "way/386119822",
+"name": "Masjid Ar-Rahman",
+"kind": "masjid",
+"lat": 3.09844,
+"lng": 101.61725,
+"capacity": null
+},
+{
+"osm_ref": "way/491606734",
+"name": "Masjid Ar-Rahman",
+"kind": "masjid",
+"lat": 3.165402,
+"lng": 101.881233,
+"capacity": null
+},
+{
+"osm_ref": "way/930211258",
+"name": "Masjid Ar-Rahman",
+"kind": "masjid",
+"lat": 3.004543,
+"lng": 101.423006,
+"capacity": null
+},
+{
+"osm_ref": "node/10302079234",
+"name": "Masjid Ar-Raudhah",
+"kind": "masjid",
+"lat": 2.672349,
+"lng": 101.667441,
+"capacity": null
+},
+{
+"osm_ref": "way/703367607",
+"name": "Masjid Ar-Redha",
+"kind": "masjid",
+"lat": 2.86947,
+"lng": 101.730615,
+"capacity": null
+},
+{
+"osm_ref": "way/442902509",
+"name": "Masjid Ara Damansara",
+"kind": "masjid",
+"lat": 3.11711,
+"lng": 101.583899,
+"capacity": null
+},
+{
+"osm_ref": "node/1795202470",
+"name": "Masjid As Solihin",
+"kind": "masjid",
+"lat": 3.053851,
+"lng": 101.49041,
+"capacity": null
+},
+{
+"osm_ref": "way/659540014",
+"name": "Masjid As Syakirin",
+"kind": "masjid",
+"lat": 3.157285,
+"lng": 101.716285,
+"capacity": null
+},
+{
+"osm_ref": "way/702396461",
+"name": "Masjid As Syakirin",
+"kind": "masjid",
+"lat": 2.885034,
+"lng": 101.722442,
+"capacity": null
+},
+{
+"osm_ref": "way/713016942",
+"name": "Masjid As Syakirin",
+"kind": "masjid",
+"lat": 3.218041,
+"lng": 101.7123,
+"capacity": null
+},
+{
+"osm_ref": "node/313044458",
+"name": "Masjid As-Saadah",
+"kind": "masjid",
+"lat": 3.001158,
+"lng": 101.811214,
+"capacity": null
+},
+{
+"osm_ref": "way/508821531",
+"name": "Masjid As-Saadah",
+"kind": "masjid",
+"lat": 3.026065,
+"lng": 101.375435,
+"capacity": null
+},
+{
+"osm_ref": "way/424882044",
+"name": "Masjid As-Salam",
+"kind": "masjid",
+"lat": 3.009618,
+"lng": 101.607748,
+"capacity": null
+},
+{
+"osm_ref": "way/591384117",
+"name": "Masjid As-Salam",
+"kind": "masjid",
+"lat": 3.078101,
+"lng": 101.643821,
+"capacity": null
+},
+{
+"osm_ref": "way/544633969",
+"name": "Masjid As-Sobirin",
+"kind": "masjid",
+"lat": 3.202814,
+"lng": 101.753072,
+"capacity": null
+},
+{
+"osm_ref": "relation/12322404",
+"name": "Masjid As-Syariff",
+"kind": "masjid",
+"lat": 3.137112,
+"lng": 101.436977,
+"capacity": null
+},
+{
+"osm_ref": "node/2935650691",
+"name": "Masjid Asy - Syabab",
+"kind": "masjid",
+"lat": 3.134089,
+"lng": 101.836606,
+"capacity": null
+},
+{
+"osm_ref": "way/258068260",
+"name": "Masjid Asy-Syakirin",
+"kind": "masjid",
+"lat": 2.98103,
+"lng": 101.611041,
+"capacity": null
+},
+{
+"osm_ref": "way/1044813666",
+"name": "Masjid Asy-Syarif",
+"kind": "masjid",
+"lat": 3.027956,
+"lng": 101.725424,
+"capacity": null
+},
+{
+"osm_ref": "way/283543791",
+"name": "Masjid At-Taqwa",
+"kind": "masjid",
+"lat": 3.146164,
+"lng": 101.629802,
+"capacity": null
+},
+{
+"osm_ref": "way/792579241",
+"name": "Masjid At-Taqwa",
+"kind": "masjid",
+"lat": 2.880429,
+"lng": 101.80955,
+"capacity": null
+},
+{
+"osm_ref": "way/1120972223",
+"name": "Masjid At-Taqwa",
+"kind": "masjid",
+"lat": 3.162137,
+"lng": 101.41469,
+"capacity": null
+},
+{
+"osm_ref": "way/816920886",
+"name": "Masjid At-Taqwa Desa Serdang",
+"kind": "masjid",
+"lat": 3.009982,
+"lng": 101.732656,
+"capacity": null
+},
+{
+"osm_ref": "way/236165581",
+"name": "Masjid At-Taqwa Desa Subang Permai",
+"kind": "masjid",
+"lat": 3.141086,
+"lng": 101.526368,
+"capacity": null
+},
+{
+"osm_ref": "way/588282181",
+"name": "Masjid Az-Zahrawi",
+"kind": "masjid",
+"lat": 3.170506,
+"lng": 101.702859,
+"capacity": null
+},
+{
+"osm_ref": "way/1046569140",
+"name": "Masjid Badariah Kampung Batu 12",
+"kind": "masjid",
+"lat": 3.144135,
+"lng": 101.354189,
+"capacity": null
+},
+{
+"osm_ref": "way/202979855",
+"name": "Masjid Baitul Amin",
+"kind": "masjid",
+"lat": 3.028021,
+"lng": 101.626276,
+"capacity": null
+},
+{
+"osm_ref": "way/1229748319",
+"name": "Masjid Baitul Mahabbah",
+"kind": "masjid",
+"lat": 3.020791,
+"lng": 101.568626,
+"capacity": null
+},
+{
+"osm_ref": "node/14356757536",
+"name": "Masjid Baiturrahman Alam Sari",
+"kind": "masjid",
+"lat": 2.926086,
+"lng": 101.797422,
+"capacity": null
+},
+{
+"osm_ref": "relation/9075837",
+"name": "Masjid Bandar Baru Ampang",
+"kind": "masjid",
+"lat": 3.138068,
+"lng": 101.769801,
+"capacity": null
+},
+{
+"osm_ref": "way/1424801901",
+"name": "Masjid Bandar Baru Sungai Buloh",
+"kind": "masjid",
+"lat": 3.201216,
+"lng": 101.558143,
+"capacity": null
+},
+{
+"osm_ref": "way/579280692",
+"name": "Masjid Bandar Bukit Puchong",
+"kind": "masjid",
+"lat": 2.980698,
+"lng": 101.621283,
+"capacity": null
+},
+{
+"osm_ref": "way/366077192",
+"name": "Masjid Bandar Diraja Klang Utara",
+"kind": "masjid",
+"lat": 3.047716,
+"lng": 101.445723,
+"capacity": null
+},
+{
+"osm_ref": "node/5597445406",
+"name": "Masjid Bandar Rinching Seksyen 3",
+"kind": "masjid",
+"lat": 2.929148,
+"lng": 101.845377,
+"capacity": null
+},
+{
+"osm_ref": "way/1383084094",
+"name": "Masjid Bandar Seri Putra",
+"kind": "masjid",
+"lat": 2.887513,
+"lng": 101.788363,
+"capacity": null
+},
+{
+"osm_ref": "way/897046985",
+"name": "Masjid Bandar Tasik Puteri",
+"kind": "masjid",
+"lat": 3.290896,
+"lng": 101.474837,
+"capacity": null
+},
+{
+"osm_ref": "way/406135414",
+"name": "Masjid Bandar Tun Hussin Onn",
+"kind": "masjid",
+"lat": 3.048478,
+"lng": 101.760414,
+"capacity": null
+},
+{
+"osm_ref": "way/1219273149",
+"name": "Masjid Bandar Utama",
+"kind": "masjid",
+"lat": 3.125915,
+"lng": 101.606709,
+"capacity": null
+},
+{
+"osm_ref": "node/2935650693",
+"name": "Masjid Batu 3",
+"kind": "masjid",
+"lat": 2.915783,
+"lng": 101.818067,
+"capacity": null
+},
+{
+"osm_ref": "way/550212917",
+"name": "Masjid Bilal bin Rabah",
+"kind": "masjid",
+"lat": 3.221111,
+"lng": 101.695263,
+"capacity": null
+},
+{
+"osm_ref": "way/583112237",
+"name": "Masjid Bukit Aman",
+"kind": "masjid",
+"lat": 3.147608,
+"lng": 101.688603,
+"capacity": null
+},
+{
+"osm_ref": "way/579178712",
+"name": "Masjid Bukit Antarabangsa",
+"kind": "masjid",
+"lat": 3.1776,
+"lng": 101.768944,
+"capacity": null
+},
+{
+"osm_ref": "way/604113904",
+"name": "Masjid Bukit Indah",
+"kind": "masjid",
+"lat": 3.15466,
+"lng": 101.775737,
+"capacity": null
+},
+{
+"osm_ref": "way/1419350724",
+"name": "Masjid Bukit Kapar 2",
+"kind": "masjid",
+"lat": 3.177502,
+"lng": 101.433004,
+"capacity": null
+},
+{
+"osm_ref": "way/26456731",
+"name": "Masjid Bulatan Pahang",
+"kind": "masjid",
+"lat": 3.174602,
+"lng": 101.698291,
+"capacity": null
+},
+{
+"osm_ref": "way/544517761",
+"name": "Masjid Cahaya Iman",
+"kind": "masjid",
+"lat": 3.329265,
+"lng": 101.526471,
+"capacity": null
+},
+{
+"osm_ref": "way/794395471",
+"name": "Masjid Cyber 10",
+"kind": "masjid",
+"lat": 2.900792,
+"lng": 101.632277,
+"capacity": null
+},
+{
+"osm_ref": "way/1158914504",
+"name": "Masjid Damansara Perdana",
+"kind": "masjid",
+"lat": 3.173257,
+"lng": 101.61781,
+"capacity": null
+},
+{
+"osm_ref": "way/537180681",
+"name": "Masjid Darul Ehsan",
+"kind": "masjid",
+"lat": 3.080474,
+"lng": 101.585693,
+"capacity": null
+},
+{
+"osm_ref": "way/1296417923",
+"name": "Masjid Darul Ehsan",
+"kind": "masjid",
+"lat": 3.168137,
+"lng": 101.765056,
+"capacity": null
+},
+{
+"osm_ref": "way/759115195",
+"name": "Masjid Darussalam",
+"kind": "masjid",
+"lat": 3.006071,
+"lng": 101.619307,
+"capacity": null
+},
+{
+"osm_ref": "node/1694985224",
+"name": "Masjid Dato' Dagang",
+"kind": "masjid",
+"lat": 3.028952,
+"lng": 101.46125,
+"capacity": null
+},
+{
+"osm_ref": "relation/17069640",
+"name": "Masjid Dato' Haji Kamaruddin",
+"kind": "masjid",
+"lat": 3.094932,
+"lng": 101.626352,
+"capacity": null
+},
+{
+"osm_ref": "way/1030434016",
+"name": "Masjid Denai Alam",
+"kind": "masjid",
+"lat": 3.162336,
+"lng": 101.510127,
+"capacity": null
+},
+{
+"osm_ref": "way/712620260",
+"name": "Masjid DiRaja Sultan Sulaiman",
+"kind": "masjid",
+"lat": 3.034425,
+"lng": 101.450519,
+"capacity": null
+},
+{
+"osm_ref": "node/8119252102",
+"name": "Masjid Hidayatul Muttaqin",
+"kind": "masjid",
+"lat": 2.979837,
+"lng": 101.566502,
+"capacity": null
+},
+{
+"osm_ref": "way/901861474",
+"name": "Masjid Himmatul 'Aliyah",
+"kind": "masjid",
+"lat": 2.991244,
+"lng": 101.50188,
+"capacity": null
+},
+{
+"osm_ref": "node/2359820881",
+"name": "Masjid Hospital Sungai Buloh",
+"kind": "masjid",
+"lat": 3.218513,
+"lng": 101.596754,
+"capacity": null
+},
+{
+"osm_ref": "way/1052443857",
+"name": "Masjid Ibn Sina",
+"kind": "masjid",
+"lat": 3.18537,
+"lng": 101.70593,
+"capacity": null
+},
+{
+"osm_ref": "way/1450695258",
+"name": "Masjid Ibnu Abbas",
+"kind": "masjid",
+"lat": 3.210095,
+"lng": 101.716853,
+"capacity": null
+},
+{
+"osm_ref": "way/990083123",
+"name": "Masjid Ikram",
+"kind": "masjid",
+"lat": 2.97649,
+"lng": 101.738003,
+"capacity": null
+},
+{
+"osm_ref": "way/24522088",
+"name": "Masjid India",
+"kind": "masjid",
+"lat": 3.151676,
+"lng": 101.696345,
+"capacity": null
+},
+{
+"osm_ref": "way/831791132",
+"name": "Masjid India Kajang",
+"kind": "masjid",
+"lat": 2.985304,
+"lng": 101.790016,
+"capacity": null
+},
+{
+"osm_ref": "way/712620261",
+"name": "Masjid India Muslim Tengku Kelana",
+"kind": "masjid",
+"lat": 3.041955,
+"lng": 101.447183,
+"capacity": null
+},
+{
+"osm_ref": "way/497790832",
+"name": "Masjid Jameatus Solehah",
+"kind": "masjid",
+"lat": 2.858202,
+"lng": 101.678987,
+"capacity": null
+},
+{
+"osm_ref": "way/659511483",
+"name": "Masjid Jamek Abdullah Hukum",
+"kind": "masjid",
+"lat": 3.120763,
+"lng": 101.674819,
+"capacity": null
+},
+{
+"osm_ref": "way/265360791",
+"name": "Masjid Jamek Al-Amaniah",
+"kind": "masjid",
+"lat": 3.236032,
+"lng": 101.674454,
+"capacity": null
+},
+{
+"osm_ref": "node/2533213394",
+"name": "Masjid Jamek Al-Hikmah",
+"kind": "masjid",
+"lat": 3.254657,
+"lng": 101.550225,
+"capacity": null
+},
+{
+"osm_ref": "way/555007805",
+"name": "Masjid Jamek Al-Khadijiah",
+"kind": "masjid",
+"lat": 3.097713,
+"lng": 101.669226,
+"capacity": null
+},
+{
+"osm_ref": "way/276157202",
+"name": "Masjid Jamek Al-Rahimiah",
+"kind": "masjid",
+"lat": 3.022421,
+"lng": 101.443165,
+"capacity": null
+},
+{
+"osm_ref": "way/29445807",
+"name": "Masjid Jamek Alam Shah",
+"kind": "masjid",
+"lat": 3.135102,
+"lng": 101.718271,
+"capacity": null
+},
+{
+"osm_ref": "way/237222404",
+"name": "Masjid Jamek Bandar Teknologi Kajang",
+"kind": "masjid",
+"lat": 2.968334,
+"lng": 101.825557,
+"capacity": null
+},
+{
+"osm_ref": "way/758921752",
+"name": "Masjid Jamek Batu 14 Puchong",
+"kind": "masjid",
+"lat": 2.993989,
+"lng": 101.6247,
+"capacity": null
+},
+{
+"osm_ref": "way/1009824602",
+"name": "Masjid Jamek Batu Arang",
+"kind": "masjid",
+"lat": 3.318045,
+"lng": 101.470827,
+"capacity": null
+},
+{
+"osm_ref": "way/201617033",
+"name": "Masjid Jamek Batu Dua Belas Puchong",
+"kind": "masjid",
+"lat": 3.019715,
+"lng": 101.613665,
+"capacity": null
+},
+{
+"osm_ref": "way/942836121",
+"name": "Masjid Jamek Cina Muslim Klang",
+"kind": "masjid",
+"lat": 2.999945,
+"lng": 101.444336,
+"capacity": null
+},
+{
+"osm_ref": "way/449722695",
+"name": "Masjid Jamek FRIM",
+"kind": "masjid",
+"lat": 3.235732,
+"lng": 101.631457,
+"capacity": null
+},
+{
+"osm_ref": "way/27259052",
+"name": "Masjid Jamek Fastabiqul Khayrat",
+"kind": "masjid",
+"lat": 3.059291,
+"lng": 101.557421,
+"capacity": null
+},
+{
+"osm_ref": "way/1052699257",
+"name": "Masjid Jamek Ibnu Khaldun",
+"kind": "masjid",
+"lat": 3.064243,
+"lng": 101.709292,
+"capacity": null
+},
+{
+"osm_ref": "way/1215772513",
+"name": "Masjid Jamek Kampung Baru",
+"kind": "masjid",
+"lat": 3.164264,
+"lng": 101.703413,
+"capacity": null
+},
+{
+"osm_ref": "way/480717734",
+"name": "Masjid Jamek Kuala Lumpur",
+"kind": "masjid",
+"lat": 3.148837,
+"lng": 101.695799,
+"capacity": null
+},
+{
+"osm_ref": "way/922973414",
+"name": "Masjid Jamek Pakistan",
+"kind": "masjid",
+"lat": 3.167092,
+"lng": 101.699959,
+"capacity": null
+},
+{
+"osm_ref": "way/457131098",
+"name": "Masjid Jamek Pekan Sungai Buloh",
+"kind": "masjid",
+"lat": 3.207208,
+"lng": 101.578117,
+"capacity": null
+},
+{
+"osm_ref": "way/1309044989",
+"name": "Masjid Jamek Petaling",
+"kind": "masjid",
+"lat": 3.076511,
+"lng": 101.66174,
+"capacity": null
+},
+{
+"osm_ref": "way/1369884088",
+"name": "Masjid Jamek Raja Tun Uda",
+"kind": "masjid",
+"lat": 3.061474,
+"lng": 101.507956,
+"capacity": null
+},
+{
+"osm_ref": "way/446674543",
+"name": "Masjid Jamek Saad Abi Waqqas",
+"kind": "masjid",
+"lat": 3.201357,
+"lng": 101.702534,
+"capacity": null
+},
+{
+"osm_ref": "way/553166994",
+"name": "Masjid Jamek Seri Petaling",
+"kind": "masjid",
+"lat": 3.068867,
+"lng": 101.688925,
+"capacity": null
+},
+{
+"osm_ref": "node/2505644712",
+"name": "Masjid Jamek Sg Serai",
+"kind": "masjid",
+"lat": 3.28304,
+"lng": 101.546853,
+"capacity": null
+},
+{
+"osm_ref": "way/974522024",
+"name": "Masjid Jamek Sultan Abdul Aziz",
+"kind": "masjid",
+"lat": 3.090745,
+"lng": 101.650516,
+"capacity": null
+},
+{
+"osm_ref": "way/1245177257",
+"name": "Masjid Jamek Sungai Plong",
+"kind": "masjid",
+"lat": 3.210789,
+"lng": 101.534702,
+"capacity": null
+},
+{
+"osm_ref": "way/337173048",
+"name": "Masjid Jamek Tengku Abdul Aziz Shah",
+"kind": "masjid",
+"lat": 3.162667,
+"lng": 101.625879,
+"capacity": null
+},
+{
+"osm_ref": "way/568506692",
+"name": "Masjid Jamiatus Solahiah",
+"kind": "masjid",
+"lat": 3.253567,
+"lng": 101.67487,
+"capacity": null
+},
+{
+"osm_ref": "way/1063471271",
+"name": "Masjid Jamiul Ehsan",
+"kind": "masjid",
+"lat": 3.203303,
+"lng": 101.514789,
+"capacity": null
+},
+{
+"osm_ref": "way/1250750367",
+"name": "Masjid Jamiul Ehsan",
+"kind": "masjid",
+"lat": 3.187835,
+"lng": 101.702613,
+"capacity": null
+},
+{
+"osm_ref": "way/793210862",
+"name": "Masjid Jamiul Hasaniah",
+"kind": "masjid",
+"lat": 3.066499,
+"lng": 101.424433,
+"capacity": null
+},
+{
+"osm_ref": "way/329659115",
+"name": "Masjid Jamiul-Huda",
+"kind": "masjid",
+"lat": 3.152372,
+"lng": 101.761231,
+"capacity": null
+},
+{
+"osm_ref": "way/712462314",
+"name": "Masjid Jamiurrahmah",
+"kind": "masjid",
+"lat": 2.914749,
+"lng": 101.711433,
+"capacity": null
+},
+{
+"osm_ref": "way/170240025",
+"name": "Masjid Jumhuriah",
+"kind": "masjid",
+"lat": 3.082403,
+"lng": 101.637721,
+"capacity": null
+},
+{
+"osm_ref": "way/169543767",
+"name": "Masjid Kajang",
+"kind": "masjid",
+"lat": 2.997487,
+"lng": 101.788465,
+"capacity": null
+},
+{
+"osm_ref": "node/1516055679",
+"name": "Masjid Kampung Abu Bakar Baginda",
+"kind": "masjid",
+"lat": 2.956468,
+"lng": 101.730063,
+"capacity": null
+},
+{
+"osm_ref": "way/1409242753",
+"name": "Masjid Kampung Klang Gate Baru",
+"kind": "masjid",
+"lat": 3.215842,
+"lng": 101.739368,
+"capacity": null
+},
+{
+"osm_ref": "node/7991204751",
+"name": "Masjid Kampung Kuantan",
+"kind": "masjid",
+"lat": 3.041384,
+"lng": 101.458729,
+"capacity": null
+},
+{
+"osm_ref": "way/1382783292",
+"name": "Masjid Kampung Melayu Batu 16 Rawang",
+"kind": "masjid",
+"lat": 3.306289,
+"lng": 101.594812,
+"capacity": null
+},
+{
+"osm_ref": "way/831791133",
+"name": "Masjid Kampung Pendamar",
+"kind": "masjid",
+"lat": 2.979102,
+"lng": 101.431591,
+"capacity": null
+},
+{
+"osm_ref": "way/924647342",
+"name": "Masjid Kampung Raja Uda",
+"kind": "masjid",
+"lat": 3.017629,
+"lng": 101.413026,
+"capacity": null
+},
+{
+"osm_ref": "node/8105361431",
+"name": "Masjid Kampung Sri Aman",
+"kind": "masjid",
+"lat": 2.986311,
+"lng": 101.586298,
+"capacity": null
+},
+{
+"osm_ref": "way/27287980",
+"name": "Masjid Kampung Tunku",
+"kind": "masjid",
+"lat": 3.103779,
+"lng": 101.619692,
+"capacity": null
+},
+{
+"osm_ref": "node/4901578186",
+"name": "Masjid Kariah Kampung Jawa",
+"kind": "masjid",
+"lat": 3.16715,
+"lng": 101.852648,
+"capacity": null
+},
+{
+"osm_ref": "way/1380362876",
+"name": "Masjid Kariah Kampung Kuala Pajam",
+"kind": "masjid",
+"lat": 2.871403,
+"lng": 101.843644,
+"capacity": null
+},
+{
+"osm_ref": "node/11051531467",
+"name": "Masjid Kariah Kampung Pasir Baru",
+"kind": "masjid",
+"lat": 3.003698,
+"lng": 101.871289,
+"capacity": null
+},
+{
+"osm_ref": "way/633022438",
+"name": "Masjid Kg. Nakhoda",
+"kind": "masjid",
+"lat": 3.249729,
+"lng": 101.677841,
+"capacity": null
+},
+{
+"osm_ref": "way/509103105",
+"name": "Masjid Kiayi Haji Abdullah Umar",
+"kind": "masjid",
+"lat": 3.079802,
+"lng": 101.40551,
+"capacity": null
+},
+{
+"osm_ref": "way/371996439",
+"name": "Masjid Kolej Islam Malaya",
+"kind": "masjid",
+"lat": 3.119047,
+"lng": 101.641021,
+"capacity": null
+},
+{
+"osm_ref": "way/946074446",
+"name": "Masjid Kompleks Pertanian Serdang",
+"kind": "masjid",
+"lat": 2.99578,
+"lng": 101.700893,
+"capacity": null
+},
+{
+"osm_ref": "way/823493799",
+"name": "Masjid Kota Damansara",
+"kind": "masjid",
+"lat": 3.161622,
+"lng": 101.587212,
+"capacity": null
+},
+{
+"osm_ref": "node/8009569365",
+"name": "Masjid Kota Raja",
+"kind": "masjid",
+"lat": 3.022878,
+"lng": 101.459883,
+"capacity": null
+},
+{
+"osm_ref": "way/908115599",
+"name": "Masjid Lapangan Terbang Sultan Abdul Aziz Shah",
+"kind": "masjid",
+"lat": 3.119947,
+"lng": 101.564494,
+"capacity": null
+},
+{
+"osm_ref": "way/555039114",
+"name": "Masjid Madrasah Raudhatul Muttaqin",
+"kind": "masjid",
+"lat": 3.192159,
+"lng": 101.696037,
+"capacity": null
+},
+{
+"osm_ref": "way/1506836706",
+"name": "Masjid Mahmoodiah",
+"kind": "masjid",
+"lat": 2.9185,
+"lng": 101.695001,
+"capacity": null
+},
+{
+"osm_ref": "node/2427858048",
+"name": "Masjid Manbaeil Uloom",
+"kind": "masjid",
+"lat": 3.026444,
+"lng": 101.761236,
+"capacity": null
+},
+{
+"osm_ref": "way/581759796",
+"name": "Masjid Meranti",
+"kind": "masjid",
+"lat": 2.969225,
+"lng": 101.640695,
+"capacity": null
+},
+{
+"osm_ref": "way/481140121",
+"name": "Masjid Mu'adz bin Jabal",
+"kind": "masjid",
+"lat": 3.178278,
+"lng": 101.737909,
+"capacity": null
+},
+{
+"osm_ref": "way/1231284967",
+"name": "Masjid Nahdatuddiniah",
+"kind": "masjid",
+"lat": 3.077592,
+"lng": 101.707544,
+"capacity": null
+},
+{
+"osm_ref": "way/908705944",
+"name": "Masjid Nahdhah Al-Islam",
+"kind": "masjid",
+"lat": 3.052631,
+"lng": 101.522348,
+"capacity": null
+},
+{
+"osm_ref": "way/585264338",
+"name": "Masjid Negara",
+"kind": "masjid",
+"lat": 3.141972,
+"lng": 101.691678,
+"capacity": null
+},
+{
+"osm_ref": "way/304047460",
+"name": "Masjid Nurul Amin",
+"kind": "masjid",
+"lat": 3.029767,
+"lng": 101.403205,
+"capacity": null
+},
+{
+"osm_ref": "way/804547607",
+"name": "Masjid Nurul Amin",
+"kind": "masjid",
+"lat": 3.217073,
+"lng": 101.514773,
+"capacity": null
+},
+{
+"osm_ref": "node/2111967488",
+"name": "Masjid Nurul Ehsan",
+"kind": "masjid",
+"lat": 3.05859,
+"lng": 101.762956,
+"capacity": null
+},
+{
+"osm_ref": "way/236220666",
+"name": "Masjid Nurul Ehsan",
+"kind": "masjid",
+"lat": 3.080126,
+"lng": 101.628364,
+"capacity": null
+},
+{
+"osm_ref": "way/167159416",
+"name": "Masjid Nurul Hidayah",
+"kind": "masjid",
+"lat": 3.254239,
+"lng": 101.524404,
+"capacity": null
+},
+{
+"osm_ref": "way/360641366",
+"name": "Masjid Nurul Hidayah",
+"kind": "masjid",
+"lat": 3.144863,
+"lng": 101.748059,
+"capacity": null
+},
+{
+"osm_ref": "way/893286308",
+"name": "Masjid Nurul Iman",
+"kind": "masjid",
+"lat": 3.014706,
+"lng": 101.5889,
+"capacity": null
+},
+{
+"osm_ref": "way/1136639700",
+"name": "Masjid Nurul Iman",
+"kind": "masjid",
+"lat": 3.315492,
+"lng": 101.578279,
+"capacity": null
+},
+{
+"osm_ref": "way/507679627",
+"name": "Masjid Nurul Islam",
+"kind": "masjid",
+"lat": 3.150595,
+"lng": 101.744714,
+"capacity": null
+},
+{
+"osm_ref": "node/2700783102",
+"name": "Masjid Nurul Jannah",
+"kind": "masjid",
+"lat": 3.120736,
+"lng": 101.433262,
+"capacity": null
+},
+{
+"osm_ref": "way/906992222",
+"name": "Masjid Nurul Yaqin",
+"kind": "masjid",
+"lat": 3.092001,
+"lng": 101.603044,
+"capacity": null
+},
+{
+"osm_ref": "way/185945545",
+"name": "Masjid Nurus Saadah",
+"kind": "masjid",
+"lat": 3.109507,
+"lng": 101.753554,
+"capacity": null
+},
+{
+"osm_ref": "node/5264932329",
+"name": "Masjid PGA",
+"kind": "masjid",
+"lat": 2.933843,
+"lng": 101.855698,
+"capacity": null
+},
+{
+"osm_ref": "way/967146949",
+"name": "Masjid Pakistan Sentul",
+"kind": "masjid",
+"lat": 3.183087,
+"lng": 101.690482,
+"capacity": null
+},
+{
+"osm_ref": "node/2940308530",
+"name": "Masjid Pekan Bangi",
+"kind": "masjid",
+"lat": 2.900596,
+"lng": 101.785487,
+"capacity": null
+},
+{
+"osm_ref": "way/485411080",
+"name": "Masjid Pekan Sepang",
+"kind": "masjid",
+"lat": 2.694509,
+"lng": 101.752281,
+"capacity": null
+},
+{
+"osm_ref": "node/1586661435",
+"name": "Masjid Pekan Sungai Pelek",
+"kind": "masjid",
+"lat": 2.641034,
+"lng": 101.715434,
+"capacity": null
+},
+{
+"osm_ref": "way/1247334801",
+"name": "Masjid Prima Saujana Kajang",
+"kind": "masjid",
+"lat": 3.009049,
+"lng": 101.806247,
+"capacity": null
+},
+{
+"osm_ref": "relation/8518759",
+"name": "Masjid Putra",
+"kind": "masjid",
+"lat": 2.936072,
+"lng": 101.689067,
+"capacity": null
+},
+{
+"osm_ref": "way/900231661",
+"name": "Masjid Putra Heights",
+"kind": "masjid",
+"lat": 2.997423,
+"lng": 101.576452,
+"capacity": null
+},
+{
+"osm_ref": "way/544355967",
+"name": "Masjid Qariah Cheras",
+"kind": "masjid",
+"lat": 3.059254,
+"lng": 101.774616,
+"capacity": null
+},
+{
+"osm_ref": "way/307300624",
+"name": "Masjid RTM",
+"kind": "masjid",
+"lat": 3.111696,
+"lng": 101.672825,
+"capacity": null
+},
+{
+"osm_ref": "node/2940308531",
+"name": "Masjid Raja Alang",
+"kind": "masjid",
+"lat": 2.87402,
+"lng": 101.870535,
+"capacity": null
+},
+{
+"osm_ref": "way/1080495343",
+"name": "Masjid Raja Haji Fi Sabilillah",
+"kind": "masjid",
+"lat": 2.932216,
+"lng": 101.648048,
+"capacity": null
+},
+{
+"osm_ref": "way/485347967",
+"name": "Masjid Raja Muda Musa",
+"kind": "masjid",
+"lat": 2.951135,
+"lng": 101.844878,
+"capacity": null
+},
+{
+"osm_ref": "way/1391315584",
+"name": "Masjid Raudhatul Jannah",
+"kind": "masjid",
+"lat": 2.891097,
+"lng": 101.761195,
+"capacity": null
+},
+{
+"osm_ref": "way/1029976771",
+"name": "Masjid Riadhus Solihin",
+"kind": "masjid",
+"lat": 3.011369,
+"lng": 101.705658,
+"capacity": null
+},
+{
+"osm_ref": "way/308732134",
+"name": "Masjid Riadhussolihin",
+"kind": "masjid",
+"lat": 3.045047,
+"lng": 101.508231,
+"capacity": null
+},
+{
+"osm_ref": "way/762826830",
+"name": "Masjid Ridhwani",
+"kind": "masjid",
+"lat": 3.090523,
+"lng": 101.617728,
+"capacity": null
+},
+{
+"osm_ref": "node/2940308533",
+"name": "Masjid Rinching Hilir",
+"kind": "masjid",
+"lat": 2.902671,
+"lng": 101.810623,
+"capacity": null
+},
+{
+"osm_ref": "node/2940308534",
+"name": "Masjid Rinching Hulu",
+"kind": "masjid",
+"lat": 2.919093,
+"lng": 101.860364,
+"capacity": null
+},
+{
+"osm_ref": "way/468010755",
+"name": "Masjid Saidina Abu Bakar As-Siddiq",
+"kind": "masjid",
+"lat": 3.129537,
+"lng": 101.671889,
+"capacity": null
+},
+{
+"osm_ref": "way/1152623901",
+"name": "Masjid Saidina Ali",
+"kind": "masjid",
+"lat": 3.212493,
+"lng": 101.698383,
+"capacity": null
+},
+{
+"osm_ref": "node/5405665786",
+"name": "Masjid Saidina Hamzah",
+"kind": "masjid",
+"lat": 3.217361,
+"lng": 101.688189,
+"capacity": null
+},
+{
+"osm_ref": "way/383317951",
+"name": "Masjid Saidina Othman Ibnu Affan",
+"kind": "masjid",
+"lat": 3.090856,
+"lng": 101.718176,
+"capacity": null
+},
+{
+"osm_ref": "way/550603110",
+"name": "Masjid Saidina Umar Al-Khattab",
+"kind": "masjid",
+"lat": 3.150057,
+"lng": 101.655163,
+"capacity": null
+},
+{
+"osm_ref": "node/532822070",
+"name": "Masjid Salak Tinggi",
+"kind": "masjid",
+"lat": 2.794666,
+"lng": 101.748317,
+"capacity": null
+},
+{
+"osm_ref": "way/506838348",
+"name": "Masjid Salehuddin Al-Ayyubi",
+"kind": "masjid",
+"lat": 3.222587,
+"lng": 101.720338,
+"capacity": null
+},
+{
+"osm_ref": "way/926660897",
+"name": "Masjid Samadiah",
+"kind": "masjid",
+"lat": 3.004284,
+"lng": 101.400798,
+"capacity": null
+},
+{
+"osm_ref": "way/1475088609",
+"name": "Masjid Saujana Puchong",
+"kind": "masjid",
+"lat": 2.994038,
+"lng": 101.636847,
+"capacity": null
+},
+{
+"osm_ref": "node/4206676295",
+"name": "Masjid Seksyen 7",
+"kind": "masjid",
+"lat": 3.071344,
+"lng": 101.481592,
+"capacity": null
+},
+{
+"osm_ref": "way/1185537509",
+"name": "Masjid Selayang Baru",
+"kind": "masjid",
+"lat": 3.248953,
+"lng": 101.669656,
+"capacity": null
+},
+{
+"osm_ref": "way/1223478754",
+"name": "Masjid Seri Melati",
+"kind": "masjid",
+"lat": 3.240648,
+"lng": 101.652579,
+"capacity": null
+},
+{
+"osm_ref": "node/2941380438",
+"name": "Masjid Sesapan",
+"kind": "masjid",
+"lat": 2.895214,
+"lng": 101.88313,
+"capacity": null
+},
+{
+"osm_ref": "way/1079373131",
+"name": "Masjid Setia Alam",
+"kind": "masjid",
+"lat": 3.104112,
+"lng": 101.443995,
+"capacity": null
+},
+{
+"osm_ref": "way/1022335666",
+"name": "Masjid Sg. Kembung Hulu",
+"kind": "masjid",
+"lat": 2.891048,
+"lng": 101.827047,
+"capacity": null
+},
+{
+"osm_ref": "way/1251037186",
+"name": "Masjid Sirajuddin Al-Anuar",
+"kind": "masjid",
+"lat": 3.072308,
+"lng": 101.442826,
+"capacity": null
+},
+{
+"osm_ref": "way/1137796713",
+"name": "Masjid Subang Bestari U5",
+"kind": "masjid",
+"lat": 3.175175,
+"lng": 101.543274,
+"capacity": null
+},
+{
+"osm_ref": "relation/12356757",
+"name": "Masjid Sultan Abdul Samad",
+"kind": "masjid",
+"lat": 2.787855,
+"lng": 101.676331,
+"capacity": null
+},
+{
+"osm_ref": "way/372850068",
+"name": "Masjid Sultan Haji Ahmad Shah",
+"kind": "masjid",
+"lat": 3.251335,
+"lng": 101.734935,
+"capacity": null
+},
+{
+"osm_ref": "way/661667364",
+"name": "Masjid Sultan Hisamuddin",
+"kind": "masjid",
+"lat": 2.820279,
+"lng": 101.733078,
+"capacity": null
+},
+{
+"osm_ref": "way/613681968",
+"name": "Masjid Sultan Hisamuddin Alam Shah",
+"kind": "masjid",
+"lat": 3.11293,
+"lng": 101.815427,
+"capacity": null
+},
+{
+"osm_ref": "relation/8440923",
+"name": "Masjid Sultan Salahuddin Abdul Aziz Shah",
+"kind": "masjid",
+"lat": 3.079592,
+"lng": 101.520908,
+"capacity": null
+},
+{
+"osm_ref": "way/1301798117",
+"name": "Masjid Sungai Pinang",
+"kind": "masjid",
+"lat": 3.062675,
+"lng": 101.440844,
+"capacity": null
+},
+{
+"osm_ref": "way/702840676",
+"name": "Masjid Sungai Ramal Luar",
+"kind": "masjid",
+"lat": 2.984441,
+"lng": 101.764112,
+"capacity": null
+},
+{
+"osm_ref": "node/2941380441",
+"name": "Masjid Sungai Sekamat",
+"kind": "masjid",
+"lat": 3.020631,
+"lng": 101.775453,
+"capacity": null
+},
+{
+"osm_ref": "way/545617985",
+"name": "Masjid Taman Kosas",
+"kind": "masjid",
+"lat": 3.145843,
+"lng": 101.774373,
+"capacity": null
+},
+{
+"osm_ref": "way/897408934",
+"name": "Masjid Taman Putra Perdana",
+"kind": "masjid",
+"lat": 2.943749,
+"lng": 101.609919,
+"capacity": null
+},
+{
+"osm_ref": "way/792562733",
+"name": "Masjid Taman Rakan",
+"kind": "masjid",
+"lat": 3.035288,
+"lng": 101.783456,
+"capacity": null
+},
+{
+"osm_ref": "way/446327199",
+"name": "Masjid Taman Sri Muda",
+"kind": "masjid",
+"lat": 3.033244,
+"lng": 101.534986,
+"capacity": null
+},
+{
+"osm_ref": "way/899724750",
+"name": "Masjid Taman Subang Perdana",
+"kind": "masjid",
+"lat": 3.152567,
+"lng": 101.543355,
+"capacity": null
+},
+{
+"osm_ref": "way/825876878",
+"name": "Masjid Taman Sutera",
+"kind": "masjid",
+"lat": 3.008341,
+"lng": 101.764933,
+"capacity": null
+},
+{
+"osm_ref": "way/1546923639",
+"name": "Masjid Taman Tun Teja",
+"kind": "masjid",
+"lat": 3.295664,
+"lng": 101.593181,
+"capacity": null
+},
+{
+"osm_ref": "way/309859455",
+"name": "Masjid Taming Jaya",
+"kind": "masjid",
+"lat": 3.024608,
+"lng": 101.738415,
+"capacity": null
+},
+{
+"osm_ref": "way/405965601",
+"name": "Masjid Tengku Ampuan Jemaah",
+"kind": "masjid",
+"lat": 3.099601,
+"lng": 101.538708,
+"capacity": null
+},
+{
+"osm_ref": "way/153787515",
+"name": "Masjid Tengku Kelana Jaya Petra",
+"kind": "masjid",
+"lat": 3.095152,
+"lng": 101.59541,
+"capacity": null
+},
+{
+"osm_ref": "way/361526608",
+"name": "Masjid Tuanku Mizan Zainal Abidin",
+"kind": "masjid",
+"lat": 2.919219,
+"lng": 101.68125,
+"capacity": null
+},
+{
+"osm_ref": "way/502810942",
+"name": "Masjid Tun Abdul Aziz",
+"kind": "masjid",
+"lat": 3.112324,
+"lng": 101.634067,
+"capacity": null
+},
+{
+"osm_ref": "relation/12608602",
+"name": "Masjid UNITEN",
+"kind": "masjid",
+"lat": 2.971994,
+"lng": 101.732281,
+"capacity": null
+},
+{
+"osm_ref": "way/772103594",
+"name": "Masjid UTM",
+"kind": "masjid",
+"lat": 3.1713,
+"lng": 101.720488,
+"capacity": null
+},
+{
+"osm_ref": "way/737577418",
+"name": "Masjid Ubudiah",
+"kind": "masjid",
+"lat": 3.067328,
+"lng": 101.769639,
+"capacity": null
+},
+{
+"osm_ref": "way/1421506337",
+"name": "Masjid Ukay Perdana",
+"kind": "masjid",
+"lat": 3.205906,
+"lng": 101.780321,
+"capacity": null
+},
+{
+"osm_ref": "way/231198923",
+"name": "Masjid Universiti",
+"kind": "masjid",
+"lat": 2.929148,
+"lng": 101.777118,
+"capacity": null
+},
+{
+"osm_ref": "way/122348380",
+"name": "Masjid Universiti Putra Malaysia",
+"kind": "masjid",
+"lat": 3.002092,
+"lng": 101.717033,
+"capacity": null
+},
+{
+"osm_ref": "way/506468090",
+"name": "Masjid Usamah bin Zaid",
+"kind": "masjid",
+"lat": 3.202228,
+"lng": 101.737041,
+"capacity": null
+},
+{
+"osm_ref": "way/779918454",
+"name": "Masjid Wilayah Persekutuan",
+"kind": "masjid",
+"lat": 3.172002,
+"lng": 101.670753,
+"capacity": null
+},
+{
+"osm_ref": "way/911812414",
+"name": "Masjid Zaid bin Thabit",
+"kind": "masjid",
+"lat": 3.077924,
+"lng": 101.714813,
+"capacity": null
+},
+{
+"osm_ref": "way/778444468",
+"name": "Masjid Zakaria",
+"kind": "masjid",
+"lat": 3.251563,
+"lng": 101.722888,
+"capacity": null
+},
+{
+"osm_ref": "way/544346155",
+"name": "Masjid lama Al-Hidayah",
+"kind": "masjid",
+"lat": 3.213586,
+"lng": 101.749313,
+"capacity": null
+},
+{
+"osm_ref": "way/1536904809",
+"name": "Pusat Islam Kampus UiTM Dengkil",
+"kind": "masjid",
+"lat": 2.870714,
+"lng": 101.668138,
+"capacity": null
+},
+{
+"osm_ref": "way/1356675891",
+"name": "Saudi Mosque",
+"kind": "masjid",
+"lat": 3.150497,
+"lng": 101.735437,
+"capacity": null
+},
+{
+"osm_ref": "node/3693657292",
+"name": "Sultan Haji Ahmad Shah Mosque",
+"kind": "masjid",
+"lat": 3.251359,
+"lng": 101.734942,
+"capacity": null
+},
+{
+"osm_ref": "node/13395318092",
+"name": "AL-AMIN",
+"kind": "surau",
+"lat": 3.017647,
+"lng": 101.554222,
+"capacity": null
+},
+{
+"osm_ref": "way/1226381010",
+"name": "Al-Madrasatul Ittifaqiyah",
+"kind": "surau",
+"lat": 3.168953,
+"lng": 101.732865,
+"capacity": null
+},
+{
+"osm_ref": "way/766446181",
+"name": "Aurau Al Iman",
+"kind": "surau",
+"lat": 2.988936,
+"lng": 101.610046,
+"capacity": null
+},
+{
+"osm_ref": "node/1913771501",
+"name": "Islamic Centre",
+"kind": "surau",
+"lat": 2.942566,
+"lng": 101.874755,
+"capacity": null
+},
+{
+"osm_ref": "node/13396903211",
+"name": "MADRASAH ANNURUL MUHAMMADIYAH",
+"kind": "surau",
+"lat": 3.02107,
+"lng": 101.544426,
+"capacity": null
+},
+{
+"osm_ref": "way/1311448482",
+"name": "Maahad Tahfiz Darussalam",
+"kind": "surau",
+"lat": 3.066256,
+"lng": 101.759875,
+"capacity": null
+},
+{
+"osm_ref": "way/926633251",
+"name": "Maahad Tahfiz Dhiya ‘Ul Islah",
+"kind": "surau",
+"lat": 3.183339,
+"lng": 101.722912,
+"capacity": null
+},
+{
+"osm_ref": "way/987712499",
+"name": "Madrasah Ad Diniah",
+"kind": "surau",
+"lat": 3.189616,
+"lng": 101.771562,
+"capacity": null
+},
+{
+"osm_ref": "way/604796066",
+"name": "Madrasah Al Ehsaniah",
+"kind": "surau",
+"lat": 3.147571,
+"lng": 101.778575,
+"capacity": null
+},
+{
+"osm_ref": "node/4730571821",
+"name": "Madrasah Al-Hukmiah",
+"kind": "surau",
+"lat": 3.07488,
+"lng": 101.628957,
+"capacity": null
+},
+{
+"osm_ref": "way/1231330760",
+"name": "Madrasah Al-Ihsaniah",
+"kind": "surau",
+"lat": 3.075112,
+"lng": 101.705142,
+"capacity": null
+},
+{
+"osm_ref": "way/1164368329",
+"name": "Madrasah Al-Ikhwan",
+"kind": "surau",
+"lat": 3.107235,
+"lng": 101.759561,
+"capacity": null
+},
+{
+"osm_ref": "node/11672255464",
+"name": "Madrasah Al-Ikhwaniah",
+"kind": "surau",
+"lat": 3.16191,
+"lng": 101.705791,
+"capacity": null
+},
+{
+"osm_ref": "way/1311560854",
+"name": "Madrasah Al-Insaniyah",
+"kind": "surau",
+"lat": 3.109112,
+"lng": 101.672332,
+"capacity": null
+},
+{
+"osm_ref": "way/1292314385",
+"name": "Madrasah Al-Islah Ad-Diniyah",
+"kind": "surau",
+"lat": 3.209406,
+"lng": 101.647144,
+"capacity": null
+},
+{
+"osm_ref": "way/1149561205",
+"name": "Madrasah Al-Khairiah Salak Selatan",
+"kind": "surau",
+"lat": 3.093212,
+"lng": 101.705076,
+"capacity": null
+},
+{
+"osm_ref": "way/1251953259",
+"name": "Madrasah Al-Muttaqin",
+"kind": "surau",
+"lat": 3.083755,
+"lng": 101.765496,
+"capacity": null
+},
+{
+"osm_ref": "node/12215426875",
+"name": "Madrasah An-Nur",
+"kind": "surau",
+"lat": 3.109211,
+"lng": 101.669767,
+"capacity": null
+},
+{
+"osm_ref": "node/12109365984",
+"name": "Madrasah Ar Raudhah",
+"kind": "surau",
+"lat": 3.096602,
+"lng": 101.717706,
+"capacity": null
+},
+{
+"osm_ref": "way/720903630",
+"name": "Madrasah Ar-Rahmaniah",
+"kind": "surau",
+"lat": 3.141033,
+"lng": 101.744973,
+"capacity": null
+},
+{
+"osm_ref": "node/12126035273",
+"name": "Madrasah Ar-Shadiah",
+"kind": "surau",
+"lat": 3.109793,
+"lng": 101.669036,
+"capacity": null
+},
+{
+"osm_ref": "way/804547427",
+"name": "Madrasah As-Saadah",
+"kind": "surau",
+"lat": 3.203273,
+"lng": 101.730989,
+"capacity": null
+},
+{
+"osm_ref": "way/1098532904",
+"name": "Madrasah Assobirin",
+"kind": "surau",
+"lat": 3.103494,
+"lng": 101.751059,
+"capacity": null
+},
+{
+"osm_ref": "way/389662130",
+"name": "Madrasah Attaufiqiah",
+"kind": "surau",
+"lat": 2.997567,
+"lng": 101.787442,
+"capacity": null
+},
+{
+"osm_ref": "way/1381328287",
+"name": "Madrasah Baqiyathus Salihath",
+"kind": "surau",
+"lat": 3.130731,
+"lng": 101.780809,
+"capacity": null
+},
+{
+"osm_ref": "way/1193295879",
+"name": "Madrasah Hidayahtul Islamiah",
+"kind": "surau",
+"lat": 3.083608,
+"lng": 101.719779,
+"capacity": null
+},
+{
+"osm_ref": "way/983075988",
+"name": "Madrasah Ihsaniah",
+"kind": "surau",
+"lat": 3.158021,
+"lng": 101.760052,
+"capacity": null
+},
+{
+"osm_ref": "way/1487164604",
+"name": "Madrasah Kampung Pandan",
+"kind": "surau",
+"lat": 3.140302,
+"lng": 101.735236,
+"capacity": null
+},
+{
+"osm_ref": "way/1325493942",
+"name": "Madrasah Nazariah Kampung Puah",
+"kind": "surau",
+"lat": 3.194955,
+"lng": 101.701019,
+"capacity": null
+},
+{
+"osm_ref": "node/4753801876",
+"name": "Madrasah Nurul Huda",
+"kind": "surau",
+"lat": 2.989463,
+"lng": 101.767244,
+"capacity": null
+},
+{
+"osm_ref": "node/4717546710",
+"name": "Madrasah Nurulhuda",
+"kind": "surau",
+"lat": 2.862332,
+"lng": 101.63832,
+"capacity": null
+},
+{
+"osm_ref": "node/12202245874",
+"name": "Madrasah Nurulhuda",
+"kind": "surau",
+"lat": 3.121573,
+"lng": 101.67587,
+"capacity": null
+},
+{
+"osm_ref": "way/107918669",
+"name": "Madrasah Persaudaraan Islam",
+"kind": "surau",
+"lat": 3.108099,
+"lng": 101.600655,
+"capacity": null
+},
+{
+"osm_ref": "way/154511369",
+"name": "Madrasah Salahuddin",
+"kind": "surau",
+"lat": 3.108973,
+"lng": 101.629863,
+"capacity": null
+},
+{
+"osm_ref": "way/484132609",
+"name": "Madrasathul Gouthiyyah",
+"kind": "surau",
+"lat": 3.131916,
+"lng": 101.689077,
+"capacity": null
+},
+{
+"osm_ref": "way/1106384764",
+"name": "Madrasatul Hajjah Zubaidah",
+"kind": "surau",
+"lat": 3.077746,
+"lng": 101.653373,
+"capacity": null
+},
+{
+"osm_ref": "way/1205731461",
+"name": "Madrasatul Huda",
+"kind": "surau",
+"lat": 3.118253,
+"lng": 101.766221,
+"capacity": null
+},
+{
+"osm_ref": "way/499716344",
+"name": "Madrasatul Islamiah",
+"kind": "surau",
+"lat": 3.091255,
+"lng": 101.614265,
+"capacity": null
+},
+{
+"osm_ref": "way/720421239",
+"name": "Madrasatul Islamiah",
+"kind": "surau",
+"lat": 3.106226,
+"lng": 101.736139,
+"capacity": null
+},
+{
+"osm_ref": "way/1003321796",
+"name": "Madrasatul Islamiah",
+"kind": "surau",
+"lat": 3.16907,
+"lng": 101.746307,
+"capacity": null
+},
+{
+"osm_ref": "node/9702113412",
+"name": "Madrasatul Kiramah",
+"kind": "surau",
+"lat": 3.168716,
+"lng": 101.726844,
+"capacity": null
+},
+{
+"osm_ref": "node/7741095688",
+"name": "Madrasul Amaliah",
+"kind": "surau",
+"lat": 3.106724,
+"lng": 101.748195,
+"capacity": null
+},
+{
+"osm_ref": "node/3428045782",
+"name": "Musholla",
+"kind": "surau",
+"lat": 3.258483,
+"lng": 101.733231,
+"capacity": null
+},
+{
+"osm_ref": "way/1009973471",
+"name": "Musolla Al-Majid",
+"kind": "surau",
+"lat": 3.121659,
+"lng": 101.652322,
+"capacity": null
+},
+{
+"osm_ref": "way/545144972",
+"name": "Musolla Gemilang",
+"kind": "surau",
+"lat": 3.015816,
+"lng": 101.794768,
+"capacity": null
+},
+{
+"osm_ref": "node/8462953984",
+"name": "Musolla KLIA",
+"kind": "surau",
+"lat": 2.755074,
+"lng": 101.70276,
+"capacity": null
+},
+{
+"osm_ref": "node/11519809409",
+"name": "Musolla Saidina Umar Al-Khatab",
+"kind": "surau",
+"lat": 3.126165,
+"lng": 101.660861,
+"capacity": null
+},
+{
+"osm_ref": "way/1583849493",
+"name": "Musolla Taman Selatan Presint 20",
+"kind": "surau",
+"lat": 2.884899,
+"lng": 101.673769,
+"capacity": null
+},
+{
+"osm_ref": "way/1123583275",
+"name": "Pusat Dakwah Tarbiah Al Ehsan Seksyen 24",
+"kind": "surau",
+"lat": 3.036532,
+"lng": 101.518233,
+"capacity": null
+},
+{
+"osm_ref": "way/369813088",
+"name": "Ruqayyah Musolla",
+"kind": "surau",
+"lat": 3.260017,
+"lng": 101.732536,
+"capacity": null
+},
+{
+"osm_ref": "way/888028801",
+"name": "School Surau",
+"kind": "surau",
+"lat": 2.94189,
+"lng": 101.678523,
+"capacity": null
+},
+{
+"osm_ref": "way/1052658182",
+"name": "Surau AL Hijrah",
+"kind": "surau",
+"lat": 3.204692,
+"lng": 101.672913,
+"capacity": null
+},
+{
+"osm_ref": "way/358005910",
+"name": "Surau API",
+"kind": "surau",
+"lat": 3.132862,
+"lng": 101.657323,
+"capacity": null
+},
+{
+"osm_ref": "way/1312140829",
+"name": "Surau Abdul Rahman Auf",
+"kind": "surau",
+"lat": 2.94111,
+"lng": 101.781676,
+"capacity": null
+},
+{
+"osm_ref": "way/1247407399",
+"name": "Surau Abu Said Al-Khudri",
+"kind": "surau",
+"lat": 3.144915,
+"lng": 101.69713,
+"capacity": null
+},
+{
+"osm_ref": "node/4228108289",
+"name": "Surau Ad Dinniah",
+"kind": "surau",
+"lat": 3.265119,
+"lng": 101.67916,
+"capacity": null
+},
+{
+"osm_ref": "way/883807548",
+"name": "Surau Ad-Dhuha",
+"kind": "surau",
+"lat": 3.178519,
+"lng": 101.578419,
+"capacity": null
+},
+{
+"osm_ref": "way/554814380",
+"name": "Surau Ad-Din",
+"kind": "surau",
+"lat": 3.008887,
+"lng": 101.567267,
+"capacity": null
+},
+{
+"osm_ref": "way/727958334",
+"name": "Surau Ad-Din",
+"kind": "surau",
+"lat": 3.01766,
+"lng": 101.554216,
+"capacity": null
+},
+{
+"osm_ref": "way/145132255",
+"name": "Surau Addeeniah",
+"kind": "surau",
+"lat": 3.112309,
+"lng": 101.654692,
+"capacity": null
+},
+{
+"osm_ref": "way/942854980",
+"name": "Surau Addin",
+"kind": "surau",
+"lat": 3.064766,
+"lng": 101.527726,
+"capacity": null
+},
+{
+"osm_ref": "way/550010502",
+"name": "Surau Ahmad Razali",
+"kind": "surau",
+"lat": 3.175729,
+"lng": 101.617856,
+"capacity": null
+},
+{
+"osm_ref": "way/910713299",
+"name": "Surau Al Abrar",
+"kind": "surau",
+"lat": 3.157639,
+"lng": 101.513433,
+"capacity": null
+},
+{
+"osm_ref": "way/1518636950",
+"name": "Surau Al Aiman",
+"kind": "surau",
+"lat": 2.987802,
+"lng": 101.568646,
+"capacity": null
+},
+{
+"osm_ref": "way/918613909",
+"name": "Surau Al Akidah",
+"kind": "surau",
+"lat": 3.104719,
+"lng": 101.593708,
+"capacity": null
+},
+{
+"osm_ref": "way/1308549258",
+"name": "Surau Al Amin",
+"kind": "surau",
+"lat": 3.016834,
+"lng": 101.777939,
+"capacity": null
+},
+{
+"osm_ref": "way/1308553636",
+"name": "Surau Al Amin",
+"kind": "surau",
+"lat": 3.322316,
+"lng": 101.476604,
+"capacity": null
+},
+{
+"osm_ref": "way/993431082",
+"name": "Surau Al Amirin",
+"kind": "surau",
+"lat": 2.953825,
+"lng": 101.783077,
+"capacity": null
+},
+{
+"osm_ref": "way/1193933707",
+"name": "Surau Al Aula",
+"kind": "surau",
+"lat": 3.087859,
+"lng": 101.719118,
+"capacity": null
+},
+{
+"osm_ref": "way/1120908478",
+"name": "Surau Al Aziziah",
+"kind": "surau",
+"lat": 2.968921,
+"lng": 101.530486,
+"capacity": null
+},
+{
+"osm_ref": "way/602776910",
+"name": "Surau Al Ehsan",
+"kind": "surau",
+"lat": 3.239072,
+"lng": 101.675993,
+"capacity": null
+},
+{
+"osm_ref": "node/4226101693",
+"name": "Surau Al Ehsaniah",
+"kind": "surau",
+"lat": 3.20048,
+"lng": 101.713549,
+"capacity": null
+},
+{
+"osm_ref": "way/937918064",
+"name": "Surau Al Faizin",
+"kind": "surau",
+"lat": 3.100381,
+"lng": 101.383338,
+"capacity": null
+},
+{
+"osm_ref": "way/907999263",
+"name": "Surau Al Falah",
+"kind": "surau",
+"lat": 3.074379,
+"lng": 101.712805,
+"capacity": null
+},
+{
+"osm_ref": "way/910468192",
+"name": "Surau Al Falah",
+"kind": "surau",
+"lat": 3.171813,
+"lng": 101.518265,
+"capacity": null
+},
+{
+"osm_ref": "way/1391533416",
+"name": "Surau Al Falah",
+"kind": "surau",
+"lat": 3.273013,
+"lng": 101.514132,
+"capacity": null
+},
+{
+"osm_ref": "way/1216419607",
+"name": "Surau Al Falah AU4",
+"kind": "surau",
+"lat": 3.198752,
+"lng": 101.757974,
+"capacity": null
+},
+{
+"osm_ref": "way/1207813062",
+"name": "Surau Al Falah TM Cyberjaya",
+"kind": "surau",
+"lat": 2.93077,
+"lng": 101.657762,
+"capacity": null
+},
+{
+"osm_ref": "way/1018279134",
+"name": "Surau Al Firdaus",
+"kind": "surau",
+"lat": 2.912302,
+"lng": 101.738196,
+"capacity": null
+},
+{
+"osm_ref": "way/979298103",
+"name": "Surau Al Hakimin",
+"kind": "surau",
+"lat": 3.146133,
+"lng": 101.7799,
+"capacity": null
+},
+{
+"osm_ref": "node/2523185091",
+"name": "Surau Al Hidayah",
+"kind": "surau",
+"lat": 3.072965,
+"lng": 101.526559,
+"capacity": null
+},
+{
+"osm_ref": "way/133480481",
+"name": "Surau Al Hidayah",
+"kind": "surau",
+"lat": 2.924251,
+"lng": 101.64303,
+"capacity": null
+},
+{
+"osm_ref": "way/934500192",
+"name": "Surau Al Hidayah",
+"kind": "surau",
+"lat": 3.006827,
+"lng": 101.438624,
+"capacity": null
+},
+{
+"osm_ref": "way/1104890331",
+"name": "Surau Al Hidayah",
+"kind": "surau",
+"lat": 3.170949,
+"lng": 101.73951,
+"capacity": null
+},
+{
+"osm_ref": "way/1163911502",
+"name": "Surau Al Hidayah",
+"kind": "surau",
+"lat": 3.16548,
+"lng": 101.714059,
+"capacity": null
+},
+{
+"osm_ref": "way/886373617",
+"name": "Surau Al Hikmah",
+"kind": "surau",
+"lat": 3.068024,
+"lng": 101.580903,
+"capacity": null
+},
+{
+"osm_ref": "way/1269097763",
+"name": "Surau Al Hikmah Suria Ixora",
+"kind": "surau",
+"lat": 3.121664,
+"lng": 101.468405,
+"capacity": null
+},
+{
+"osm_ref": "way/461656098",
+"name": "Surau Al Husna",
+"kind": "surau",
+"lat": 3.006379,
+"lng": 101.688988,
+"capacity": null
+},
+{
+"osm_ref": "way/446975417",
+"name": "Surau Al Ikhlas",
+"kind": "surau",
+"lat": 3.109955,
+"lng": 101.53196,
+"capacity": null
+},
+{
+"osm_ref": "way/778580853",
+"name": "Surau Al Ikhlas Kampung Medan Wira Utama",
+"kind": "surau",
+"lat": 3.204492,
+"lng": 101.679106,
+"capacity": null
+},
+{
+"osm_ref": "way/982215359",
+"name": "Surau Al Ikhlasiah",
+"kind": "surau",
+"lat": 3.152693,
+"lng": 101.765575,
+"capacity": null
+},
+{
+"osm_ref": "way/1040178630",
+"name": "Surau Al Ikhwan",
+"kind": "surau",
+"lat": 2.993235,
+"lng": 101.60466,
+"capacity": null
+},
+{
+"osm_ref": "way/545238958",
+"name": "Surau Al Ikhwan Taman Samudra",
+"kind": "surau",
+"lat": 3.233867,
+"lng": 101.697822,
+"capacity": null
+},
+{
+"osm_ref": "way/1189802473",
+"name": "Surau Al Ikhwaniah",
+"kind": "surau",
+"lat": 3.012609,
+"lng": 101.452713,
+"capacity": null
+},
+{
+"osm_ref": "way/914017744",
+"name": "Surau Al Iman",
+"kind": "surau",
+"lat": 2.942715,
+"lng": 101.671298,
+"capacity": null
+},
+{
+"osm_ref": "way/930260199",
+"name": "Surau Al Insyirah",
+"kind": "surau",
+"lat": 2.999638,
+"lng": 101.429424,
+"capacity": null
+},
+{
+"osm_ref": "node/7405320003",
+"name": "Surau Al Islah",
+"kind": "surau",
+"lat": 2.832696,
+"lng": 101.723692,
+"capacity": null
+},
+{
+"osm_ref": "way/910761000",
+"name": "Surau Al Islah",
+"kind": "surau",
+"lat": 3.152902,
+"lng": 101.519049,
+"capacity": null
+},
+{
+"osm_ref": "way/925421455",
+"name": "Surau Al Islah",
+"kind": "surau",
+"lat": 3.011016,
+"lng": 101.404827,
+"capacity": null
+},
+{
+"osm_ref": "way/913125045",
+"name": "Surau Al Ittifaqiah",
+"kind": "surau",
+"lat": 3.106338,
+"lng": 101.605495,
+"capacity": null
+},
+{
+"osm_ref": "way/1529300870",
+"name": "Surau Al Karimiah",
+"kind": "surau",
+"lat": 3.24778,
+"lng": 101.675693,
+"capacity": null
+},
+{
+"osm_ref": "node/8003185746",
+"name": "Surau Al Kausar",
+"kind": "surau",
+"lat": 3.319237,
+"lng": 101.564882,
+"capacity": null
+},
+{
+"osm_ref": "way/913349253",
+"name": "Surau Al Kauthar",
+"kind": "surau",
+"lat": 3.102986,
+"lng": 101.604315,
+"capacity": null
+},
+{
+"osm_ref": "way/1007180053",
+"name": "Surau Al Khautsar",
+"kind": "surau",
+"lat": 3.242095,
+"lng": 101.7105,
+"capacity": null
+},
+{
+"osm_ref": "way/1320067777",
+"name": "Surau Al Madani",
+"kind": "surau",
+"lat": 2.941743,
+"lng": 101.778528,
+"capacity": null
+},
+{
+"osm_ref": "way/910405528",
+"name": "Surau Al Mahdi",
+"kind": "surau",
+"lat": 3.172101,
+"lng": 101.514647,
+"capacity": null
+},
+{
+"osm_ref": "way/902925024",
+"name": "Surau Al Mardhiah",
+"kind": "surau",
+"lat": 3.050496,
+"lng": 101.556523,
+"capacity": null
+},
+{
+"osm_ref": "node/7203681374",
+"name": "Surau Al Muhajirin",
+"kind": "surau",
+"lat": 3.250234,
+"lng": 101.719622,
+"capacity": null
+},
+{
+"osm_ref": "way/272819775",
+"name": "Surau Al Muhajirin",
+"kind": "surau",
+"lat": 3.178952,
+"lng": 101.761704,
+"capacity": null
+},
+{
+"osm_ref": "way/1121242357",
+"name": "Surau Al Muhajirin",
+"kind": "surau",
+"lat": 3.004513,
+"lng": 101.551277,
+"capacity": null
+},
+{
+"osm_ref": "way/1408742545",
+"name": "Surau Al Muhajirin",
+"kind": "surau",
+"lat": 3.20676,
+"lng": 101.622636,
+"capacity": null
+},
+{
+"osm_ref": "node/4209314446",
+"name": "Surau Al Muhajirin, Kajang Utama",
+"kind": "surau",
+"lat": 2.969897,
+"lng": 101.799708,
+"capacity": null
+},
+{
+"osm_ref": "way/1462817620",
+"name": "Surau Al Muiz Taman Sri Muda",
+"kind": "surau",
+"lat": 3.024746,
+"lng": 101.539922,
+"capacity": null
+},
+{
+"osm_ref": "way/775931044",
+"name": "Surau Al Mukmin",
+"kind": "surau",
+"lat": 3.235925,
+"lng": 101.71758,
+"capacity": null
+},
+{
+"osm_ref": "way/895254247",
+"name": "Surau Al Mukminin",
+"kind": "surau",
+"lat": 3.066537,
+"lng": 101.612654,
+"capacity": null
+},
+{
+"osm_ref": "node/7700037188",
+"name": "Surau Al Muttaqeen",
+"kind": "surau",
+"lat": 2.935369,
+"lng": 101.609606,
+"capacity": null
+},
+{
+"osm_ref": "node/13567036109",
+"name": "Surau Al Muttaqin PPR Pekan Kepong",
+"kind": "surau",
+"lat": 3.217348,
+"lng": 101.637327,
+"capacity": null
+},
+{
+"osm_ref": "way/1582322071",
+"name": "Surau Al Ridwan",
+"kind": "surau",
+"lat": 2.887281,
+"lng": 101.703807,
+"capacity": null
+},
+{
+"osm_ref": "way/928800765",
+"name": "Surau Al Shuhada",
+"kind": "surau",
+"lat": 2.99107,
+"lng": 101.412685,
+"capacity": null
+},
+{
+"osm_ref": "way/897839521",
+"name": "Surau Al Ukhwah",
+"kind": "surau",
+"lat": 3.178917,
+"lng": 101.539294,
+"capacity": null
+},
+{
+"osm_ref": "way/1247096955",
+"name": "Surau Al-Abqari, SMK Subang Bestari",
+"kind": "surau",
+"lat": 3.178966,
+"lng": 101.543885,
+"capacity": null
+},
+{
+"osm_ref": "way/1259707210",
+"name": "Surau Al-Abqori",
+"kind": "surau",
+"lat": 2.93276,
+"lng": 101.804696,
+"capacity": null
+},
+{
+"osm_ref": "node/4756642404",
+"name": "Surau Al-Abrar",
+"kind": "surau",
+"lat": 2.967625,
+"lng": 101.776004,
+"capacity": null
+},
+{
+"osm_ref": "way/1502491093",
+"name": "Surau Al-Abrar",
+"kind": "surau",
+"lat": 3.239659,
+"lng": 101.674009,
+"capacity": null
+},
+{
+"osm_ref": "node/4664181954",
+"name": "Surau Al-Akhlaqiah",
+"kind": "surau",
+"lat": 3.077436,
+"lng": 101.653925,
+"capacity": null
+},
+{
+"osm_ref": "node/2946922977",
+"name": "Surau Al-Amin",
+"kind": "surau",
+"lat": 3.05435,
+"lng": 101.765345,
+"capacity": null
+},
+{
+"osm_ref": "node/4740284755",
+"name": "Surau Al-Amin",
+"kind": "surau",
+"lat": 2.964696,
+"lng": 101.757255,
+"capacity": null
+},
+{
+"osm_ref": "node/5380758296",
+"name": "Surau Al-Amin",
+"kind": "surau",
+"lat": 3.047193,
+"lng": 101.524235,
+"capacity": null
+},
+{
+"osm_ref": "node/7391446311",
+"name": "Surau Al-Amin",
+"kind": "surau",
+"lat": 2.832512,
+"lng": 101.730175,
+"capacity": null
+},
+{
+"osm_ref": "node/14344468152",
+"name": "Surau Al-Amin",
+"kind": "surau",
+"lat": 2.92871,
+"lng": 101.794239,
+"capacity": null
+},
+{
+"osm_ref": "way/276156553",
+"name": "Surau Al-Amin",
+"kind": "surau",
+"lat": 3.001901,
+"lng": 101.44911,
+"capacity": null
+},
+{
+"osm_ref": "way/602775109",
+"name": "Surau Al-Amin",
+"kind": "surau",
+"lat": 3.135607,
+"lng": 101.746638,
+"capacity": null
+},
+{
+"osm_ref": "way/667887954",
+"name": "Surau Al-Amin",
+"kind": "surau",
+"lat": 3.123515,
+"lng": 101.757012,
+"capacity": null
+},
+{
+"osm_ref": "way/992963211",
+"name": "Surau Al-Amin",
+"kind": "surau",
+"lat": 2.943239,
+"lng": 101.790026,
+"capacity": null
+},
+{
+"osm_ref": "way/1201893570",
+"name": "Surau Al-Amin",
+"kind": "surau",
+"lat": 3.12035,
+"lng": 101.749268,
+"capacity": null
+},
+{
+"osm_ref": "way/1223393149",
+"name": "Surau Al-Amin",
+"kind": "surau",
+"lat": 3.214594,
+"lng": 101.722412,
+"capacity": null
+},
+{
+"osm_ref": "way/942854981",
+"name": "Surau Al-Amin Seksyen 19 Barat",
+"kind": "surau",
+"lat": 3.050675,
+"lng": 101.525717,
+"capacity": null
+},
+{
+"osm_ref": "way/826053098",
+"name": "Surau Al-Ansar",
+"kind": "surau",
+"lat": 3.032861,
+"lng": 101.756895,
+"capacity": null
+},
+{
+"osm_ref": "way/1225829594",
+"name": "Surau Al-Ansar",
+"kind": "surau",
+"lat": 3.199211,
+"lng": 101.733883,
+"capacity": null
+},
+{
+"osm_ref": "way/312029239",
+"name": "Surau Al-Ansor Seksyen 2",
+"kind": "surau",
+"lat": 3.070065,
+"lng": 101.507396,
+"capacity": null
+},
+{
+"osm_ref": "way/837057984",
+"name": "Surau Al-Aslahiyah",
+"kind": "surau",
+"lat": 3.136165,
+"lng": 101.708993,
+"capacity": null
+},
+{
+"osm_ref": "way/1219814497",
+"name": "Surau Al-Asliyyah",
+"kind": "surau",
+"lat": 3.16864,
+"lng": 101.603141,
+"capacity": null
+},
+{
+"osm_ref": "node/9911216460",
+"name": "Surau Al-Azhar",
+"kind": "surau",
+"lat": 3.196342,
+"lng": 101.60621,
+"capacity": null
+},
+{
+"osm_ref": "way/546546927",
+"name": "Surau Al-Azhar",
+"kind": "surau",
+"lat": 3.079792,
+"lng": 101.61857,
+"capacity": null
+},
+{
+"osm_ref": "way/1226381427",
+"name": "Surau Al-Azim",
+"kind": "surau",
+"lat": 3.166092,
+"lng": 101.739439,
+"capacity": null
+},
+{
+"osm_ref": "way/1104890339",
+"name": "Surau Al-Aziziah",
+"kind": "surau",
+"lat": 3.170653,
+"lng": 101.736283,
+"capacity": null
+},
+{
+"osm_ref": "node/13115075394",
+"name": "Surau Al-Baiduri",
+"kind": "surau",
+"lat": 3.156454,
+"lng": 101.777761,
+"capacity": null
+},
+{
+"osm_ref": "node/2941380445",
+"name": "Surau Al-Ehsan",
+"kind": "surau",
+"lat": 3.019326,
+"lng": 101.782584,
+"capacity": null
+},
+{
+"osm_ref": "node/12735620752",
+"name": "Surau Al-Ehsan",
+"kind": "surau",
+"lat": 3.231614,
+"lng": 101.693486,
+"capacity": null
+},
+{
+"osm_ref": "way/893937222",
+"name": "Surau Al-Ehsan",
+"kind": "surau",
+"lat": 3.011053,
+"lng": 101.585593,
+"capacity": null
+},
+{
+"osm_ref": "way/1123373902",
+"name": "Surau Al-Ehsan",
+"kind": "surau",
+"lat": 3.074149,
+"lng": 101.495154,
+"capacity": null
+},
+{
+"osm_ref": "way/1234843999",
+"name": "Surau Al-Ehsan",
+"kind": "surau",
+"lat": 3.074209,
+"lng": 101.623988,
+"capacity": null
+},
+{
+"osm_ref": "way/1309982529",
+"name": "Surau Al-Ehsan",
+"kind": "surau",
+"lat": 2.947586,
+"lng": 101.77415,
+"capacity": null
+},
+{
+"osm_ref": "way/1375476845",
+"name": "Surau Al-Ehsan Flat Taman Samudra",
+"kind": "surau",
+"lat": 3.233219,
+"lng": 101.699877,
+"capacity": null
+},
+{
+"osm_ref": "way/1215530499",
+"name": "Surau Al-Ehsaniah",
+"kind": "surau",
+"lat": 2.984431,
+"lng": 101.587892,
+"capacity": null
+},
+{
+"osm_ref": "way/911462921",
+"name": "Surau Al-Ehsaniah Ahmadiah",
+"kind": "surau",
+"lat": 3.095615,
+"lng": 101.604387,
+"capacity": null
+},
+{
+"osm_ref": "way/581824745",
+"name": "Surau Al-Faizin",
+"kind": "surau",
+"lat": 3.061771,
+"lng": 101.758663,
+"capacity": null
+},
+{
+"osm_ref": "way/1009268388",
+"name": "Surau Al-Faizun",
+"kind": "surau",
+"lat": 3.026482,
+"lng": 101.694467,
+"capacity": null
+},
+{
+"osm_ref": "node/5469085503",
+"name": "Surau Al-Falah",
+"kind": "surau",
+"lat": 3.027726,
+"lng": 101.772435,
+"capacity": null
+},
+{
+"osm_ref": "way/737203099",
+"name": "Surau Al-Falah",
+"kind": "surau",
+"lat": 3.139368,
+"lng": 101.748598,
+"capacity": null
+},
+{
+"osm_ref": "way/830765471",
+"name": "Surau Al-Falah",
+"kind": "surau",
+"lat": 2.944494,
+"lng": 101.682236,
+"capacity": null
+},
+{
+"osm_ref": "way/874694573",
+"name": "Surau Al-Falah",
+"kind": "surau",
+"lat": 3.157807,
+"lng": 101.577301,
+"capacity": null
+},
+{
+"osm_ref": "way/902925047",
+"name": "Surau Al-Falah",
+"kind": "surau",
+"lat": 3.047956,
+"lng": 101.555547,
+"capacity": null
+},
+{
+"osm_ref": "way/1029976823",
+"name": "Surau Al-Falah",
+"kind": "surau",
+"lat": 3.015983,
+"lng": 101.708059,
+"capacity": null
+},
+{
+"osm_ref": "way/1038215450",
+"name": "Surau Al-Falah",
+"kind": "surau",
+"lat": 3.017109,
+"lng": 101.672539,
+"capacity": null
+},
+{
+"osm_ref": "way/1207939544",
+"name": "Surau Al-Falah",
+"kind": "surau",
+"lat": 3.134081,
+"lng": 101.742202,
+"capacity": null
+},
+{
+"osm_ref": "way/1313440708",
+"name": "Surau Al-Falah",
+"kind": "surau",
+"lat": 3.066244,
+"lng": 101.763694,
+"capacity": null
+},
+{
+"osm_ref": "relation/17322217",
+"name": "Surau Al-Falah",
+"kind": "surau",
+"lat": 3.237387,
+"lng": 101.653317,
+"capacity": null
+},
+{
+"osm_ref": "way/543855541",
+"name": "Surau Al-Falah Apartment Kenari",
+"kind": "surau",
+"lat": 3.22393,
+"lng": 101.727602,
+"capacity": null
+},
+{
+"osm_ref": "way/580303344",
+"name": "Surau Al-Falah Danau Kota",
+"kind": "surau",
+"lat": 3.203805,
+"lng": 101.716487,
+"capacity": null
+},
+{
+"osm_ref": "way/463885915",
+"name": "Surau Al-Falah ELC",
+"kind": "surau",
+"lat": 2.937864,
+"lng": 101.793609,
+"capacity": null
+},
+{
+"osm_ref": "node/4719934167",
+"name": "Surau Al-Falah Kg Lalang",
+"kind": "surau",
+"lat": 2.863402,
+"lng": 101.696286,
+"capacity": null
+},
+{
+"osm_ref": "node/12535849669",
+"name": "Surau Al-Falah PPR Hiliran Ampang",
+"kind": "surau",
+"lat": 3.151064,
+"lng": 101.745765,
+"capacity": null
+},
+{
+"osm_ref": "way/580734002",
+"name": "Surau Al-Falahiah",
+"kind": "surau",
+"lat": 3.10561,
+"lng": 101.704324,
+"capacity": null
+},
+{
+"osm_ref": "node/7656453656",
+"name": "Surau Al-Falahiyah",
+"kind": "surau",
+"lat": 3.085092,
+"lng": 101.78726,
+"capacity": null
+},
+{
+"osm_ref": "way/501513789",
+"name": "Surau Al-Falaq",
+"kind": "surau",
+"lat": 3.034781,
+"lng": 101.673222,
+"capacity": null
+},
+{
+"osm_ref": "node/2946922979",
+"name": "Surau Al-Fallahiah",
+"kind": "surau",
+"lat": 2.988629,
+"lng": 101.814481,
+"capacity": null
+},
+{
+"osm_ref": "node/9266702368",
+"name": "Surau Al-Faqeh @ D'cerrum",
+"kind": "surau",
+"lat": 2.921669,
+"lng": 101.848452,
+"capacity": null
+},
+{
+"osm_ref": "way/826225793",
+"name": "Surau Al-Fathonah",
+"kind": "surau",
+"lat": 3.037051,
+"lng": 101.757997,
+"capacity": null
+},
+{
+"osm_ref": "way/202529832",
+"name": "Surau Al-Firdaus",
+"kind": "surau",
+"lat": 3.039329,
+"lng": 101.636844,
+"capacity": null
+},
+{
+"osm_ref": "way/260253509",
+"name": "Surau Al-Firdaus",
+"kind": "surau",
+"lat": 3.02031,
+"lng": 101.708591,
+"capacity": null
+},
+{
+"osm_ref": "way/426800915",
+"name": "Surau Al-Firdaus",
+"kind": "surau",
+"lat": 3.198905,
+"lng": 101.58724,
+"capacity": null
+},
+{
+"osm_ref": "way/591142785",
+"name": "Surau Al-Firdaus",
+"kind": "surau",
+"lat": 3.046335,
+"lng": 101.443028,
+"capacity": null
+},
+{
+"osm_ref": "way/1012645677",
+"name": "Surau Al-Firdaus",
+"kind": "surau",
+"lat": 3.151736,
+"lng": 101.577864,
+"capacity": null
+},
+{
+"osm_ref": "way/1120771485",
+"name": "Surau Al-Firdaus",
+"kind": "surau",
+"lat": 2.985064,
+"lng": 101.549457,
+"capacity": null
+},
+{
+"osm_ref": "way/1273856401",
+"name": "Surau Al-Firdaus",
+"kind": "surau",
+"lat": 3.242237,
+"lng": 101.644288,
+"capacity": null
+},
+{
+"osm_ref": "node/2910256267",
+"name": "Surau Al-Furqan",
+"kind": "surau",
+"lat": 3.256407,
+"lng": 101.65866,
+"capacity": null
+},
+{
+"osm_ref": "way/222148849",
+"name": "Surau Al-Furqan",
+"kind": "surau",
+"lat": 3.042765,
+"lng": 101.59051,
+"capacity": null
+},
+{
+"osm_ref": "way/1058859969",
+"name": "Surau Al-Furqan",
+"kind": "surau",
+"lat": 3.006417,
+"lng": 101.717005,
+"capacity": null
+},
+{
+"osm_ref": "way/1290907328",
+"name": "Surau Al-Furqan",
+"kind": "surau",
+"lat": 3.187743,
+"lng": 101.53031,
+"capacity": null
+},
+{
+"osm_ref": "way/1283339726",
+"name": "Surau Al-Hakim",
+"kind": "surau",
+"lat": 3.17199,
+"lng": 101.54798,
+"capacity": null
+},
+{
+"osm_ref": "way/1228591856",
+"name": "Surau Al-Hamidin Taman Cahaya",
+"kind": "surau",
+"lat": 3.140701,
+"lng": 101.754821,
+"capacity": null
+},
+{
+"osm_ref": "node/11530035413",
+"name": "Surau Al-Hasanah",
+"kind": "surau",
+"lat": 3.161936,
+"lng": 101.70502,
+"capacity": null
+},
+{
+"osm_ref": "way/874629156",
+"name": "Surau Al-Hayy",
+"kind": "surau",
+"lat": 2.984927,
+"lng": 101.563708,
+"capacity": null
+},
+{
+"osm_ref": "node/4719562011",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 2.866283,
+"lng": 101.674921,
+"capacity": null
+},
+{
+"osm_ref": "node/9570697336",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 3.108223,
+"lng": 101.763866,
+"capacity": null
+},
+{
+"osm_ref": "way/175884687",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 3.017972,
+"lng": 101.564282,
+"capacity": null
+},
+{
+"osm_ref": "way/232804513",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 3.02886,
+"lng": 101.608291,
+"capacity": null
+},
+{
+"osm_ref": "way/283577864",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 2.982226,
+"lng": 101.795323,
+"capacity": null
+},
+{
+"osm_ref": "way/495161473",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 3.00656,
+"lng": 101.711109,
+"capacity": null
+},
+{
+"osm_ref": "way/619113699",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 3.057859,
+"lng": 101.691622,
+"capacity": null
+},
+{
+"osm_ref": "way/771239774",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 3.18838,
+"lng": 101.75657,
+"capacity": null
+},
+{
+"osm_ref": "way/1007727336",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 3.113622,
+"lng": 101.661312,
+"capacity": null
+},
+{
+"osm_ref": "way/1053279871",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 3.054579,
+"lng": 101.647321,
+"capacity": null
+},
+{
+"osm_ref": "way/1127401492",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 2.967488,
+"lng": 101.595195,
+"capacity": null
+},
+{
+"osm_ref": "way/1176524948",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 3.161043,
+"lng": 101.320114,
+"capacity": null
+},
+{
+"osm_ref": "way/1209697240",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 3.057198,
+"lng": 101.783504,
+"capacity": null
+},
+{
+"osm_ref": "way/1341484952",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 3.148422,
+"lng": 101.74913,
+"capacity": null
+},
+{
+"osm_ref": "way/1505946370",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 3.063685,
+"lng": 101.68805,
+"capacity": null
+},
+{
+"osm_ref": "way/1571983546",
+"name": "Surau Al-Hidayah",
+"kind": "surau",
+"lat": 2.888183,
+"lng": 101.734854,
+"capacity": null
+},
+{
+"osm_ref": "node/13057446371",
+"name": "Surau Al-Hijrah",
+"kind": "surau",
+"lat": 3.111889,
+"lng": 101.661436,
+"capacity": null
+},
+{
+"osm_ref": "way/472902022",
+"name": "Surau Al-Hijrah",
+"kind": "surau",
+"lat": 3.095096,
+"lng": 101.670573,
+"capacity": null
+},
+{
+"osm_ref": "node/4754536268",
+"name": "Surau Al-Hikmah",
+"kind": "surau",
+"lat": 2.981067,
+"lng": 101.77823,
+"capacity": null
+},
+{
+"osm_ref": "way/1176606295",
+"name": "Surau Al-Hikmah",
+"kind": "surau",
+"lat": 3.181488,
+"lng": 101.545701,
+"capacity": null
+},
+{
+"osm_ref": "node/9961390448",
+"name": "Surau Al-Huda",
+"kind": "surau",
+"lat": 3.202003,
+"lng": 101.632598,
+"capacity": null
+},
+{
+"osm_ref": "node/13114015778",
+"name": "Surau Al-Huda",
+"kind": "surau",
+"lat": 3.155121,
+"lng": 101.768635,
+"capacity": null
+},
+{
+"osm_ref": "way/1179907392",
+"name": "Surau Al-Huda",
+"kind": "surau",
+"lat": 2.978134,
+"lng": 101.79533,
+"capacity": null
+},
+{
+"osm_ref": "way/1206072269",
+"name": "Surau Al-Huda",
+"kind": "surau",
+"lat": 3.125153,
+"lng": 101.749071,
+"capacity": null
+},
+{
+"osm_ref": "way/1494652122",
+"name": "Surau Al-Huda",
+"kind": "surau",
+"lat": 3.053752,
+"lng": 101.528251,
+"capacity": null
+},
+{
+"osm_ref": "way/1583843487",
+"name": "Surau Al-Huda 5R4",
+"kind": "surau",
+"lat": 2.889397,
+"lng": 101.674143,
+"capacity": null
+},
+{
+"osm_ref": "node/5290861602",
+"name": "Surau Al-Husna",
+"kind": "surau",
+"lat": 3.055249,
+"lng": 101.536088,
+"capacity": null
+},
+{
+"osm_ref": "way/202973694",
+"name": "Surau Al-Husna",
+"kind": "surau",
+"lat": 3.030083,
+"lng": 101.618507,
+"capacity": null
+},
+{
+"osm_ref": "way/905772074",
+"name": "Surau Al-Husna",
+"kind": "surau",
+"lat": 3.071979,
+"lng": 101.638374,
+"capacity": null
+},
+{
+"osm_ref": "way/1225604607",
+"name": "Surau Al-Ihsan",
+"kind": "surau",
+"lat": 3.208679,
+"lng": 101.735743,
+"capacity": null
+},
+{
+"osm_ref": "way/1369203500",
+"name": "Surau Al-Ihsan",
+"kind": "surau",
+"lat": 3.221069,
+"lng": 101.621365,
+"capacity": null
+},
+{
+"osm_ref": "node/4750925443",
+"name": "Surau Al-Ikhlas",
+"kind": "surau",
+"lat": 2.98285,
+"lng": 101.781256,
+"capacity": null
+},
+{
+"osm_ref": "node/13114023666",
+"name": "Surau Al-Ikhlas",
+"kind": "surau",
+"lat": 3.152135,
+"lng": 101.773084,
+"capacity": null
+},
+{
+"osm_ref": "way/191660644",
+"name": "Surau Al-Ikhlas",
+"kind": "surau",
+"lat": 3.074645,
+"lng": 101.575484,
+"capacity": null
+},
+{
+"osm_ref": "way/1309982533",
+"name": "Surau Al-Ikhlas",
+"kind": "surau",
+"lat": 2.962861,
+"lng": 101.77973,
+"capacity": null
+},
+{
+"osm_ref": "way/614709037",
+"name": "Surau Al-Ikhlasiah",
+"kind": "surau",
+"lat": 3.166591,
+"lng": 101.71982,
+"capacity": null
+},
+{
+"osm_ref": "node/7391878107",
+"name": "Surau Al-Ikhsan",
+"kind": "surau",
+"lat": 2.836515,
+"lng": 101.750516,
+"capacity": null
+},
+{
+"osm_ref": "node/1227111318",
+"name": "Surau Al-Ikhwan",
+"kind": "surau",
+"lat": 3.213682,
+"lng": 101.567949,
+"capacity": null
+},
+{
+"osm_ref": "node/5903031069",
+"name": "Surau Al-Ikhwan",
+"kind": "surau",
+"lat": 3.133084,
+"lng": 101.488796,
+"capacity": null
+},
+{
+"osm_ref": "way/497796459",
+"name": "Surau Al-Ikhwan",
+"kind": "surau",
+"lat": 2.905394,
+"lng": 101.706368,
+"capacity": null
+},
+{
+"osm_ref": "way/1038215604",
+"name": "Surau Al-Ikhwan",
+"kind": "surau",
+"lat": 3.018997,
+"lng": 101.678921,
+"capacity": null
+},
+{
+"osm_ref": "way/965169065",
+"name": "Surau Al-Iklas",
+"kind": "surau",
+"lat": 3.056697,
+"lng": 101.635385,
+"capacity": null
+},
+{
+"osm_ref": "way/771902432",
+"name": "Surau Al-Ikmal",
+"kind": "surau",
+"lat": 2.978765,
+"lng": 101.775458,
+"capacity": null
+},
+{
+"osm_ref": "way/548694755",
+"name": "Surau Al-Iman",
+"kind": "surau",
+"lat": 3.253771,
+"lng": 101.700558,
+"capacity": null
+},
+{
+"osm_ref": "way/702396424",
+"name": "Surau Al-Iman",
+"kind": "surau",
+"lat": 2.874095,
+"lng": 101.670438,
+"capacity": null
+},
+{
+"osm_ref": "way/1381515879",
+"name": "Surau Al-Iman",
+"kind": "surau",
+"lat": 3.128249,
+"lng": 101.784779,
+"capacity": null
+},
+{
+"osm_ref": "way/1580196388",
+"name": "Surau Al-Iman",
+"kind": "surau",
+"lat": 2.867572,
+"lng": 101.636457,
+"capacity": null
+},
+{
+"osm_ref": "node/1802378165",
+"name": "Surau Al-Islah",
+"kind": "surau",
+"lat": 3.072026,
+"lng": 101.494055,
+"capacity": null
+},
+{
+"osm_ref": "way/178274066",
+"name": "Surau Al-Islah",
+"kind": "surau",
+"lat": 3.16747,
+"lng": 101.423233,
+"capacity": null
+},
+{
+"osm_ref": "way/793835999",
+"name": "Surau Al-Islah",
+"kind": "surau",
+"lat": 3.206735,
+"lng": 101.676783,
+"capacity": null
+},
+{
+"osm_ref": "way/848795394",
+"name": "Surau Al-Islah",
+"kind": "surau",
+"lat": 2.97304,
+"lng": 101.779633,
+"capacity": null
+},
+{
+"osm_ref": "way/908966447",
+"name": "Surau Al-Islah",
+"kind": "surau",
+"lat": 3.077192,
+"lng": 101.646633,
+"capacity": null
+},
+{
+"osm_ref": "way/980138531",
+"name": "Surau Al-Islah",
+"kind": "surau",
+"lat": 3.089389,
+"lng": 101.645477,
+"capacity": null
+},
+{
+"osm_ref": "way/1199745415",
+"name": "Surau Al-Islah",
+"kind": "surau",
+"lat": 3.113923,
+"lng": 101.749624,
+"capacity": null
+},
+{
+"osm_ref": "way/1384934101",
+"name": "Surau Al-Islah",
+"kind": "surau",
+"lat": 3.218978,
+"lng": 101.562961,
+"capacity": null
+},
+{
+"osm_ref": "node/10118401935",
+"name": "Surau Al-Islah Addiniah",
+"kind": "surau",
+"lat": 3.200451,
+"lng": 101.55238,
+"capacity": null
+},
+{
+"osm_ref": "way/904008978",
+"name": "Surau Al-Islamiah Sungai Kantan",
+"kind": "surau",
+"lat": 3.002785,
+"lng": 101.789461,
+"capacity": null
+},
+{
+"osm_ref": "way/1104890551",
+"name": "Surau Al-Ittifaq",
+"kind": "surau",
+"lat": 3.173809,
+"lng": 101.73723,
+"capacity": null
+},
+{
+"osm_ref": "node/4756178987",
+"name": "Surau Al-Ittifaqiah",
+"kind": "surau",
+"lat": 2.975369,
+"lng": 101.768473,
+"capacity": null
+},
+{
+"osm_ref": "way/778511667",
+"name": "Surau Al-Ittifaqiah",
+"kind": "surau",
+"lat": 3.017602,
+"lng": 101.596994,
+"capacity": null
+},
+{
+"osm_ref": "way/243412824",
+"name": "Surau Al-Ittihad",
+"kind": "surau",
+"lat": 2.946588,
+"lng": 101.868276,
+"capacity": null
+},
+{
+"osm_ref": "way/1192337966",
+"name": "Surau Al-Ittihadiah",
+"kind": "surau",
+"lat": 3.090086,
+"lng": 101.722795,
+"capacity": null
+},
+{
+"osm_ref": "way/804853574",
+"name": "Surau Al-Ittihadiyyah",
+"kind": "surau",
+"lat": 3.080905,
+"lng": 101.527975,
+"capacity": null
+},
+{
+"osm_ref": "way/796853429",
+"name": "Surau Al-Izzah",
+"kind": "surau",
+"lat": 3.231305,
+"lng": 101.700049,
+"capacity": null
+},
+{
+"osm_ref": "node/4719562009",
+"name": "Surau Al-Jabbar",
+"kind": "surau",
+"lat": 2.866369,
+"lng": 101.677804,
+"capacity": null
+},
+{
+"osm_ref": "node/9552194706",
+"name": "Surau Al-Jamaiyah",
+"kind": "surau",
+"lat": 3.198932,
+"lng": 101.537748,
+"capacity": null
+},
+{
+"osm_ref": "way/581375300",
+"name": "Surau Al-Jami'yyah",
+"kind": "surau",
+"lat": 3.190114,
+"lng": 101.714045,
+"capacity": null
+},
+{
+"osm_ref": "way/903095523",
+"name": "Surau Al-Jannah",
+"kind": "surau",
+"lat": 3.044201,
+"lng": 101.528957,
+"capacity": null
+},
+{
+"osm_ref": "way/1175515176",
+"name": "Surau Al-Karamiah",
+"kind": "surau",
+"lat": 3.221422,
+"lng": 101.693193,
+"capacity": null
+},
+{
+"osm_ref": "way/1130632035",
+"name": "Surau Al-Kasaniah",
+"kind": "surau",
+"lat": 3.193545,
+"lng": 101.548224,
+"capacity": null
+},
+{
+"osm_ref": "way/1466864862",
+"name": "Surau Al-Kausar",
+"kind": "surau",
+"lat": 3.291072,
+"lng": 101.497999,
+"capacity": null
+},
+{
+"osm_ref": "way/449229787",
+"name": "Surau Al-Kauthar",
+"kind": "surau",
+"lat": 2.919052,
+"lng": 101.694085,
+"capacity": null
+},
+{
+"osm_ref": "way/823375891",
+"name": "Surau Al-Kauthar",
+"kind": "surau",
+"lat": 2.958418,
+"lng": 101.77969,
+"capacity": null
+},
+{
+"osm_ref": "node/4977925254",
+"name": "Surau Al-Kautsar",
+"kind": "surau",
+"lat": 2.982327,
+"lng": 101.402349,
+"capacity": null
+},
+{
+"osm_ref": "way/536931438",
+"name": "Surau Al-Khairiah",
+"kind": "surau",
+"lat": 3.104286,
+"lng": 101.669136,
+"capacity": null
+},
+{
+"osm_ref": "way/718104906",
+"name": "Surau Al-Khairiah",
+"kind": "surau",
+"lat": 3.229365,
+"lng": 101.71551,
+"capacity": null
+},
+{
+"osm_ref": "way/799749031",
+"name": "Surau Al-Khir",
+"kind": "surau",
+"lat": 3.225596,
+"lng": 101.691608,
+"capacity": null
+},
+{
+"osm_ref": "way/1421506111",
+"name": "Surau Al-Maarif Al-Islamiyah",
+"kind": "surau",
+"lat": 3.198466,
+"lng": 101.779679,
+"capacity": null
+},
+{
+"osm_ref": "way/554591241",
+"name": "Surau Al-Makmur",
+"kind": "surau",
+"lat": 2.974688,
+"lng": 101.809842,
+"capacity": null
+},
+{
+"osm_ref": "way/1293879754",
+"name": "Surau Al-Malikus Soleh",
+"kind": "surau",
+"lat": 3.156963,
+"lng": 101.540872,
+"capacity": null
+},
+{
+"osm_ref": "way/1378474042",
+"name": "Surau Al-Manar",
+"kind": "surau",
+"lat": 2.948504,
+"lng": 101.717224,
+"capacity": null
+},
+{
+"osm_ref": "node/6395034727",
+"name": "Surau Al-Mannan",
+"kind": "surau",
+"lat": 2.65473,
+"lng": 101.668768,
+"capacity": null
+},
+{
+"osm_ref": "node/11051531687",
+"name": "Surau Al-Mansuriah",
+"kind": "surau",
+"lat": 2.959828,
+"lng": 101.848529,
+"capacity": null
+},
+{
+"osm_ref": "way/1056365837",
+"name": "Surau Al-Mashitah",
+"kind": "surau",
+"lat": 3.011136,
+"lng": 101.601629,
+"capacity": null
+},
+{
+"osm_ref": "way/1357730878",
+"name": "Surau Al-Maunnah",
+"kind": "surau",
+"lat": 2.925097,
+"lng": 101.36855,
+"capacity": null
+},
+{
+"osm_ref": "node/13373423077",
+"name": "Surau Al-Mawadah",
+"kind": "surau",
+"lat": 3.081022,
+"lng": 101.491126,
+"capacity": null
+},
+{
+"osm_ref": "way/552633574",
+"name": "Surau Al-Mawaddah",
+"kind": "surau",
+"lat": 2.984035,
+"lng": 101.660939,
+"capacity": null
+},
+{
+"osm_ref": "way/1307972374",
+"name": "Surau Al-Mawaddah",
+"kind": "surau",
+"lat": 2.939383,
+"lng": 101.774489,
+"capacity": null
+},
+{
+"osm_ref": "way/499411600",
+"name": "Surau Al-Mizan",
+"kind": "surau",
+"lat": 2.939465,
+"lng": 101.683655,
+"capacity": null
+},
+{
+"osm_ref": "way/727963904",
+"name": "Surau Al-Mizan Seksyen 28",
+"kind": "surau",
+"lat": 3.00455,
+"lng": 101.568543,
+"capacity": null
+},
+{
+"osm_ref": "way/534595823",
+"name": "Surau Al-Mu'min",
+"kind": "surau",
+"lat": 3.10416,
+"lng": 101.665292,
+"capacity": null
+},
+{
+"osm_ref": "node/2558333992",
+"name": "Surau Al-Muhajirin",
+"kind": "surau",
+"lat": 3.244066,
+"lng": 101.694969,
+"capacity": null
+},
+{
+"osm_ref": "way/761737540",
+"name": "Surau Al-Muhajirin",
+"kind": "surau",
+"lat": 3.108956,
+"lng": 101.589225,
+"capacity": null
+},
+{
+"osm_ref": "way/894167387",
+"name": "Surau Al-Muhajirin",
+"kind": "surau",
+"lat": 3.181084,
+"lng": 101.536125,
+"capacity": null
+},
+{
+"osm_ref": "way/902515708",
+"name": "Surau Al-Muhajirin",
+"kind": "surau",
+"lat": 3.142062,
+"lng": 101.423945,
+"capacity": null
+},
+{
+"osm_ref": "way/1202743044",
+"name": "Surau Al-Muhajirin",
+"kind": "surau",
+"lat": 3.185794,
+"lng": 101.754339,
+"capacity": null
+},
+{
+"osm_ref": "way/544939020",
+"name": "Surau Al-Muhibbah",
+"kind": "surau",
+"lat": 3.138924,
+"lng": 101.768472,
+"capacity": null
+},
+{
+"osm_ref": "node/3622714974",
+"name": "Surau Al-Muhtadin",
+"kind": "surau",
+"lat": 3.023111,
+"lng": 101.522551,
+"capacity": null
+},
+{
+"osm_ref": "way/993409732",
+"name": "Surau Al-Muiz'z",
+"kind": "surau",
+"lat": 3.024758,
+"lng": 101.539991,
+"capacity": null
+},
+{
+"osm_ref": "node/1668296775",
+"name": "Surau Al-Mujahidin",
+"kind": "surau",
+"lat": 2.970338,
+"lng": 101.767569,
+"capacity": null
+},
+{
+"osm_ref": "way/497796471",
+"name": "Surau Al-Mukhlisin",
+"kind": "surau",
+"lat": 2.898477,
+"lng": 101.707,
+"capacity": null
+},
+{
+"osm_ref": "way/905756286",
+"name": "Surau Al-Munawwarah",
+"kind": "surau",
+"lat": 3.087034,
+"lng": 101.540943,
+"capacity": null
+},
+{
+"osm_ref": "way/1053568773",
+"name": "Surau Al-Munawwarah",
+"kind": "surau",
+"lat": 2.98724,
+"lng": 101.673395,
+"capacity": null
+},
+{
+"osm_ref": "way/1312931600",
+"name": "Surau Al-Munawwarah",
+"kind": "surau",
+"lat": 2.960545,
+"lng": 101.76798,
+"capacity": null
+},
+{
+"osm_ref": "node/1879033171",
+"name": "Surau Al-Munir",
+"kind": "surau",
+"lat": 3.220707,
+"lng": 101.53173,
+"capacity": null
+},
+{
+"osm_ref": "node/5666683398",
+"name": "Surau Al-Munir",
+"kind": "surau",
+"lat": 2.835225,
+"lng": 101.682469,
+"capacity": null
+},
+{
+"osm_ref": "way/1059495589",
+"name": "Surau Al-Munir",
+"kind": "surau",
+"lat": 2.997731,
+"lng": 101.664318,
+"capacity": null
+},
+{
+"osm_ref": "node/6920264118",
+"name": "Surau Al-Musawwir",
+"kind": "surau",
+"lat": 2.800746,
+"lng": 101.712641,
+"capacity": null
+},
+{
+"osm_ref": "way/1244544657",
+"name": "Surau Al-Musawwir",
+"kind": "surau",
+"lat": 2.987452,
+"lng": 101.805527,
+"capacity": null
+},
+{
+"osm_ref": "way/1087424811",
+"name": "Surau Al-Muslihin",
+"kind": "surau",
+"lat": 3.09656,
+"lng": 101.697207,
+"capacity": null
+},
+{
+"osm_ref": "node/3494311783",
+"name": "Surau Al-Mustaqim",
+"kind": "surau",
+"lat": 2.931002,
+"lng": 101.863073,
+"capacity": null
+},
+{
+"osm_ref": "way/1061002696",
+"name": "Surau Al-Mustaqim",
+"kind": "surau",
+"lat": 3.002101,
+"lng": 101.648202,
+"capacity": null
+},
+{
+"osm_ref": "way/537752258",
+"name": "Surau Al-Mustaqimah",
+"kind": "surau",
+"lat": 3.070027,
+"lng": 101.485521,
+"capacity": null
+},
+{
+"osm_ref": "way/830192236",
+"name": "Surau Al-Mustaqimah",
+"kind": "surau",
+"lat": 3.095634,
+"lng": 101.724466,
+"capacity": null
+},
+{
+"osm_ref": "way/194099502",
+"name": "Surau Al-Mutawakkil Billah",
+"kind": "surau",
+"lat": 2.991937,
+"lng": 101.559865,
+"capacity": null
+},
+{
+"osm_ref": "node/2632116760",
+"name": "Surau Al-Mutmainnah",
+"kind": "surau",
+"lat": 3.122646,
+"lng": 101.741789,
+"capacity": null
+},
+{
+"osm_ref": "node/13419293206",
+"name": "Surau Al-Muttaqin",
+"kind": "surau",
+"lat": 3.064361,
+"lng": 101.706151,
+"capacity": null
+},
+{
+"osm_ref": "way/796452796",
+"name": "Surau Al-Muttaqin",
+"kind": "surau",
+"lat": 3.18316,
+"lng": 101.755925,
+"capacity": null
+},
+{
+"osm_ref": "way/1381201431",
+"name": "Surau Al-Muttaqin",
+"kind": "surau",
+"lat": 3.183459,
+"lng": 101.534275,
+"capacity": null
+},
+{
+"osm_ref": "way/1447166627",
+"name": "Surau Al-Muttaqin",
+"kind": "surau",
+"lat": 3.309369,
+"lng": 101.558072,
+"capacity": null
+},
+{
+"osm_ref": "way/544550290",
+"name": "Surau Al-Muwafaqah",
+"kind": "surau",
+"lat": 3.211271,
+"lng": 101.755121,
+"capacity": null
+},
+{
+"osm_ref": "node/11499384353",
+"name": "Surau Al-Nur TRX",
+"kind": "surau",
+"lat": 3.142335,
+"lng": 101.715366,
+"capacity": null
+},
+{
+"osm_ref": "node/5410239182",
+"name": "Surau Al-Radhiyah",
+"kind": "surau",
+"lat": 3.30226,
+"lng": 101.58123,
+"capacity": null
+},
+{
+"osm_ref": "way/899147991",
+"name": "Surau Al-Rayyan",
+"kind": "surau",
+"lat": 3.02722,
+"lng": 101.568524,
+"capacity": null
+},
+{
+"osm_ref": "way/1125367454",
+"name": "Surau Al-Razi",
+"kind": "surau",
+"lat": 3.166244,
+"lng": 101.540622,
+"capacity": null
+},
+{
+"osm_ref": "node/12735650234",
+"name": "Surau Al-Sheikh Daud Desa Batu Caves",
+"kind": "surau",
+"lat": 3.232885,
+"lng": 101.690013,
+"capacity": null
+},
+{
+"osm_ref": "way/1247107110",
+"name": "Surau Al-Siddiqin",
+"kind": "surau",
+"lat": 3.282016,
+"lng": 101.473702,
+"capacity": null
+},
+{
+"osm_ref": "way/943135231",
+"name": "Surau Al-Syakirin",
+"kind": "surau",
+"lat": 3.147214,
+"lng": 101.611745,
+"capacity": null
+},
+{
+"osm_ref": "way/1085626096",
+"name": "Surau Al-Syakirin",
+"kind": "surau",
+"lat": 3.179218,
+"lng": 101.7485,
+"capacity": null
+},
+{
+"osm_ref": "way/447954025",
+"name": "Surau Al-Syed",
+"kind": "surau",
+"lat": 3.220776,
+"lng": 101.637524,
+"capacity": null
+},
+{
+"osm_ref": "way/1429918060",
+"name": "Surau Al-Taqwa",
+"kind": "surau",
+"lat": 3.209054,
+"lng": 101.775542,
+"capacity": null
+},
+{
+"osm_ref": "node/12401538116",
+"name": "Surau Al-Thaqwa",
+"kind": "surau",
+"lat": 3.239521,
+"lng": 101.700508,
+"capacity": null
+},
+{
+"osm_ref": "way/1464144343",
+"name": "Surau Al-Ubudiah",
+"kind": "surau",
+"lat": 3.042721,
+"lng": 101.68814,
+"capacity": null
+},
+{
+"osm_ref": "way/823375910",
+"name": "Surau Al-Ukhuwah",
+"kind": "surau",
+"lat": 2.971145,
+"lng": 101.770797,
+"capacity": null
+},
+{
+"osm_ref": "way/1231899445",
+"name": "Surau Al-Ukhuwah",
+"kind": "surau",
+"lat": 3.19368,
+"lng": 101.603152,
+"capacity": null
+},
+{
+"osm_ref": "relation/16895750",
+"name": "Surau Al-Ukhuwah",
+"kind": "surau",
+"lat": 3.078644,
+"lng": 101.621739,
+"capacity": null
+},
+{
+"osm_ref": "node/5059477025",
+"name": "Surau Al-Ukhwah Ukay Bistari",
+"kind": "surau",
+"lat": 3.202854,
+"lng": 101.765537,
+"capacity": null
+},
+{
+"osm_ref": "way/585733426",
+"name": "Surau Al-Ulum",
+"kind": "surau",
+"lat": 3.175626,
+"lng": 101.582403,
+"capacity": null
+},
+{
+"osm_ref": "node/1667328406",
+"name": "Surau Al-Umm",
+"kind": "surau",
+"lat": 2.975495,
+"lng": 101.762184,
+"capacity": null
+},
+{
+"osm_ref": "way/1220180824",
+"name": "Surau Al-Wardah",
+"kind": "surau",
+"lat": 3.182218,
+"lng": 101.753852,
+"capacity": null
+},
+{
+"osm_ref": "way/291410641",
+"name": "Surau Al-Yaqeen",
+"kind": "surau",
+"lat": 3.022332,
+"lng": 101.710974,
+"capacity": null
+},
+{
+"osm_ref": "way/510043563",
+"name": "Surau Al-hidayah",
+"kind": "surau",
+"lat": 2.952568,
+"lng": 101.722135,
+"capacity": null
+},
+{
+"osm_ref": "way/799146170",
+"name": "Surau Al-ikhwaniah",
+"kind": "surau",
+"lat": 3.183734,
+"lng": 101.655809,
+"capacity": null
+},
+{
+"osm_ref": "way/372792914",
+"name": "Surau Almukminin",
+"kind": "surau",
+"lat": 2.927057,
+"lng": 101.789068,
+"capacity": null
+},
+{
+"osm_ref": "way/625105296",
+"name": "Surau Amanputra",
+"kind": "surau",
+"lat": 2.936269,
+"lng": 101.619307,
+"capacity": null
+},
+{
+"osm_ref": "way/907961957",
+"name": "Surau An Nur",
+"kind": "surau",
+"lat": 3.187353,
+"lng": 101.697991,
+"capacity": null
+},
+{
+"osm_ref": "way/1044160105",
+"name": "Surau An Nur",
+"kind": "surau",
+"lat": 3.015502,
+"lng": 101.669271,
+"capacity": null
+},
+{
+"osm_ref": "way/1473353935",
+"name": "Surau An Nur",
+"kind": "surau",
+"lat": 3.020105,
+"lng": 101.808394,
+"capacity": null
+},
+{
+"osm_ref": "way/700291740",
+"name": "Surau An Nur MPSJ TP2",
+"kind": "surau",
+"lat": 3.044614,
+"lng": 101.567092,
+"capacity": null
+},
+{
+"osm_ref": "way/459116103",
+"name": "Surau An Nur Taman Jasa",
+"kind": "surau",
+"lat": 3.256559,
+"lng": 101.677417,
+"capacity": null
+},
+{
+"osm_ref": "node/13514128863",
+"name": "Surau An Nur, Penjara Sungai Buloh",
+"kind": "surau",
+"lat": 3.234932,
+"lng": 101.494351,
+"capacity": null
+},
+{
+"osm_ref": "node/2946922981",
+"name": "Surau An- Nur",
+"kind": "surau",
+"lat": 2.948277,
+"lng": 101.768628,
+"capacity": null
+},
+{
+"osm_ref": "way/1096696373",
+"name": "Surau An- Nur",
+"kind": "surau",
+"lat": 2.937396,
+"lng": 101.775335,
+"capacity": null
+},
+{
+"osm_ref": "way/1180577722",
+"name": "Surau An-Naim",
+"kind": "surau",
+"lat": 2.988533,
+"lng": 101.799613,
+"capacity": null
+},
+{
+"osm_ref": "way/881259222",
+"name": "Surau An-Najah",
+"kind": "surau",
+"lat": 3.068675,
+"lng": 101.630617,
+"capacity": null
+},
+{
+"osm_ref": "way/1177848056",
+"name": "Surau An-Najah",
+"kind": "surau",
+"lat": 2.99307,
+"lng": 101.783067,
+"capacity": null
+},
+{
+"osm_ref": "way/1225168536",
+"name": "Surau An-Najah",
+"kind": "surau",
+"lat": 2.934357,
+"lng": 101.798859,
+"capacity": null
+},
+{
+"osm_ref": "node/5158044094",
+"name": "Surau An-Najahiyah",
+"kind": "surau",
+"lat": 3.05125,
+"lng": 101.529686,
+"capacity": null
+},
+{
+"osm_ref": "way/394382363",
+"name": "Surau An-Namira Bukit Rimau",
+"kind": "surau",
+"lat": 2.993221,
+"lng": 101.526317,
+"capacity": null
+},
+{
+"osm_ref": "node/2946922982",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 2.984454,
+"lng": 101.752921,
+"capacity": null
+},
+{
+"osm_ref": "node/10765680967",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 3.164226,
+"lng": 101.696988,
+"capacity": null
+},
+{
+"osm_ref": "node/13360743557",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 3.176622,
+"lng": 101.675651,
+"capacity": null
+},
+{
+"osm_ref": "way/481152964",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 3.181051,
+"lng": 101.740706,
+"capacity": null
+},
+{
+"osm_ref": "way/681580928",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 3.103779,
+"lng": 101.477654,
+"capacity": null
+},
+{
+"osm_ref": "way/702840693",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 2.987786,
+"lng": 101.740515,
+"capacity": null
+},
+{
+"osm_ref": "way/708502243",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 3.293682,
+"lng": 101.731418,
+"capacity": null
+},
+{
+"osm_ref": "way/899445389",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 3.012259,
+"lng": 101.571169,
+"capacity": null
+},
+{
+"osm_ref": "way/909897616",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 2.990076,
+"lng": 101.466883,
+"capacity": null
+},
+{
+"osm_ref": "way/1068429009",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 3.069488,
+"lng": 101.645883,
+"capacity": null
+},
+{
+"osm_ref": "way/1074141301",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 3.011035,
+"lng": 101.754607,
+"capacity": null
+},
+{
+"osm_ref": "way/1162111509",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 3.226259,
+"lng": 101.639214,
+"capacity": null
+},
+{
+"osm_ref": "way/1192243619",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 3.075885,
+"lng": 101.729546,
+"capacity": null
+},
+{
+"osm_ref": "way/1211991579",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 3.149896,
+"lng": 101.758414,
+"capacity": null
+},
+{
+"osm_ref": "way/1223393151",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 3.216763,
+"lng": 101.722483,
+"capacity": null
+},
+{
+"osm_ref": "way/1503588852",
+"name": "Surau An-Nur",
+"kind": "surau",
+"lat": 3.08796,
+"lng": 101.488482,
+"capacity": null
+},
+{
+"osm_ref": "way/23798534",
+"name": "Surau An-Nuur",
+"kind": "surau",
+"lat": 3.053905,
+"lng": 101.540208,
+"capacity": null
+},
+{
+"osm_ref": "way/222914744",
+"name": "Surau Angsana Apartment",
+"kind": "surau",
+"lat": 3.043478,
+"lng": 101.602473,
+"capacity": null
+},
+{
+"osm_ref": "node/5268932121",
+"name": "Surau Annur",
+"kind": "surau",
+"lat": 2.939818,
+"lng": 101.861552,
+"capacity": null
+},
+{
+"osm_ref": "way/793847561",
+"name": "Surau Annur Taman Mastiara",
+"kind": "surau",
+"lat": 3.214858,
+"lng": 101.67434,
+"capacity": null
+},
+{
+"osm_ref": "way/302066403",
+"name": "Surau Ar Rahman",
+"kind": "surau",
+"lat": 3.230145,
+"lng": 101.55788,
+"capacity": null
+},
+{
+"osm_ref": "way/913380204",
+"name": "Surau Ar Rahman",
+"kind": "surau",
+"lat": 3.097883,
+"lng": 101.601691,
+"capacity": null
+},
+{
+"osm_ref": "way/1277836514",
+"name": "Surau Ar Rahman",
+"kind": "surau",
+"lat": 3.056961,
+"lng": 101.622071,
+"capacity": null
+},
+{
+"osm_ref": "way/194102489",
+"name": "Surau Ar Raudah",
+"kind": "surau",
+"lat": 2.993574,
+"lng": 101.560535,
+"capacity": null
+},
+{
+"osm_ref": "way/923247135",
+"name": "Surau Ar Raudhah",
+"kind": "surau",
+"lat": 3.095695,
+"lng": 101.45966,
+"capacity": null
+},
+{
+"osm_ref": "way/1165394012",
+"name": "Surau Ar Raudhah",
+"kind": "surau",
+"lat": 3.060727,
+"lng": 101.739279,
+"capacity": null
+},
+{
+"osm_ref": "way/896797231",
+"name": "Surau Ar Raudhah As Syareefah",
+"kind": "surau",
+"lat": 3.026991,
+"lng": 101.573572,
+"capacity": null
+},
+{
+"osm_ref": "way/258068262",
+"name": "Surau Ar Rukyah",
+"kind": "surau",
+"lat": 3.006215,
+"lng": 101.597656,
+"capacity": null
+},
+{
+"osm_ref": "node/1668269066",
+"name": "Surau Ar-Rahim",
+"kind": "surau",
+"lat": 2.96691,
+"lng": 101.766281,
+"capacity": null
+},
+{
+"osm_ref": "way/552633398",
+"name": "Surau Ar-Rahim",
+"kind": "surau",
+"lat": 2.994004,
+"lng": 101.659376,
+"capacity": null
+},
+{
+"osm_ref": "way/913147468",
+"name": "Surau Ar-Rahim - PDRM Housing Complex",
+"kind": "surau",
+"lat": 3.104682,
+"lng": 101.600581,
+"capacity": null
+},
+{
+"osm_ref": "node/4730571663",
+"name": "Surau Ar-Rahmah",
+"kind": "surau",
+"lat": 3.091444,
+"lng": 101.508016,
+"capacity": null
+},
+{
+"osm_ref": "way/232744947",
+"name": "Surau Ar-Rahman",
+"kind": "surau",
+"lat": 3.02964,
+"lng": 101.61132,
+"capacity": null
+},
+{
+"osm_ref": "way/776387865",
+"name": "Surau Ar-Rahman",
+"kind": "surau",
+"lat": 3.159554,
+"lng": 101.7073,
+"capacity": null
+},
+{
+"osm_ref": "way/1098774063",
+"name": "Surau Ar-Rahman",
+"kind": "surau",
+"lat": 2.980796,
+"lng": 101.601177,
+"capacity": null
+},
+{
+"osm_ref": "way/1296580975",
+"name": "Surau Ar-Rahman",
+"kind": "surau",
+"lat": 2.969697,
+"lng": 101.791809,
+"capacity": null
+},
+{
+"osm_ref": "node/7993927289",
+"name": "Surau Ar-Rahmaniah",
+"kind": "surau",
+"lat": 3.147034,
+"lng": 101.758613,
+"capacity": null
+},
+{
+"osm_ref": "way/992996929",
+"name": "Surau Ar-Rahmaniah",
+"kind": "surau",
+"lat": 2.954975,
+"lng": 101.809884,
+"capacity": null
+},
+{
+"osm_ref": "way/1235479302",
+"name": "Surau Ar-Rahmaniyya",
+"kind": "surau",
+"lat": 3.08321,
+"lng": 101.626929,
+"capacity": null
+},
+{
+"osm_ref": "way/1222192787",
+"name": "Surau Ar-Raihan",
+"kind": "surau",
+"lat": 3.119886,
+"lng": 101.76843,
+"capacity": null
+},
+{
+"osm_ref": "way/545144937",
+"name": "Surau Ar-Raudah",
+"kind": "surau",
+"lat": 3.020086,
+"lng": 101.79076,
+"capacity": null
+},
+{
+"osm_ref": "way/1182628630",
+"name": "Surau Ar-Raudah",
+"kind": "surau",
+"lat": 3.052995,
+"lng": 101.80531,
+"capacity": null
+},
+{
+"osm_ref": "way/1221806488",
+"name": "Surau Ar-Raudah",
+"kind": "surau",
+"lat": 3.043629,
+"lng": 101.524465,
+"capacity": null
+},
+{
+"osm_ref": "way/1272167654",
+"name": "Surau Ar-Raudah",
+"kind": "surau",
+"lat": 3.190982,
+"lng": 101.758291,
+"capacity": null
+},
+{
+"osm_ref": "way/638962552",
+"name": "Surau Ar-Raudhah",
+"kind": "surau",
+"lat": 3.305489,
+"lng": 101.448959,
+"capacity": null
+},
+{
+"osm_ref": "way/988447974",
+"name": "Surau Ar-Raudhah",
+"kind": "surau",
+"lat": 2.936962,
+"lng": 101.777416,
+"capacity": null
+},
+{
+"osm_ref": "way/1304243849",
+"name": "Surau Ar-Raudhah",
+"kind": "surau",
+"lat": 3.167127,
+"lng": 101.546131,
+"capacity": null
+},
+{
+"osm_ref": "node/6618417466",
+"name": "Surau Ar-Raudhah Bandar Bukit Raja",
+"kind": "surau",
+"lat": 3.082268,
+"lng": 101.425596,
+"capacity": null
+},
+{
+"osm_ref": "way/1176600191",
+"name": "Surau Ar-Raudoh",
+"kind": "surau",
+"lat": 3.181722,
+"lng": 101.539857,
+"capacity": null
+},
+{
+"osm_ref": "node/13997330940",
+"name": "Surau Ar-Rayyan Ceria",
+"kind": "surau",
+"lat": 2.916415,
+"lng": 101.631727,
+"capacity": null
+},
+{
+"osm_ref": "way/589575162",
+"name": "Surau Ar-Ridhuan",
+"kind": "surau",
+"lat": 3.011191,
+"lng": 101.600217,
+"capacity": null
+},
+{
+"osm_ref": "way/1560567629",
+"name": "Surau Ar-Ridhuan",
+"kind": "surau",
+"lat": 2.941823,
+"lng": 101.764548,
+"capacity": null
+},
+{
+"osm_ref": "node/13706004758",
+"name": "Surau Arrahman Seri Permata",
+"kind": "surau",
+"lat": 3.083279,
+"lng": 101.530427,
+"capacity": null
+},
+{
+"osm_ref": "node/11264022228",
+"name": "Surau Arrihlah",
+"kind": "surau",
+"lat": 3.164302,
+"lng": 101.701055,
+"capacity": null
+},
+{
+"osm_ref": "way/447226940",
+"name": "Surau As Sahabah",
+"kind": "surau",
+"lat": 3.170982,
+"lng": 101.575388,
+"capacity": null
+},
+{
+"osm_ref": "way/928713133",
+"name": "Surau As Sajidin",
+"kind": "surau",
+"lat": 2.994614,
+"lng": 101.409539,
+"capacity": null
+},
+{
+"osm_ref": "way/980746229",
+"name": "Surau As Sobirin",
+"kind": "surau",
+"lat": 3.061027,
+"lng": 101.704702,
+"capacity": null
+},
+{
+"osm_ref": "way/908592224",
+"name": "Surau As-Sakeenah",
+"kind": "surau",
+"lat": 3.097821,
+"lng": 101.551366,
+"capacity": null
+},
+{
+"osm_ref": "way/1277872920",
+"name": "Surau As-Sakinah",
+"kind": "surau",
+"lat": 2.946101,
+"lng": 101.622039,
+"capacity": null
+},
+{
+"osm_ref": "way/608171507",
+"name": "Surau As-Salam",
+"kind": "surau",
+"lat": 3.152618,
+"lng": 101.581849,
+"capacity": null
+},
+{
+"osm_ref": "way/910695636",
+"name": "Surau As-Salam",
+"kind": "surau",
+"lat": 3.099145,
+"lng": 101.465695,
+"capacity": null
+},
+{
+"osm_ref": "way/1148557619",
+"name": "Surau As-Salam",
+"kind": "surau",
+"lat": 3.198895,
+"lng": 101.579488,
+"capacity": null
+},
+{
+"osm_ref": "node/4734659357",
+"name": "Surau As-Siddiq",
+"kind": "surau",
+"lat": 3.060986,
+"lng": 101.641081,
+"capacity": null
+},
+{
+"osm_ref": "way/263965052",
+"name": "Surau As-Siddiq",
+"kind": "surau",
+"lat": 3.047658,
+"lng": 101.753734,
+"capacity": null
+},
+{
+"osm_ref": "way/653579203",
+"name": "Surau As-Siddiqin",
+"kind": "surau",
+"lat": 3.282805,
+"lng": 101.525597,
+"capacity": null
+},
+{
+"osm_ref": "way/1312140821",
+"name": "Surau As-Sobah",
+"kind": "surau",
+"lat": 2.947429,
+"lng": 101.778777,
+"capacity": null
+},
+{
+"osm_ref": "way/1210195193",
+"name": "Surau As-Sobireen",
+"kind": "surau",
+"lat": 3.066195,
+"lng": 101.773008,
+"capacity": null
+},
+{
+"osm_ref": "way/1052952696",
+"name": "Surau As-Solihin",
+"kind": "surau",
+"lat": 3.067518,
+"lng": 101.714385,
+"capacity": null
+},
+{
+"osm_ref": "way/1187814634",
+"name": "Surau As-Syahadah",
+"kind": "surau",
+"lat": 3.118277,
+"lng": 101.812007,
+"capacity": null
+},
+{
+"osm_ref": "node/4717546704",
+"name": "Surau As-Syakirin",
+"kind": "surau",
+"lat": 2.849288,
+"lng": 101.65121,
+"capacity": null
+},
+{
+"osm_ref": "way/1090260113",
+"name": "Surau As-Syakirin",
+"kind": "surau",
+"lat": 2.888559,
+"lng": 101.781892,
+"capacity": null
+},
+{
+"osm_ref": "node/4981332654",
+"name": "Surau Asassudin",
+"kind": "surau",
+"lat": 3.030935,
+"lng": 101.380082,
+"capacity": null
+},
+{
+"osm_ref": "way/549253141",
+"name": "Surau Assolihin",
+"kind": "surau",
+"lat": 2.994942,
+"lng": 101.747631,
+"capacity": null
+},
+{
+"osm_ref": "node/2138340232",
+"name": "Surau Asy-Syakirin",
+"kind": "surau",
+"lat": 3.006031,
+"lng": 101.797946,
+"capacity": null
+},
+{
+"osm_ref": "way/588911464",
+"name": "Surau Asy-Syakirin",
+"kind": "surau",
+"lat": 3.087761,
+"lng": 101.714266,
+"capacity": null
+},
+{
+"osm_ref": "way/1058203489",
+"name": "Surau Asy-Syakirin",
+"kind": "surau",
+"lat": 3.105196,
+"lng": 101.725532,
+"capacity": null
+},
+{
+"osm_ref": "relation/16869992",
+"name": "Surau Asy-Syakirin",
+"kind": "surau",
+"lat": 3.047013,
+"lng": 101.557916,
+"capacity": null
+},
+{
+"osm_ref": "way/1124077706",
+"name": "Surau Asy-Syakirin Adtec Shah Alam",
+"kind": "surau",
+"lat": 3.013373,
+"lng": 101.509219,
+"capacity": null
+},
+{
+"osm_ref": "node/8023819339",
+"name": "Surau At Taqwa",
+"kind": "surau",
+"lat": 2.997178,
+"lng": 101.804758,
+"capacity": null
+},
+{
+"osm_ref": "way/559524318",
+"name": "Surau At Taqwa",
+"kind": "surau",
+"lat": 3.133751,
+"lng": 101.748023,
+"capacity": null
+},
+{
+"osm_ref": "way/910378231",
+"name": "Surau At Taqwa",
+"kind": "surau",
+"lat": 3.173557,
+"lng": 101.512017,
+"capacity": null
+},
+{
+"osm_ref": "way/993409728",
+"name": "Surau At Taqwa",
+"kind": "surau",
+"lat": 3.031644,
+"lng": 101.543107,
+"capacity": null
+},
+{
+"osm_ref": "way/1056365946",
+"name": "Surau At Taubah",
+"kind": "surau",
+"lat": 3.013077,
+"lng": 101.606159,
+"capacity": null
+},
+{
+"osm_ref": "way/1151521284",
+"name": "Surau At-Tajdid",
+"kind": "surau",
+"lat": 3.215111,
+"lng": 101.561952,
+"capacity": null
+},
+{
+"osm_ref": "node/1348879905",
+"name": "Surau At-Taqwa",
+"kind": "surau",
+"lat": 3.064212,
+"lng": 101.739004,
+"capacity": null
+},
+{
+"osm_ref": "node/1985184212",
+"name": "Surau At-Taqwa",
+"kind": "surau",
+"lat": 3.081561,
+"lng": 101.497716,
+"capacity": null
+},
+{
+"osm_ref": "node/4270001208",
+"name": "Surau At-Taqwa",
+"kind": "surau",
+"lat": 3.096526,
+"lng": 101.486116,
+"capacity": null
+},
+{
+"osm_ref": "way/236018739",
+"name": "Surau At-Taqwa",
+"kind": "surau",
+"lat": 3.084266,
+"lng": 101.770523,
+"capacity": null
+},
+{
+"osm_ref": "way/446327202",
+"name": "Surau At-Taqwa",
+"kind": "surau",
+"lat": 2.939493,
+"lng": 101.766474,
+"capacity": null
+},
+{
+"osm_ref": "way/579520225",
+"name": "Surau At-Taqwa",
+"kind": "surau",
+"lat": 3.206631,
+"lng": 101.708148,
+"capacity": null
+},
+{
+"osm_ref": "way/906447846",
+"name": "Surau At-Taqwa",
+"kind": "surau",
+"lat": 3.064586,
+"lng": 101.768422,
+"capacity": null
+},
+{
+"osm_ref": "way/1133349512",
+"name": "Surau At-Taqwa",
+"kind": "surau",
+"lat": 3.21572,
+"lng": 101.617175,
+"capacity": null
+},
+{
+"osm_ref": "way/1152377885",
+"name": "Surau At-Taqwa",
+"kind": "surau",
+"lat": 3.202011,
+"lng": 101.751169,
+"capacity": null
+},
+{
+"osm_ref": "way/1033401726",
+"name": "Surau At-Taqwaniah",
+"kind": "surau",
+"lat": 3.192197,
+"lng": 101.553794,
+"capacity": null
+},
+{
+"osm_ref": "way/565790782",
+"name": "Surau At-Tarbiah Al-Islamiah",
+"kind": "surau",
+"lat": 3.22011,
+"lng": 101.699513,
+"capacity": null
+},
+{
+"osm_ref": "node/4734662580",
+"name": "Surau At-Taufiqiah",
+"kind": "surau",
+"lat": 3.081599,
+"lng": 101.632743,
+"capacity": null
+},
+{
+"osm_ref": "node/4984161293",
+"name": "Surau At-Taufiqiah",
+"kind": "surau",
+"lat": 3.051165,
+"lng": 101.410376,
+"capacity": null
+},
+{
+"osm_ref": "way/661372868",
+"name": "Surau At-Taufiqiah",
+"kind": "surau",
+"lat": 3.118896,
+"lng": 101.571973,
+"capacity": null
+},
+{
+"osm_ref": "way/1178781690",
+"name": "Surau At-Tawqa",
+"kind": "surau",
+"lat": 2.974331,
+"lng": 101.802386,
+"capacity": null
+},
+{
+"osm_ref": "node/6131838549",
+"name": "Surau At-Tijarah",
+"kind": "surau",
+"lat": 3.065914,
+"lng": 101.473166,
+"capacity": null
+},
+{
+"osm_ref": "way/1058153557",
+"name": "Surau At-Toyibah",
+"kind": "surau",
+"lat": 2.988865,
+"lng": 101.630832,
+"capacity": null
+},
+{
+"osm_ref": "way/303326755",
+"name": "Surau Awan Besar",
+"kind": "surau",
+"lat": 3.065189,
+"lng": 101.662441,
+"capacity": null
+},
+{
+"osm_ref": "way/1110746968",
+"name": "Surau Az Zikri",
+"kind": "surau",
+"lat": 3.177415,
+"lng": 101.550519,
+"capacity": null
+},
+{
+"osm_ref": "way/1579481698",
+"name": "Surau Az-Zaid",
+"kind": "surau",
+"lat": 2.662838,
+"lng": 101.670843,
+"capacity": null
+},
+{
+"osm_ref": "way/1340501388",
+"name": "Surau Baitul Ehsan",
+"kind": "surau",
+"lat": 3.132866,
+"lng": 101.771797,
+"capacity": null
+},
+{
+"osm_ref": "way/233205572",
+"name": "Surau Baitul Ibadah",
+"kind": "surau",
+"lat": 3.255272,
+"lng": 101.530307,
+"capacity": null
+},
+{
+"osm_ref": "node/7222738796",
+"name": "Surau Baitul Islam",
+"kind": "surau",
+"lat": 3.129996,
+"lng": 101.772139,
+"capacity": null
+},
+{
+"osm_ref": "node/10795196869",
+"name": "Surau Baitul Mukarram",
+"kind": "surau",
+"lat": 3.169808,
+"lng": 101.696314,
+"capacity": null
+},
+{
+"osm_ref": "way/1125367456",
+"name": "Surau Baitul Mukmin",
+"kind": "surau",
+"lat": 3.163665,
+"lng": 101.541834,
+"capacity": null
+},
+{
+"osm_ref": "way/1203489495",
+"name": "Surau Baitul Rahman",
+"kind": "surau",
+"lat": 3.094168,
+"lng": 101.409106,
+"capacity": null
+},
+{
+"osm_ref": "way/523375643",
+"name": "Surau Baitur Rahman",
+"kind": "surau",
+"lat": 2.992734,
+"lng": 101.563036,
+"capacity": null
+},
+{
+"osm_ref": "way/1060213020",
+"name": "Surau Baiturrahman",
+"kind": "surau",
+"lat": 2.978353,
+"lng": 101.656669,
+"capacity": null
+},
+{
+"osm_ref": "way/1512515349",
+"name": "Surau Baiturraundhah",
+"kind": "surau",
+"lat": 3.337544,
+"lng": 101.515814,
+"capacity": null
+},
+{
+"osm_ref": "node/14405246201",
+"name": "Surau Balai Islam Taman Ixora",
+"kind": "surau",
+"lat": 2.816081,
+"lng": 101.726689,
+"capacity": null
+},
+{
+"osm_ref": "way/1312140835",
+"name": "Surau Bangi Perdana",
+"kind": "surau",
+"lat": 2.946925,
+"lng": 101.78117,
+"capacity": null
+},
+{
+"osm_ref": "way/1335556734",
+"name": "Surau Baru Kampung Puah Seberang",
+"kind": "surau",
+"lat": 3.192801,
+"lng": 101.699975,
+"capacity": null
+},
+{
+"osm_ref": "node/2463494392",
+"name": "Surau Batu 8 1/2",
+"kind": "surau",
+"lat": 3.161316,
+"lng": 101.435594,
+"capacity": null
+},
+{
+"osm_ref": "way/454418976",
+"name": "Surau Bukit Jelutong",
+"kind": "surau",
+"lat": 3.10007,
+"lng": 101.526873,
+"capacity": null
+},
+{
+"osm_ref": "node/5860726648",
+"name": "Surau Bukit Kuda",
+"kind": "surau",
+"lat": 3.048876,
+"lng": 101.466495,
+"capacity": null
+},
+{
+"osm_ref": "way/1121586284",
+"name": "Surau Bukit Mulia",
+"kind": "surau",
+"lat": 3.194344,
+"lng": 101.775256,
+"capacity": null
+},
+{
+"osm_ref": "node/2706428446",
+"name": "Surau Cahaya SPK U9",
+"kind": "surau",
+"lat": 3.135573,
+"lng": 101.505085,
+"capacity": null
+},
+{
+"osm_ref": "way/329656269",
+"name": "Surau Dagang Avenue",
+"kind": "surau",
+"lat": 3.149457,
+"lng": 101.753559,
+"capacity": null
+},
+{
+"osm_ref": "way/826102351",
+"name": "Surau Damai Indah",
+"kind": "surau",
+"lat": 3.053444,
+"lng": 101.746295,
+"capacity": null
+},
+{
+"osm_ref": "way/764156479",
+"name": "Surau Darul Aman",
+"kind": "surau",
+"lat": 3.154,
+"lng": 101.414815,
+"capacity": null
+},
+{
+"osm_ref": "way/762775533",
+"name": "Surau Darul Hidayah",
+"kind": "surau",
+"lat": 3.115207,
+"lng": 101.587053,
+"capacity": null
+},
+{
+"osm_ref": "way/1174801015",
+"name": "Surau Darul Hidayah",
+"kind": "surau",
+"lat": 3.253224,
+"lng": 101.694811,
+"capacity": null
+},
+{
+"osm_ref": "node/11519809410",
+"name": "Surau Darul Hijrah",
+"kind": "surau",
+"lat": 3.129708,
+"lng": 101.660708,
+"capacity": null
+},
+{
+"osm_ref": "way/508840856",
+"name": "Surau Darul Hikmah",
+"kind": "surau",
+"lat": 3.031892,
+"lng": 101.384763,
+"capacity": null
+},
+{
+"osm_ref": "way/550212918",
+"name": "Surau Darul Husna",
+"kind": "surau",
+"lat": 3.226811,
+"lng": 101.698936,
+"capacity": null
+},
+{
+"osm_ref": "way/209162124",
+"name": "Surau Darul Jalil",
+"kind": "surau",
+"lat": 3.056636,
+"lng": 101.668653,
+"capacity": null
+},
+{
+"osm_ref": "way/764156478",
+"name": "Surau Darul Muslimin",
+"kind": "surau",
+"lat": 3.147188,
+"lng": 101.414941,
+"capacity": null
+},
+{
+"osm_ref": "way/1206071775",
+"name": "Surau Darul Najah",
+"kind": "surau",
+"lat": 3.127517,
+"lng": 101.745389,
+"capacity": null
+},
+{
+"osm_ref": "way/1186448287",
+"name": "Surau Darul Taqwa",
+"kind": "surau",
+"lat": 3.025415,
+"lng": 101.429329,
+"capacity": null
+},
+{
+"osm_ref": "way/1104890322",
+"name": "Surau Darus Sa'adah",
+"kind": "surau",
+"lat": 3.174746,
+"lng": 101.73974,
+"capacity": null
+},
+{
+"osm_ref": "node/9570697333",
+"name": "Surau Darussalam",
+"kind": "surau",
+"lat": 3.112884,
+"lng": 101.766929,
+"capacity": null
+},
+{
+"osm_ref": "way/1011171146",
+"name": "Surau Darussalam",
+"kind": "surau",
+"lat": 3.143724,
+"lng": 101.753958,
+"capacity": null
+},
+{
+"osm_ref": "way/1018280627",
+"name": "Surau Dataran Iman",
+"kind": "surau",
+"lat": 2.918739,
+"lng": 101.736882,
+"capacity": null
+},
+{
+"osm_ref": "way/908945974",
+"name": "Surau Delima Apartment",
+"kind": "surau",
+"lat": 3.110744,
+"lng": 101.53618,
+"capacity": null
+},
+{
+"osm_ref": "node/6575812368",
+"name": "Surau Desa Bestari",
+"kind": "surau",
+"lat": 2.801094,
+"lng": 101.753182,
+"capacity": null
+},
+{
+"osm_ref": "node/4567976249",
+"name": "Surau Desa Mewah",
+"kind": "surau",
+"lat": 2.963208,
+"lng": 101.841966,
+"capacity": null
+},
+{
+"osm_ref": "way/875736001",
+"name": "Surau Desa Segambut",
+"kind": "surau",
+"lat": 3.182123,
+"lng": 101.657505,
+"capacity": null
+},
+{
+"osm_ref": "node/3196493137",
+"name": "Surau Desa Setapak",
+"kind": "surau",
+"lat": 3.207756,
+"lng": 101.73112,
+"capacity": null
+},
+{
+"osm_ref": "node/4719562174",
+"name": "Surau Desa Timah Langat",
+"kind": "surau",
+"lat": 2.882628,
+"lng": 101.664083,
+"capacity": null
+},
+{
+"osm_ref": "node/9551660919",
+"name": "Surau Dewan Serbaguna Kampong Bharu",
+"kind": "surau",
+"lat": 3.16682,
+"lng": 101.709472,
+"capacity": null
+},
+{
+"osm_ref": "way/930144345",
+"name": "Surau Ehsan",
+"kind": "surau",
+"lat": 3.16203,
+"lng": 101.699355,
+"capacity": null
+},
+{
+"osm_ref": "way/728781946",
+"name": "Surau Ehsaniah",
+"kind": "surau",
+"lat": 3.147051,
+"lng": 101.787733,
+"capacity": null
+},
+{
+"osm_ref": "way/816879081",
+"name": "Surau Ehsaniah",
+"kind": "surau",
+"lat": 3.142682,
+"lng": 101.749868,
+"capacity": null
+},
+{
+"osm_ref": "way/911499103",
+"name": "Surau Elmina Gardens",
+"kind": "surau",
+"lat": 3.19165,
+"lng": 101.523538,
+"capacity": null
+},
+{
+"osm_ref": "node/10287910625",
+"name": "Surau Fakulti Sains",
+"kind": "surau",
+"lat": 3.122064,
+"lng": 101.653637,
+"capacity": null
+},
+{
+"osm_ref": "way/580285352",
+"name": "Surau Fatimah Az-Zahra",
+"kind": "surau",
+"lat": 3.14855,
+"lng": 101.771594,
+"capacity": null
+},
+{
+"osm_ref": "way/1427059986",
+"name": "Surau Fatimah Az-Zahra",
+"kind": "surau",
+"lat": 3.195289,
+"lng": 101.767544,
+"capacity": null
+},
+{
+"osm_ref": "node/6129845007",
+"name": "Surau Flat Desa Pandan",
+"kind": "surau",
+"lat": 3.147738,
+"lng": 101.738899,
+"capacity": null
+},
+{
+"osm_ref": "way/581830398",
+"name": "Surau Garden Residence",
+"kind": "surau",
+"lat": 2.946621,
+"lng": 101.669363,
+"capacity": null
+},
+{
+"osm_ref": "way/1117942338",
+"name": "Surau Haji Abbas",
+"kind": "surau",
+"lat": 3.031848,
+"lng": 101.409557,
+"capacity": null
+},
+{
+"osm_ref": "node/7485955234",
+"name": "Surau Haji Ahmad",
+"kind": "surau",
+"lat": 3.065504,
+"lng": 101.410698,
+"capacity": null
+},
+{
+"osm_ref": "way/1545921628",
+"name": "Surau Haji Hamdani",
+"kind": "surau",
+"lat": 3.169839,
+"lng": 101.434737,
+"capacity": null
+},
+{
+"osm_ref": "node/5903119049",
+"name": "Surau Haji Kamarudin",
+"kind": "surau",
+"lat": 3.14795,
+"lng": 101.437508,
+"capacity": null
+},
+{
+"osm_ref": "node/2285182916",
+"name": "Surau Haji Musran",
+"kind": "surau",
+"lat": 3.055223,
+"lng": 101.415996,
+"capacity": null
+},
+{
+"osm_ref": "node/7486090206",
+"name": "Surau Haji Omar",
+"kind": "surau",
+"lat": 3.069767,
+"lng": 101.401261,
+"capacity": null
+},
+{
+"osm_ref": "way/1573432646",
+"name": "Surau Haji Saliman",
+"kind": "surau",
+"lat": 2.950132,
+"lng": 101.441718,
+"capacity": null
+},
+{
+"osm_ref": "way/555007810",
+"name": "Surau Haji Salleh",
+"kind": "surau",
+"lat": 3.091532,
+"lng": 101.66908,
+"capacity": null
+},
+{
+"osm_ref": "way/1185638199",
+"name": "Surau Haji Salleh",
+"kind": "surau",
+"lat": 3.04216,
+"lng": 101.463044,
+"capacity": null
+},
+{
+"osm_ref": "way/23798518",
+"name": "Surau Hamiddean",
+"kind": "surau",
+"lat": 3.051128,
+"lng": 101.535398,
+"capacity": null
+},
+{
+"osm_ref": "way/550603113",
+"name": "Surau Hartamas",
+"kind": "surau",
+"lat": 3.155958,
+"lng": 101.648573,
+"capacity": null
+},
+{
+"osm_ref": "way/1246002261",
+"name": "Surau Hentian Gombak Arah Timur",
+"kind": "surau",
+"lat": 3.242892,
+"lng": 101.728156,
+"capacity": null
+},
+{
+"osm_ref": "way/922890759",
+"name": "Surau Hidayatul Islamiah",
+"kind": "surau",
+"lat": 3.034673,
+"lng": 101.549018,
+"capacity": null
+},
+{
+"osm_ref": "node/11012548900",
+"name": "Surau Hidayatul Mustaqim",
+"kind": "surau",
+"lat": 3.25265,
+"lng": 101.66927,
+"capacity": null
+},
+{
+"osm_ref": "way/1074107332",
+"name": "Surau Hidayatul Mustaqimah",
+"kind": "surau",
+"lat": 3.221375,
+"lng": 101.666726,
+"capacity": null
+},
+{
+"osm_ref": "way/580589318",
+"name": "Surau Hijriyah",
+"kind": "surau",
+"lat": 3.079923,
+"lng": 101.633306,
+"capacity": null
+},
+{
+"osm_ref": "way/296684587",
+"name": "Surau Hizbul Islami",
+"kind": "surau",
+"lat": 3.04756,
+"lng": 101.402767,
+"capacity": null
+},
+{
+"osm_ref": "way/1418949741",
+"name": "Surau Hj Jangidin",
+"kind": "surau",
+"lat": 3.162059,
+"lng": 101.427817,
+"capacity": null
+},
+{
+"osm_ref": "way/1118566262",
+"name": "Surau Hj Sulaiman",
+"kind": "surau",
+"lat": 3.02799,
+"lng": 101.414685,
+"capacity": null
+},
+{
+"osm_ref": "node/14309540301",
+"name": "Surau IJN",
+"kind": "surau",
+"lat": 3.169515,
+"lng": 101.707889,
+"capacity": null
+},
+{
+"osm_ref": "node/12027600946",
+"name": "Surau ILSAS",
+"kind": "surau",
+"lat": 2.977217,
+"lng": 101.73589,
+"capacity": null
+},
+{
+"osm_ref": "way/1150164389",
+"name": "Surau IPD Dang Wangi",
+"kind": "surau",
+"lat": 3.156625,
+"lng": 101.697231,
+"capacity": null
+},
+{
+"osm_ref": "way/211466372",
+"name": "Surau Ibtida'iah",
+"kind": "surau",
+"lat": 3.063397,
+"lng": 101.619998,
+"capacity": null
+},
+{
+"osm_ref": "node/2941380446",
+"name": "Surau Impian Ihsan",
+"kind": "surau",
+"lat": 3.017946,
+"lng": 101.753199,
+"capacity": null
+},
+{
+"osm_ref": "way/1052658174",
+"name": "Surau Iqra'",
+"kind": "surau",
+"lat": 3.206104,
+"lng": 101.671628,
+"capacity": null
+},
+{
+"osm_ref": "way/1029976804",
+"name": "Surau Islamiah",
+"kind": "surau",
+"lat": 3.015568,
+"lng": 101.705956,
+"capacity": null
+},
+{
+"osm_ref": "way/676097473",
+"name": "Surau Istana Negara",
+"kind": "surau",
+"lat": 3.130828,
+"lng": 101.694979,
+"capacity": null
+},
+{
+"osm_ref": "way/1458440452",
+"name": "Surau Ittihadiah",
+"kind": "surau",
+"lat": 3.249016,
+"lng": 101.664312,
+"capacity": null
+},
+{
+"osm_ref": "way/545308147",
+"name": "Surau Jabal Nur",
+"kind": "surau",
+"lat": 3.252483,
+"lng": 101.706892,
+"capacity": null
+},
+{
+"osm_ref": "node/2027440526",
+"name": "Surau Jalan Dusun",
+"kind": "surau",
+"lat": 3.158959,
+"lng": 101.42285,
+"capacity": null
+},
+{
+"osm_ref": "way/247361234",
+"name": "Surau Jalan Jingga",
+"kind": "surau",
+"lat": 3.053273,
+"lng": 101.465374,
+"capacity": null
+},
+{
+"osm_ref": "way/1089414069",
+"name": "Surau Jamal Al-Surur",
+"kind": "surau",
+"lat": 3.06386,
+"lng": 101.701551,
+"capacity": null
+},
+{
+"osm_ref": "way/1287297076",
+"name": "Surau Jamihayy Karimah",
+"kind": "surau",
+"lat": 3.17955,
+"lng": 101.529672,
+"capacity": null
+},
+{
+"osm_ref": "way/1302520084",
+"name": "Surau Jasmin",
+"kind": "surau",
+"lat": 3.164749,
+"lng": 101.53551,
+"capacity": null
+},
+{
+"osm_ref": "way/28500387",
+"name": "Surau Jenaris",
+"kind": "surau",
+"lat": 3.012085,
+"lng": 101.801693,
+"capacity": null
+},
+{
+"osm_ref": "way/1307884500",
+"name": "Surau Jubli Perak Al-Ikhwan",
+"kind": "surau",
+"lat": 2.953592,
+"lng": 101.778355,
+"capacity": null
+},
+{
+"osm_ref": "way/1207414708",
+"name": "Surau Juma'at Al Mustaqimah",
+"kind": "surau",
+"lat": 3.127081,
+"lng": 101.740718,
+"capacity": null
+},
+{
+"osm_ref": "way/583070982",
+"name": "Surau Jumaat Aampang Saujana",
+"kind": "surau",
+"lat": 3.134879,
+"lng": 101.788788,
+"capacity": null
+},
+{
+"osm_ref": "way/494441428",
+"name": "Surau Jumaat Al - Hidayah PPR Wahyu",
+"kind": "surau",
+"lat": 3.220315,
+"lng": 101.669173,
+"capacity": null
+},
+{
+"osm_ref": "way/769264313",
+"name": "Surau Jumaat Al Hikmah PPR Beringin",
+"kind": "surau",
+"lat": 3.218446,
+"lng": 101.665576,
+"capacity": null
+},
+{
+"osm_ref": "way/1327467290",
+"name": "Surau Jumaat Al-Hilal",
+"kind": "surau",
+"lat": 3.141172,
+"lng": 101.739208,
+"capacity": null
+},
+{
+"osm_ref": "way/302721922",
+"name": "Surau Jumaat Al-Ikhlas",
+"kind": "surau",
+"lat": 3.036512,
+"lng": 101.732,
+"capacity": null
+},
+{
+"osm_ref": "way/1583843621",
+"name": "Surau Jumaat Al-Muttaqin 5R6",
+"kind": "surau",
+"lat": 2.889995,
+"lng": 101.68066,
+"capacity": null
+},
+{
+"osm_ref": "way/1565102194",
+"name": "Surau Jumaat Asy-Syakirin",
+"kind": "surau",
+"lat": 2.959819,
+"lng": 101.790252,
+"capacity": null
+},
+{
+"osm_ref": "node/4964053884",
+"name": "Surau Jumaat Darul Huda",
+"kind": "surau",
+"lat": 3.186757,
+"lng": 101.735948,
+"capacity": null
+},
+{
+"osm_ref": "node/12696366905",
+"name": "Surau Jumaat Ibrahimiah",
+"kind": "surau",
+"lat": 3.210773,
+"lng": 101.684277,
+"capacity": null
+},
+{
+"osm_ref": "way/1583829218",
+"name": "Surau Jumaat Jannatul Firdaus Presint 5, Putrajaya",
+"kind": "surau",
+"lat": 2.888397,
+"lng": 101.678255,
+"capacity": null
+},
+{
+"osm_ref": "way/1115945741",
+"name": "Surau Jumaat Madrasatul Ehsan",
+"kind": "surau",
+"lat": 3.088822,
+"lng": 101.736373,
+"capacity": null
+},
+{
+"osm_ref": "way/1095867969",
+"name": "Surau KPTM Bangi",
+"kind": "surau",
+"lat": 2.931151,
+"lng": 101.759334,
+"capacity": null
+},
+{
+"osm_ref": "way/1419674404",
+"name": "Surau Kampung Lembah Paya",
+"kind": "surau",
+"lat": 2.769728,
+"lng": 101.751794,
+"capacity": null
+},
+{
+"osm_ref": "way/548612984",
+"name": "Surau Kampung Tengah",
+"kind": "surau",
+"lat": 3.228136,
+"lng": 101.713502,
+"capacity": null
+},
+{
+"osm_ref": "node/9475371382",
+"name": "Surau Kemuning Utama",
+"kind": "surau",
+"lat": 3.016599,
+"lng": 101.542006,
+"capacity": null
+},
+{
+"osm_ref": "way/1153201807",
+"name": "Surau Kg Bukit Sungai Putih",
+"kind": "surau",
+"lat": 3.145036,
+"lng": 101.789487,
+"capacity": null
+},
+{
+"osm_ref": "way/1125185249",
+"name": "Surau Khalid al-Walid",
+"kind": "surau",
+"lat": 3.088254,
+"lng": 101.519399,
+"capacity": null
+},
+{
+"osm_ref": "node/10972440643",
+"name": "Surau Khalifah Umar Abdul Aziz",
+"kind": "surau",
+"lat": 3.190584,
+"lng": 101.591877,
+"capacity": null
+},
+{
+"osm_ref": "way/910487880",
+"name": "Surau Kiambang",
+"kind": "surau",
+"lat": 3.170529,
+"lng": 101.515897,
+"capacity": null
+},
+{
+"osm_ref": "way/312020525",
+"name": "Surau Kolej Melati",
+"kind": "surau",
+"lat": 3.070418,
+"lng": 101.497478,
+"capacity": null
+},
+{
+"osm_ref": "way/1133343422",
+"name": "Surau Kolej Tingkatan Enam Shah Alam",
+"kind": "surau",
+"lat": 3.038444,
+"lng": 101.516138,
+"capacity": null
+},
+{
+"osm_ref": "way/1236326276",
+"name": "Surau Kuarters Hospital Kuala Lumpur",
+"kind": "surau",
+"lat": 3.168972,
+"lng": 101.705548,
+"capacity": null
+},
+{
+"osm_ref": "way/1044160181",
+"name": "Surau Lestari Perdana 7",
+"kind": "surau",
+"lat": 3.005984,
+"lng": 101.668489,
+"capacity": null
+},
+{
+"osm_ref": "way/910506410",
+"name": "Surau Lili",
+"kind": "surau",
+"lat": 3.16965,
+"lng": 101.515265,
+"capacity": null
+},
+{
+"osm_ref": "way/922790460",
+"name": "Surau Luqman Al Hakim",
+"kind": "surau",
+"lat": 3.098305,
+"lng": 101.449303,
+"capacity": null
+},
+{
+"osm_ref": "way/731725111",
+"name": "Surau Madrasah Bustanul Ulum",
+"kind": "surau",
+"lat": 3.155715,
+"lng": 101.685597,
+"capacity": null
+},
+{
+"osm_ref": "way/1056365726",
+"name": "Surau Madrasatul Ehsan",
+"kind": "surau",
+"lat": 3.00536,
+"lng": 101.60888,
+"capacity": null
+},
+{
+"osm_ref": "node/14317132832",
+"name": "Surau Madrasatul Islamiah",
+"kind": "surau",
+"lat": 3.138923,
+"lng": 101.70564,
+"capacity": null
+},
+{
+"osm_ref": "way/497980366",
+"name": "Surau Madrasatul Islamiah",
+"kind": "surau",
+"lat": 3.175555,
+"lng": 101.632721,
+"capacity": null
+},
+{
+"osm_ref": "relation/17213227",
+"name": "Surau Madrasatul Muhammadiah",
+"kind": "surau",
+"lat": 3.088617,
+"lng": 101.641648,
+"capacity": null
+},
+{
+"osm_ref": "node/14002089791",
+"name": "Surau Madrasatul Muizzah",
+"kind": "surau",
+"lat": 3.080043,
+"lng": 101.785401,
+"capacity": null
+},
+{
+"osm_ref": "way/888828456",
+"name": "Surau Madrasatul Sofwa",
+"kind": "surau",
+"lat": 3.129664,
+"lng": 101.758989,
+"capacity": null
+},
+{
+"osm_ref": "way/1074099531",
+"name": "Surau Mahmudiah",
+"kind": "surau",
+"lat": 3.199789,
+"lng": 101.668103,
+"capacity": null
+},
+{
+"osm_ref": "way/1137844209",
+"name": "Surau Mahyun",
+"kind": "surau",
+"lat": 3.250409,
+"lng": 101.69064,
+"capacity": null
+},
+{
+"osm_ref": "way/1422507832",
+"name": "Surau Makmuriah",
+"kind": "surau",
+"lat": 3.221414,
+"lng": 101.526496,
+"capacity": null
+},
+{
+"osm_ref": "way/767795896",
+"name": "Surau Malabar Hidayatul Islam",
+"kind": "surau",
+"lat": 3.237427,
+"lng": 101.657471,
+"capacity": null
+},
+{
+"osm_ref": "node/12550799962",
+"name": "Surau Malik",
+"kind": "surau",
+"lat": 3.14663,
+"lng": 101.697556,
+"capacity": null
+},
+{
+"osm_ref": "node/2431737983",
+"name": "Surau Manba'ul Huda",
+"kind": "surau",
+"lat": 3.209184,
+"lng": 101.555136,
+"capacity": null
+},
+{
+"osm_ref": "node/7741095690",
+"name": "Surau Manba'ul Taqwa",
+"kind": "surau",
+"lat": 3.106101,
+"lng": 101.746638,
+"capacity": null
+},
+{
+"osm_ref": "way/312020673",
+"name": "Surau Mawar",
+"kind": "surau",
+"lat": 3.068963,
+"lng": 101.496361,
+"capacity": null
+},
+{
+"osm_ref": "way/1499370116",
+"name": "Surau Medan Idaman",
+"kind": "surau",
+"lat": 3.208946,
+"lng": 101.711334,
+"capacity": null
+},
+{
+"osm_ref": "node/4980756320",
+"name": "Surau Medan Selera Tanjung Harapan",
+"kind": "surau",
+"lat": 3.00312,
+"lng": 101.373867,
+"capacity": null
+},
+{
+"osm_ref": "way/910400484",
+"name": "Surau Melor",
+"kind": "surau",
+"lat": 3.173491,
+"lng": 101.514979,
+"capacity": null
+},
+{
+"osm_ref": "way/283046606",
+"name": "Surau Muhajirin",
+"kind": "surau",
+"lat": 3.229876,
+"lng": 101.697198,
+"capacity": null
+},
+{
+"osm_ref": "way/585733462",
+"name": "Surau Muhajirin",
+"kind": "surau",
+"lat": 3.072847,
+"lng": 101.643705,
+"capacity": null
+},
+{
+"osm_ref": "way/283543607",
+"name": "Surau Muhammadiah",
+"kind": "surau",
+"lat": 3.146837,
+"lng": 101.622934,
+"capacity": null
+},
+{
+"osm_ref": "way/1543219396",
+"name": "Surau Mukhlisin",
+"kind": "surau",
+"lat": 2.916287,
+"lng": 101.867708,
+"capacity": null
+},
+{
+"osm_ref": "way/556429022",
+"name": "Surau Mutiara Damansara",
+"kind": "surau",
+"lat": 3.160583,
+"lng": 101.602209,
+"capacity": null
+},
+{
+"osm_ref": "node/13842092594",
+"name": "Surau Muwafiqin",
+"kind": "surau",
+"lat": 3.244587,
+"lng": 101.654683,
+"capacity": null
+},
+{
+"osm_ref": "node/4730571714",
+"name": "Surau Nahdatul Islamiah",
+"kind": "surau",
+"lat": 3.073,
+"lng": 101.630754,
+"capacity": null
+},
+{
+"osm_ref": "way/1466864903",
+"name": "Surau Nur As-Sobirin",
+"kind": "surau",
+"lat": 3.278554,
+"lng": 101.498662,
+"capacity": null
+},
+{
+"osm_ref": "way/589575252",
+"name": "Surau Nur Asy-Syakirin",
+"kind": "surau",
+"lat": 3.06093,
+"lng": 101.660276,
+"capacity": null
+},
+{
+"osm_ref": "way/921166251",
+"name": "Surau Nur Hidayah",
+"kind": "surau",
+"lat": 3.078293,
+"lng": 101.614536,
+"capacity": null
+},
+{
+"osm_ref": "way/1219296300",
+"name": "Surau Nur Hidayah",
+"kind": "surau",
+"lat": 3.161422,
+"lng": 101.650635,
+"capacity": null
+},
+{
+"osm_ref": "way/1221603274",
+"name": "Surau Nur Hidayah",
+"kind": "surau",
+"lat": 3.04179,
+"lng": 101.513934,
+"capacity": null
+},
+{
+"osm_ref": "way/211071565",
+"name": "Surau Nur Iman",
+"kind": "surau",
+"lat": 3.071082,
+"lng": 101.604111,
+"capacity": null
+},
+{
+"osm_ref": "way/1196811493",
+"name": "Surau Nur Iman",
+"kind": "surau",
+"lat": 3.103488,
+"lng": 101.700835,
+"capacity": null
+},
+{
+"osm_ref": "way/1201893427",
+"name": "Surau Nur Iman",
+"kind": "surau",
+"lat": 3.11863,
+"lng": 101.748171,
+"capacity": null
+},
+{
+"osm_ref": "node/11492967197",
+"name": "Surau Nur Khalid",
+"kind": "surau",
+"lat": 3.225385,
+"lng": 101.495064,
+"capacity": null
+},
+{
+"osm_ref": "way/1543219386",
+"name": "Surau Nur Muhammad",
+"kind": "surau",
+"lat": 2.912527,
+"lng": 101.87245,
+"capacity": null
+},
+{
+"osm_ref": "way/1080015904",
+"name": "Surau Nur Ramadhan",
+"kind": "surau",
+"lat": 2.943109,
+"lng": 101.745492,
+"capacity": null
+},
+{
+"osm_ref": "node/4890935327",
+"name": "Surau Nur-Ehsan",
+"kind": "surau",
+"lat": 3.097342,
+"lng": 101.643903,
+"capacity": null
+},
+{
+"osm_ref": "way/544932592",
+"name": "Surau Nurfa'izzin",
+"kind": "surau",
+"lat": 3.086903,
+"lng": 101.664938,
+"capacity": null
+},
+{
+"osm_ref": "way/1137272009",
+"name": "Surau Nuria Man",
+"kind": "surau",
+"lat": 3.221896,
+"lng": 101.672286,
+"capacity": null
+},
+{
+"osm_ref": "way/904983630",
+"name": "Surau Nuruddin D'Kayangan",
+"kind": "surau",
+"lat": 3.075847,
+"lng": 101.545969,
+"capacity": null
+},
+{
+"osm_ref": "way/1313440594",
+"name": "Surau Nurul Aman",
+"kind": "surau",
+"lat": 3.061491,
+"lng": 101.766787,
+"capacity": null
+},
+{
+"osm_ref": "way/219679796",
+"name": "Surau Nurul Ehsan Pangsapuri Sri Tanjung",
+"kind": "surau",
+"lat": 3.037644,
+"lng": 101.573802,
+"capacity": null
+},
+{
+"osm_ref": "way/1137998613",
+"name": "Surau Nurul Falah",
+"kind": "surau",
+"lat": 3.01968,
+"lng": 101.405526,
+"capacity": null
+},
+{
+"osm_ref": "way/1332132693",
+"name": "Surau Nurul Haq",
+"kind": "surau",
+"lat": 3.168555,
+"lng": 101.6185,
+"capacity": null
+},
+{
+"osm_ref": "way/236018498",
+"name": "Surau Nurul Hidayah",
+"kind": "surau",
+"lat": 3.077348,
+"lng": 101.779259,
+"capacity": null
+},
+{
+"osm_ref": "way/899741865",
+"name": "Surau Nurul Hidayah",
+"kind": "surau",
+"lat": 3.002133,
+"lng": 101.563508,
+"capacity": null
+},
+{
+"osm_ref": "way/982207876",
+"name": "Surau Nurul Hidayah",
+"kind": "surau",
+"lat": 3.087375,
+"lng": 101.690731,
+"capacity": null
+},
+{
+"osm_ref": "way/1245203165",
+"name": "Surau Nurul Hidayah",
+"kind": "surau",
+"lat": 3.032075,
+"lng": 101.47517,
+"capacity": null
+},
+{
+"osm_ref": "way/1303043202",
+"name": "Surau Nurul Hidayah",
+"kind": "surau",
+"lat": 3.054223,
+"lng": 101.768478,
+"capacity": null
+},
+{
+"osm_ref": "way/1009244554",
+"name": "Surau Nurul Hidayah Batu 11",
+"kind": "surau",
+"lat": 3.039243,
+"lng": 101.618372,
+"capacity": null
+},
+{
+"osm_ref": "way/1421506110",
+"name": "Surau Nurul Hijrah Al-Khalidiah",
+"kind": "surau",
+"lat": 3.20259,
+"lng": 101.780724,
+"capacity": null
+},
+{
+"osm_ref": "way/703958889",
+"name": "Surau Nurul Huda",
+"kind": "surau",
+"lat": 3.186276,
+"lng": 101.721161,
+"capacity": null
+},
+{
+"osm_ref": "way/1058502198",
+"name": "Surau Nurul Ikhlas",
+"kind": "surau",
+"lat": 2.983335,
+"lng": 101.672586,
+"capacity": null
+},
+{
+"osm_ref": "node/308296566",
+"name": "Surau Nurul Iman",
+"kind": "surau",
+"lat": 3.049859,
+"lng": 101.497631,
+"capacity": null
+},
+{
+"osm_ref": "node/4712134704",
+"name": "Surau Nurul Iman",
+"kind": "surau",
+"lat": 3.071588,
+"lng": 101.649419,
+"capacity": null
+},
+{
+"osm_ref": "node/10578602023",
+"name": "Surau Nurul Iman",
+"kind": "surau",
+"lat": 3.209008,
+"lng": 101.524119,
+"capacity": null
+},
+{
+"osm_ref": "way/189236116",
+"name": "Surau Nurul Iman",
+"kind": "surau",
+"lat": 3.057475,
+"lng": 101.752979,
+"capacity": null
+},
+{
+"osm_ref": "way/447954032",
+"name": "Surau Nurul Iman",
+"kind": "surau",
+"lat": 3.22662,
+"lng": 101.572921,
+"capacity": null
+},
+{
+"osm_ref": "way/874694574",
+"name": "Surau Nurul Iman",
+"kind": "surau",
+"lat": 3.156276,
+"lng": 101.574095,
+"capacity": null
+},
+{
+"osm_ref": "way/903740955",
+"name": "Surau Nurul Iman",
+"kind": "surau",
+"lat": 3.077677,
+"lng": 101.559304,
+"capacity": null
+},
+{
+"osm_ref": "way/1085775490",
+"name": "Surau Nurul Iman",
+"kind": "surau",
+"lat": 3.18322,
+"lng": 101.75297,
+"capacity": null
+},
+{
+"osm_ref": "way/1177773364",
+"name": "Surau Nurul Iman",
+"kind": "surau",
+"lat": 3.186181,
+"lng": 101.534035,
+"capacity": null
+},
+{
+"osm_ref": "node/9050156723",
+"name": "Surau Nurul Iman PUJ 9",
+"kind": "surau",
+"lat": 3.037573,
+"lng": 101.681285,
+"capacity": null
+},
+{
+"osm_ref": "way/653975752",
+"name": "Surau Nurul Insan",
+"kind": "surau",
+"lat": 3.083841,
+"lng": 101.50883,
+"capacity": null
+},
+{
+"osm_ref": "way/900281695",
+"name": "Surau Nurul Islah",
+"kind": "surau",
+"lat": 2.999473,
+"lng": 101.563017,
+"capacity": null
+},
+{
+"osm_ref": "node/3710185394",
+"name": "Surau Nurul Saadah",
+"kind": "surau",
+"lat": 3.188673,
+"lng": 101.759105,
+"capacity": null
+},
+{
+"osm_ref": "way/1359280527",
+"name": "Surau Orang Asli Bukit Lagong",
+"kind": "surau",
+"lat": 3.262281,
+"lng": 101.62794,
+"capacity": null
+},
+{
+"osm_ref": "way/1253487629",
+"name": "Surau Orang Asli Nurul Iman",
+"kind": "surau",
+"lat": 3.095052,
+"lng": 101.49648,
+"capacity": null
+},
+{
+"osm_ref": "way/976026123",
+"name": "Surau Othmaniah",
+"kind": "surau",
+"lat": 3.097066,
+"lng": 101.638441,
+"capacity": null
+},
+{
+"osm_ref": "node/6523682882",
+"name": "Surau P15",
+"kind": "surau",
+"lat": 2.93745,
+"lng": 101.71561,
+"capacity": null
+},
+{
+"osm_ref": "node/14046008356",
+"name": "Surau PASUM",
+"kind": "surau",
+"lat": 3.123399,
+"lng": 101.659633,
+"capacity": null
+},
+{
+"osm_ref": "way/921166238",
+"name": "Surau PJS 6/2",
+"kind": "surau",
+"lat": 3.075547,
+"lng": 101.615888,
+"capacity": null
+},
+{
+"osm_ref": "node/10563322161",
+"name": "Surau PKNS",
+"kind": "surau",
+"lat": 3.073736,
+"lng": 101.48881,
+"capacity": null
+},
+{
+"osm_ref": "way/661613293",
+"name": "Surau Penghulu Mat",
+"kind": "surau",
+"lat": 3.114583,
+"lng": 101.6769,
+"capacity": null
+},
+{
+"osm_ref": "way/1052386378",
+"name": "Surau Perempuan Melur",
+"kind": "surau",
+"lat": 3.178333,
+"lng": 101.703468,
+"capacity": null
+},
+{
+"osm_ref": "node/11519809407",
+"name": "Surau Perpustkaaan",
+"kind": "surau",
+"lat": 3.120098,
+"lng": 101.654147,
+"capacity": null
+},
+{
+"osm_ref": "node/275075146",
+"name": "Surau Petronas",
+"kind": "surau",
+"lat": 3.240515,
+"lng": 101.702959,
+"capacity": null
+},
+{
+"osm_ref": "node/14306306086",
+"name": "Surau Petronas",
+"kind": "surau",
+"lat": 2.918802,
+"lng": 101.659137,
+"capacity": null
+},
+{
+"osm_ref": "way/909544269",
+"name": "Surau Plaza Tol Shah Alam",
+"kind": "surau",
+"lat": 3.097953,
+"lng": 101.544273,
+"capacity": null
+},
+{
+"osm_ref": "way/907385094",
+"name": "Surau Plus",
+"kind": "surau",
+"lat": 3.101363,
+"lng": 101.590644,
+"capacity": null
+},
+{
+"osm_ref": "node/1027178766",
+"name": "Surau Puchong Intan",
+"kind": "surau",
+"lat": 3.016751,
+"lng": 101.609887,
+"capacity": null
+},
+{
+"osm_ref": "node/8436504258",
+"name": "Surau Pusat Islam PSA",
+"kind": "surau",
+"lat": 3.087107,
+"lng": 101.556755,
+"capacity": null
+},
+{
+"osm_ref": "node/1802409960",
+"name": "Surau Pusat Komersial",
+"kind": "surau",
+"lat": 3.066159,
+"lng": 101.488303,
+"capacity": null
+},
+{
+"osm_ref": "way/500013541",
+"name": "Surau Putra Al-Amin",
+"kind": "surau",
+"lat": 2.930342,
+"lng": 101.679106,
+"capacity": null
+},
+{
+"osm_ref": "way/501502821",
+"name": "Surau R&R MEX Seri Kembangan (Selatan)",
+"kind": "surau",
+"lat": 2.9897,
+"lng": 101.684199,
+"capacity": null
+},
+{
+"osm_ref": "way/501502811",
+"name": "Surau R&R MEX Seri Kembangan (Utara)",
+"kind": "surau",
+"lat": 2.98741,
+"lng": 101.682297,
+"capacity": null
+},
+{
+"osm_ref": "way/1125605438",
+"name": "Surau Rabi'ul Awal",
+"kind": "surau",
+"lat": 3.218145,
+"lng": 101.698095,
+"capacity": null
+},
+{
+"osm_ref": "way/1493661268",
+"name": "Surau Raudhah Al Muttaqin",
+"kind": "surau",
+"lat": 3.07805,
+"lng": 101.512652,
+"capacity": null
+},
+{
+"osm_ref": "node/1667328414",
+"name": "Surau Raudhah Al-Hasanah",
+"kind": "surau",
+"lat": 2.973709,
+"lng": 101.760585,
+"capacity": null
+},
+{
+"osm_ref": "way/904632921",
+"name": "Surau Raudhah As-Solihin",
+"kind": "surau",
+"lat": 3.05098,
+"lng": 101.562304,
+"capacity": null
+},
+{
+"osm_ref": "way/661667342",
+"name": "Surau Raudhatul Faizin",
+"kind": "surau",
+"lat": 2.821103,
+"lng": 101.73508,
+"capacity": null
+},
+{
+"osm_ref": "node/5269070780",
+"name": "Surau Raudhatul Firdaus",
+"kind": "surau",
+"lat": 3.016494,
+"lng": 101.788505,
+"capacity": null
+},
+{
+"osm_ref": "node/4567976260",
+"name": "Surau Raudhatul Jannah",
+"kind": "surau",
+"lat": 2.96859,
+"lng": 101.84102,
+"capacity": null
+},
+{
+"osm_ref": "way/1354981240",
+"name": "Surau Raudhotul Firdaus",
+"kind": "surau",
+"lat": 3.143368,
+"lng": 101.479773,
+"capacity": null
+},
+{
+"osm_ref": "node/4498605189",
+"name": "Surau Riadhus Solihin",
+"kind": "surau",
+"lat": 3.180791,
+"lng": 101.42986,
+"capacity": null
+},
+{
+"osm_ref": "node/5436682591",
+"name": "Surau Riyadussolihin MJII Beranang",
+"kind": "surau",
+"lat": 2.904569,
+"lng": 101.864154,
+"capacity": null
+},
+{
+"osm_ref": "way/910352168",
+"name": "Surau SK Taman Bukit Subang",
+"kind": "surau",
+"lat": 3.172023,
+"lng": 101.513934,
+"capacity": null
+},
+{
+"osm_ref": "way/908949756",
+"name": "Surau SMK Shah Alam",
+"kind": "surau",
+"lat": 3.111703,
+"lng": 101.539039,
+"capacity": null
+},
+{
+"osm_ref": "way/910674511",
+"name": "Surau SRA Denai Alam",
+"kind": "surau",
+"lat": 3.163242,
+"lng": 101.511061,
+"capacity": null
+},
+{
+"osm_ref": "way/908687204",
+"name": "Surau SRA TTDI Jaya",
+"kind": "surau",
+"lat": 3.105959,
+"lng": 101.557237,
+"capacity": null
+},
+{
+"osm_ref": "way/700441674",
+"name": "Surau SRAI BBB",
+"kind": "surau",
+"lat": 2.939548,
+"lng": 101.761918,
+"capacity": null
+},
+{
+"osm_ref": "way/830765436",
+"name": "Surau Sabilulhuda",
+"kind": "surau",
+"lat": 2.985647,
+"lng": 101.421844,
+"capacity": null
+},
+{
+"osm_ref": "way/1061002571",
+"name": "Surau Saidina Abu Bakar As-Siddiq",
+"kind": "surau",
+"lat": 3.001716,
+"lng": 101.652723,
+"capacity": null
+},
+{
+"osm_ref": "node/4617473741",
+"name": "Surau Saidina Umar Al-Khattab",
+"kind": "surau",
+"lat": 2.882735,
+"lng": 101.784467,
+"capacity": null
+},
+{
+"osm_ref": "node/2137502239",
+"name": "Surau Saujana Impian",
+"kind": "surau",
+"lat": 3.007282,
+"lng": 101.787979,
+"capacity": null
+},
+{
+"osm_ref": "way/913710867",
+"name": "Surau Sekolah",
+"kind": "surau",
+"lat": 3.107248,
+"lng": 101.597063,
+"capacity": null
+},
+{
+"osm_ref": "way/927619923",
+"name": "Surau Sekolah",
+"kind": "surau",
+"lat": 3.000503,
+"lng": 101.400443,
+"capacity": null
+},
+{
+"osm_ref": "way/592264428",
+"name": "Surau Seksyen 3",
+"kind": "surau",
+"lat": 3.077153,
+"lng": 101.508878,
+"capacity": null
+},
+{
+"osm_ref": "way/1156909703",
+"name": "Surau Seri Perlis 1",
+"kind": "surau",
+"lat": 3.165891,
+"lng": 101.732195,
+"capacity": null
+},
+{
+"osm_ref": "way/908946442",
+"name": "Surau Seroja Apartment",
+"kind": "surau",
+"lat": 3.109597,
+"lng": 101.537156,
+"capacity": null
+},
+{
+"osm_ref": "way/1530986252",
+"name": "Surau Setia Eco Glades",
+"kind": "surau",
+"lat": 2.93665,
+"lng": 101.637682,
+"capacity": null
+},
+{
+"osm_ref": "relation/20782449",
+"name": "Surau Setia al Muqarrabin",
+"kind": "surau",
+"lat": 3.019919,
+"lng": 101.510809,
+"capacity": null
+},
+{
+"osm_ref": "node/5903119044",
+"name": "Surau Shamsul Alam",
+"kind": "surau",
+"lat": 3.147267,
+"lng": 101.431561,
+"capacity": null
+},
+{
+"osm_ref": "way/1462346783",
+"name": "Surau Shell Equine Park",
+"kind": "surau",
+"lat": 2.988576,
+"lng": 101.670406,
+"capacity": null
+},
+{
+"osm_ref": "way/549454269",
+"name": "Surau Silatulrahim",
+"kind": "surau",
+"lat": 3.181662,
+"lng": 101.660387,
+"capacity": null
+},
+{
+"osm_ref": "node/6657678313",
+"name": "Surau Sillaturrahim",
+"kind": "surau",
+"lat": 3.283147,
+"lng": 101.730219,
+"capacity": null
+},
+{
+"osm_ref": "node/5565588400",
+"name": "Surau Smk Cyberjaya",
+"kind": "surau",
+"lat": 2.918907,
+"lng": 101.638937,
+"capacity": null
+},
+{
+"osm_ref": "way/203755971",
+"name": "Surau Sri Jati",
+"kind": "surau",
+"lat": 3.022206,
+"lng": 101.626274,
+"capacity": null
+},
+{
+"osm_ref": "way/1363985012",
+"name": "Surau Sri Murni",
+"kind": "surau",
+"lat": 3.209532,
+"lng": 101.780676,
+"capacity": null
+},
+{
+"osm_ref": "way/1030243588",
+"name": "Surau Sri Petaling",
+"kind": "surau",
+"lat": 3.0692,
+"lng": 101.702157,
+"capacity": null
+},
+{
+"osm_ref": "node/4983920094",
+"name": "Surau Sungai Saim",
+"kind": "surau",
+"lat": 3.055411,
+"lng": 101.395246,
+"capacity": null
+},
+{
+"osm_ref": "node/6432226476",
+"name": "Surau Sungai Sekamat",
+"kind": "surau",
+"lat": 3.02028,
+"lng": 101.776682,
+"capacity": null
+},
+{
+"osm_ref": "way/1265943655",
+"name": "Surau TH",
+"kind": "surau",
+"lat": 3.158556,
+"lng": 101.720189,
+"capacity": null
+},
+{
+"osm_ref": "node/2138340238",
+"name": "Surau Taman Angkasa Indah",
+"kind": "surau",
+"lat": 2.999862,
+"lng": 101.799794,
+"capacity": null
+},
+{
+"osm_ref": "way/213392830",
+"name": "Surau Taman Bukit Kucai",
+"kind": "surau",
+"lat": 3.058929,
+"lng": 101.633657,
+"capacity": null
+},
+{
+"osm_ref": "way/1030849170",
+"name": "Surau Taman Bunga Raya",
+"kind": "surau",
+"lat": 3.212916,
+"lng": 101.729891,
+"capacity": null
+},
+{
+"osm_ref": "node/4719933867",
+"name": "Surau Taman Gemilang",
+"kind": "surau",
+"lat": 2.857894,
+"lng": 101.689464,
+"capacity": null
+},
+{
+"osm_ref": "way/552377766",
+"name": "Surau Taman Maluri",
+"kind": "surau",
+"lat": 3.14273,
+"lng": 101.734008,
+"capacity": null
+},
+{
+"osm_ref": "node/12064324201",
+"name": "Surau Taman Miharja",
+"kind": "surau",
+"lat": 3.121928,
+"lng": 101.717285,
+"capacity": null
+},
+{
+"osm_ref": "way/545306851",
+"name": "Surau Taman Permata",
+"kind": "surau",
+"lat": 3.206539,
+"lng": 101.74797,
+"capacity": null
+},
+{
+"osm_ref": "way/1384906418",
+"name": "Surau Taman Ramal",
+"kind": "surau",
+"lat": 2.982361,
+"lng": 101.757109,
+"capacity": null
+},
+{
+"osm_ref": "way/1205730796",
+"name": "Surau Taman Saraya",
+"kind": "surau",
+"lat": 3.117305,
+"lng": 101.761722,
+"capacity": null
+},
+{
+"osm_ref": "way/1426807062",
+"name": "Surau Taman Sering Ukay",
+"kind": "surau",
+"lat": 3.199166,
+"lng": 101.776281,
+"capacity": null
+},
+{
+"osm_ref": "way/793776475",
+"name": "Surau Taman Seroja",
+"kind": "surau",
+"lat": 2.826599,
+"lng": 101.727444,
+"capacity": null
+},
+{
+"osm_ref": "node/4753547188",
+"name": "Surau Taman Sri Kenari",
+"kind": "surau",
+"lat": 2.992087,
+"lng": 101.770032,
+"capacity": null
+},
+{
+"osm_ref": "node/10033442461",
+"name": "Surau Tarbiah",
+"kind": "surau",
+"lat": 3.117742,
+"lng": 101.727643,
+"capacity": null
+},
+{
+"osm_ref": "way/1185492830",
+"name": "Surau Taslim",
+"kind": "surau",
+"lat": 3.15313,
+"lng": 101.552603,
+"capacity": null
+},
+{
+"osm_ref": "way/819874976",
+"name": "Surau Tholabiah",
+"kind": "surau",
+"lat": 2.987497,
+"lng": 101.766975,
+"capacity": null
+},
+{
+"osm_ref": "way/219998596",
+"name": "Surau USJ 9",
+"kind": "surau",
+"lat": 3.043667,
+"lng": 101.584029,
+"capacity": null
+},
+{
+"osm_ref": "way/223806237",
+"name": "Surau USJ1",
+"kind": "surau",
+"lat": 3.054524,
+"lng": 101.601756,
+"capacity": null
+},
+{
+"osm_ref": "way/1081390924",
+"name": "Surau Ubudiah",
+"kind": "surau",
+"lat": 3.123208,
+"lng": 101.750724,
+"capacity": null
+},
+{
+"osm_ref": "way/233336130",
+"name": "Surau Ukasyah",
+"kind": "surau",
+"lat": 3.047192,
+"lng": 101.639773,
+"capacity": null
+},
+{
+"osm_ref": "way/925011380",
+"name": "Surau Ukhwanul Muslimin",
+"kind": "surau",
+"lat": 3.01297,
+"lng": 101.404185,
+"capacity": null
+},
+{
+"osm_ref": "way/546703403",
+"name": "Surau Villa Bestari",
+"kind": "surau",
+"lat": 3.255929,
+"lng": 101.744635,
+"capacity": null
+},
+{
+"osm_ref": "way/929183012",
+"name": "Surau WIT",
+"kind": "surau",
+"lat": 2.994753,
+"lng": 101.421905,
+"capacity": null
+},
+{
+"osm_ref": "node/2653159722",
+"name": "Surau Wakaf Ahmad Dawjee Dadabhoy",
+"kind": "surau",
+"lat": 3.15333,
+"lng": 101.710663,
+"capacity": null
+},
+{
+"osm_ref": "way/826493881",
+"name": "Surau Yusof Al-Amin",
+"kind": "surau",
+"lat": 3.088626,
+"lng": 101.750003,
+"capacity": null
+},
+{
+"osm_ref": "relation/6665881",
+"name": "Surau Za'ba",
+"kind": "surau",
+"lat": 2.91986,
+"lng": 101.77458,
+"capacity": null
+},
+{
+"osm_ref": "node/1911025240",
+"name": "Surau Zolkifli Al-Ansar",
+"kind": "surau",
+"lat": 3.262424,
+"lng": 101.523375,
+"capacity": null
+},
+{
+"osm_ref": "way/1307884496",
+"name": "Surau al-Falah",
+"kind": "surau",
+"lat": 2.960941,
+"lng": 101.781603,
+"capacity": null
+},
+{
+"osm_ref": "way/1543219383",
+"name": "Surau al-Ikhwan",
+"kind": "surau",
+"lat": 2.913483,
+"lng": 101.865916,
+"capacity": null
+},
+{
+"osm_ref": "way/219620263",
+"name": "Surau al-Madaniah",
+"kind": "surau",
+"lat": 3.03139,
+"lng": 101.584509,
+"capacity": null
+},
+{
+"osm_ref": "way/219867329",
+"name": "Surau al-Muttaqun",
+"kind": "surau",
+"lat": 3.039876,
+"lng": 101.576155,
+"capacity": null
+},
+{
+"osm_ref": "way/815774476",
+"name": "Surau al-Qudwah",
+"kind": "surau",
+"lat": 3.194913,
+"lng": 101.599134,
+"capacity": null
+},
+{
+"osm_ref": "way/237819390",
+"name": "Surau ar-Rasyidin",
+"kind": "surau",
+"lat": 3.22749,
+"lng": 101.700634,
+"capacity": null
+},
+{
+"osm_ref": "way/553656225",
+"name": "Surau of Alam Nusantara",
+"kind": "surau",
+"lat": 3.112393,
+"lng": 101.466904,
+"capacity": null
+},
+{
+"osm_ref": "node/11022128695",
+"name": "Suray Al-Mutmainnah",
+"kind": "surau",
+"lat": 3.217812,
+"lng": 101.528899,
+"capacity": null
+},
+{
+"osm_ref": "way/618400599",
+"name": "surau kenanga",
+"kind": "surau",
+"lat": 3.151795,
+"lng": 101.751092,
+"capacity": null
+}
+]

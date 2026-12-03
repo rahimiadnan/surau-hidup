@@ -2,8 +2,8 @@
 export const CONFIG = {
   // Leave empty to run in DEMO mode (sample data, saved only in this browser).
   // The anon key is public by design; Row Level Security + RPC functions protect the data.
-  SUPABASE_URL: '',
-  SUPABASE_ANON_KEY: '',
+  SUPABASE_URL: 'https://ebbpwzcsbqbawsoxcvou.supabase.co',
+  SUPABASE_ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImViYnB3emNzYnFiYXdzb3hjdm91Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYyNzcyMzksImV4cCI6MjExMTg1MzIzOX0.UiDJc8PjdvR8zXrp40Gnf-UkIk0Pwi9pyi-RgJie0CM',
   // 'anonymous' = no login screen (a silent anonymous session is created on first report; GPS + limits still apply).
   // 'google'    = Google sign-in (needs the Google provider configured in Supabase).
   AUTH: 'anonymous',

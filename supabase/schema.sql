@@ -81,6 +81,11 @@ create table if not exists private.donation_keys (
 );
 
 -- ---------------------------------------------------------------- RLS (read-only for clients)
+-- Newer Supabase projects no longer grant table access to the API roles by default.
+grant usage on schema public to anon, authenticated;
+grant select on public.places, public.reports, public.donations, public.reviews to anon, authenticated;
+grant delete on public.reviews to authenticated;
+
 alter table public.places    enable row level security;
 alter table public.reports   enable row level security;
 alter table public.donations enable row level security;

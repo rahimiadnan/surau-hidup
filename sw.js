@@ -1,5 +1,5 @@
 // Offline app shell. Data (Supabase, map tiles) always goes to the network.
-const CACHE = 'surau-hidup-v2';
+const CACHE = 'surau-hidup-v3';
 const SHELL = ['./', 'index.html', 'css/style.css', 'js/app.js', 'js/config.js', 'js/i18n.js', 'js/scoring.js',
   'js/store.js', 'data/places_klang_valley.json', 'icons/icon.svg', 'manifest.webmanifest'];
 

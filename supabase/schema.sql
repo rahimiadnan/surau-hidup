@@ -235,6 +235,25 @@ end $$;
 revoke execute on function public.submit_report, public.submit_donation, public.add_review, public.add_place from public, anon;
 grant execute on function public.submit_report, public.submit_donation, public.add_review, public.add_place to authenticated;
 
+-- ---------------------------------------------------------------- anonymous visit counter
+-- One row per random browser id per KL day (no personal data). Only readable by the owner (tools/stats.py).
+create table if not exists private.visits (
+  day        date not null,
+  visitor    uuid not null,
+  source     text,
+  created_at timestamptz not null default now(),
+  primary key (day, visitor)
+);
+
+create or replace function public.log_visit(p_visitor uuid, p_source text default null)
+returns void language sql security definer set search_path = '' as $$
+  insert into private.visits (day, visitor, source)
+  values (private.kl_today(), p_visitor, left(nullif(trim(p_source), ''), 40))
+  on conflict do nothing
+$$;
+revoke execute on function public.log_visit from public;
+grant execute on function public.log_visit to anon, authenticated;
+
 -- ---------------------------------------------------------------- read views
 -- One row per place that has any activity. Keep in sync with buildStats() in js/store.js (demo mode).
 create or replace view public.place_stats with (security_invoker = true) as

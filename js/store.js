@@ -12,6 +12,21 @@ function codeOf(err) {
   return KNOWN_ERRORS.find((c) => msg.includes(c)) || 'GENERIC';
 }
 
+// Where did this visitor come from? (?utm_source=..., Facebook click id, or the referrer site)
+export function visitSource(search = location.search, referrer = document.referrer) {
+  const q = new URLSearchParams(search);
+  if (q.get('utm_source')) return q.get('utm_source').toLowerCase();
+  if (q.has('fbclid')) return 'facebook';
+  let host = '';
+  try { host = new URL(referrer).hostname.replace(/^www\./, ''); } catch { return 'direct'; }
+  if (!host || host === location.hostname) return 'direct';
+  for (const [name, re] of [['facebook', /facebook|fb\.com|fb\.me/], ['whatsapp', /whatsapp|wa\.me/],
+    ['instagram', /instagram/], ['twitter', /^t\.co$|twitter|x\.com/], ['google', /google\./], ['tiktok', /tiktok/]]) {
+    if (re.test(host)) return name;
+  }
+  return host;
+}
+
 class BaseStore {
   constructor() {
     this.places = [];
@@ -37,6 +52,7 @@ class LiveStore extends BaseStore {
     this.sb.auth.onAuthStateChange((_e, s) => { this.setUser(s?.user); this.emit('user'); });
 
     this.places = await this.fetchAll('places', 'id,name,kind,lat,lng,capacity');
+    this.logVisit();
     await Promise.all([this.loadStats(), this.loadRecent()]);
 
     let timer = null;
@@ -50,6 +66,15 @@ class LiveStore extends BaseStore {
         timer = setTimeout(() => this.loadStats().then(() => this.emit('stats')), 1500);
       })
       .subscribe();
+  }
+
+  // Anonymous visit counter: random id per browser, counted once per day by the server. Never blocks the app.
+  logVisit() {
+    try {
+      let vid = localStorage.getItem('surau_hidup_vid');
+      if (!vid) { vid = crypto.randomUUID(); localStorage.setItem('surau_hidup_vid', vid); }
+      this.sb.rpc('log_visit', { p_visitor: vid, p_source: visitSource() }).then(() => {}, () => {});
+    } catch { /* storage disabled - skip */ }
   }
 
   setUser(u) {

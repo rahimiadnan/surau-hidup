@@ -36,7 +36,7 @@ const STRINGS = {
     leaderEmpty: 'Belum cukup laporan.', feedTitle: 'Terkini', justNow: 'baru tadi', minAgo: '{n} min lalu',
     hourAgo: '{n} jam lalu', dayAgo: '{n} hari lalu', feedItem: '{n} jemaah {prayer} di {name}',
     ramadhanIn: '🌙 Ramadhan dalam {n} hari - pastikan surau anda di peta!', ramadhanNow: '🌙 Ramadhan Mubarak! Lapor terawih & moreh malam ini',
-    about: 'Tentang', aboutText: 'Surau Hidup mengukur sokongan komuniti kepada surau & masjid melalui laporan jemaah selepas solat: bilangan jemaah (berbanding kapasiti), derma mingguan, serta suasana & kebersihan. Surau kecil yang penuh boleh mengatasi masjid besar yang lengang. Data peta © OpenStreetMap.',
+    about: 'Tentang', aboutText: 'Surau Hidup mengukur sokongan komuniti kepada surau & masjid melalui laporan jemaah selepas solat: bilangan jemaah (berbanding kapasiti), derma mingguan, serta suasana & kebersihan. Surau kecil yang penuh boleh mengatasi masjid besar yang lengang. Kami hanya mengira lawatan tanpa nama (tiada data peribadi). Data peta © OpenStreetMap.',
     scoreHow: 'Nadi 0-100 = 50% jemaah (berbanding kapasiti; Subuh & Isyak lebih berat; konsisten 5 waktu dikira) + 20% derma + 30% suasana & kebersihan.',
     // errors
     LOGIN_REQUIRED: 'Sila log masuk dahulu.', TOO_FAR: 'Anda perlu berada berhampiran tempat ini untuk melapor.',
@@ -77,7 +77,7 @@ const STRINGS = {
     leaderEmpty: 'Not enough reports yet.', feedTitle: 'Latest', justNow: 'just now', minAgo: '{n} min ago',
     hourAgo: '{n} h ago', dayAgo: '{n} d ago', feedItem: '{n} jemaah at {prayer}, {name}',
     ramadhanIn: '🌙 Ramadhan in {n} days - make sure your surau is on the map!', ramadhanNow: '🌙 Ramadhan Mubarak! Report terawih & moreh tonight',
-    about: 'About', aboutText: 'Surau Hidup measures community support for surau & masjid from jemaah reports after prayer: attendance (relative to capacity), weekly donations, and vibe & hygiene. A packed small surau can outshine a half-empty big masjid. Map data © OpenStreetMap.',
+    about: 'About', aboutText: 'Surau Hidup measures community support for surau & masjid from jemaah reports after prayer: attendance (relative to capacity), weekly donations, and vibe & hygiene. A packed small surau can outshine a half-empty big masjid. We only count anonymous visits (no personal data). Map data © OpenStreetMap.',
     scoreHow: 'Pulse 0-100 = 50% attendance (vs capacity; Subuh & Isyak weigh more; consistency across all 5 prayers counts) + 20% donation + 30% vibe & hygiene.',
     LOGIN_REQUIRED: 'Please sign in first.', TOO_FAR: 'You need to be near this place to report.',
     ALREADY_REPORTED: 'You already reported this prayer today.', DAILY_LIMIT: 'Daily limit reached. Try tomorrow.',
